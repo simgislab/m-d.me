@@ -1658,675 +1658,677 @@ DRUCK VON J. J. AUGUSTIN IN GLÜCKSTADT UND HAMBURG
 
 Цзянцзюнь со своим многочисленным чиновничьим аппаратом исчез.
 
-Die Felder sind verwüstet, die Palisaden und das Dornengestrüpp von den faulen Mongolen als billiges Brennholz zu ihren Jurten geschleppt worden. Die Jurten, wo die armen, landbebauenden Kulis hausten, sowie ihre Fansen sind zerstört, verbrannt und niedergerissen worden. Jetzt wohnt jenseits der Festung auf dem erhöhten Ufer des Bogdin- Tol-Kol der neue mongolische General-Gouverneur von Uljasutai und Kobdo, mein Freund Soroktul-Beese, vom Volk Zezen-Beese, "der weise Fürst oder Herrscher" genannt. Mongolische Soldaten mit Mauserkarabinern, aus Erfurt stammend, und Turkos-Bajonetten bewaffnet, sorgen für die Aufrechterhaltung der Ordnung in der Stadt, beteiligen sich aber, wenn es irgendwie möglich ist, ganz gerne an der Verteilung der in aller Stille von den Chinesen erpreßten Waren.
+Поля разорены, частоколы и колючие кустарники ленивые монголы растащили к своим юртам в качестве дешёвого топлива. Юрты, в которых жили бедные китайские земледельцы-кули, как и их фанзы, разрушены, сожжены и снесены. Теперь за крепостью, на возвышенном берегу Богдын-Тол-Кола, живёт новый монгольский генерал-губернатор Улясутая и Кобдо, мой друг Сороктул-Бэйсэ, которого народ называет Цэцэн-Бэйсэ — «Мудрый князь», или «Мудрый правитель». Монгольские солдаты, вооружённые карабинами Маузера, изготовленными в Эрфурте, и штыками-туркосами, следят за поддержанием порядка в городе, но при всякой возможности охотно участвуют в разделе товаров, тайком вымогаемых у китайцев.
 
-Abends liege ich mit Lininfa auf unserem gemauerten Bett in seinem Privatzimmer. Der im Zimmer brennende, mit Holz geheizte, kleine eiserne Ofen erwärmt durch eine Röhrenanlage auch unser Bett. Über den dünnen Holzbrettem liegen geflochtene Strohmatten, darüber ein dickes rotes Tuch. Ich habe darauf meinen Schlafsack gelegt. Sergei Nikolaiowitsch Lininfa schläft auf feinen, langhaarigen Ziegenfellen und deckt sich auch mit einer Anzahl weicher Schaf- und Ziegenfelle zu. Als Kopfkissen dient uns eine etwa 30 cm dicke und 50 cm lange, weiche Kopfrolle, die ebenfalls mit rotem Tuch überzogen ist. Übrigens sind sämtliche Möbel des Zimmers mit feinstem roten chinesischen Lack gestrichen. Am Kopfende steht für jeden von uns auf dem Bett ein niedriges, ein Quadratmeter breites, großes, etwa 30 cm hohes Tischchen mit den feinen chinesischen Teeschalen, gefüllt mit kostbarem Blütentee, Rosinen, Mandeln und unseren Pfeifen. Behaglich ausgestreckt, den Arm durch den Feldscher der Kasaken in einen regelrechten Verband gelegt, von einem aufmerksamen kleinen, chinesischen Diener bedient, lausche ich den Erzählungen meines Gastfreundes. Unserem 3 1/2 m breiten und 2 m langen Bett gegenüber steht der rote Hausaltar Linin- fas. Es ist ein ringsum verhängter Tisch mit einem alten kostbaren, in Ebenholz eingerahmten, gestickten Bild, 1 m hoch und 1/2 m breit, den Manen der Familie Lininfa geweiht. Löwen und Elefanten aus Bronze, die kleine Türme auf dem Rücken tragen, in denen etwa 20 cm lange, dünne Räucherkerzen brennen, sind um das Altarbild aufgestellt. Das Wahrsagebuch, nebst den zum Wahrsagen nötigen Münzen ist sorgsam
+По вечерам мы с Лининфой лежим на нашей кирпичной лежанке в его личной комнате. Небольшая железная печка, которую топят дровами, через систему труб обогревает не только комнату, но и нашу постель. Поверх тонких деревянных досок лежат плетёные соломенные циновки, а на них — толстое красное сукно. Сверху я положил свой спальный мешок. Сергей Николаевич Лининфа спит на тонких длинношёрстных козьих шкурах и укрывается несколькими мягкими овечьими и козьими шкурами. Подушкой нам служит мягкий валик толщиной около 30 см и длиной 50 см, также обтянутый красным сукном. Кстати, вся мебель в комнате покрыта тончайшим красным китайским лаком. У изголовья каждого из нас на лежанке стоит низкий столик площадью около квадратного метра и высотой примерно 30 см, на котором расставлены изящные китайские чайные чашки с дорогим цветочным чаем, а также лежат изюм, миндаль и наши курительные трубки. Удобно вытянувшись, с рукой, на которую казачий фельдшер наложил настоящую повязку, окружённый заботой внимательного маленького китайского слуги, я слушаю рассказы своего гостеприимного хозяина. Напротив нашей лежанки шириной три с половиной и длиной два метра стоит красный домашний алтарь Лининфы. Это закрытый со всех сторон занавесями стол со старинной драгоценной вышитой картиной высотой 1 м и шириной полметра в раме из чёрного дерева, посвящённой духам предков семьи Лининфы. Вокруг алтарной картины расставлены бронзовые львы и слоны, несущие на спинах небольшие башенки, в которых горят тонкие благовонные палочки длиной около 20 см. Книга гаданий вместе с необходимыми для гадания монетами тщательно
 
 <a id="110">**-- 110 --**</a>
 
-in ein gelbes, seidenes Tuch eingeschlagen und hat seinen Platz hinter dem Altarbild. Zu beiden Seiten desselben sind kleine weiße, rotblumige alte Vasen auf gestellt.
+завёрнута в жёлтую шёлковую ткань и хранится за алтарной картиной. По обе стороны от неё стоят небольшие старинные белые вазы с красным цветочным узором.
 
-Der Rauch unserer chinesischen Pfeife mischt sich mit dem süßlichen Geruch der blauen feinen Wölkchen der Räucherapparate. Ich fühle mich jetzt nach den letzten zweihundert, mit dem verletzten Arm zurückgelegten Werst, doppelt wohl in der sauberen Wohnung Linninfas. ---
+Дым наших китайских трубок смешивается со сладковатым ароматом тонких голубоватых струек дыма, поднимающихся из курильниц. После последних двухсот вёрст, которые мне пришлось преодолеть с повреждённой рукой, я чувствую себя вдвойне хорошо в чистом жилище Лининфы. ---
 
-*(Die Lage der Chinesen.)* Die Tage der Chinesen ist äußerst gefährlich. Ihre Mundvorräte gehen zu Ende, ihre Karawanen, die sonst um diese Zeit mit den, dem besseren Chinesen für Neujahr unentbehrlichen Delikatessen durch die Gobi nach Uljasutai kommen, sind nicht eingetroffen. Die ersten, sich über Kalgan hinaus wagenden Karawanen wurden von den Mongolen ausgeplündert, die Begleitmannschaften, meistens arme Kameltreiber oder Angestellte der Firma, abgeschlachtet, zu Tode gepeitscht oder anderweitig gemartert. Eine Abgabe von 10% auf alle Gegenstände, mit denen die Chinesen handeln, oder die sie erhandeln könnten, einschließlich Lebensmittel, macht dem Chinesen sogar den Ankauf von Lebendvieh, wie Hammel oder Schafe als Nahrungsmittel beinahe unmöglich. Die meisten chinesischen Händler verfügten bei Ausbruch der Revolution über große Herden von Schafen, Kühen, Pferden, Kamelen, alles wurde zum größten Teile im Einverständnis mit den Hirten, von deren Angehörigen oder den Soldaten geraubt. Jeden Tag kann man auf dem Markt von Uljasutai den Verkauf von derartigem geraubten Vieh unter den Augen der früheren Besitzer beobachten. Die Chinesen beschuldigen weniger den mongolischen Generalgouverneur Zezen-Beese wegen all dieser Gewalttaten, sondern ihr ganzer Haß richtet sich auf den russischen Konsulatssekretär Xionin, den sie für den eigentlichen Spiritus rector aller vorkommenden Schandtaten ansehen. Tatsächlich unternahm der junge, unerfahrene Zezen-Beese anfangs nichts, ohne sich bei Xionin Rat zu holen und führte dessen Ratschläge, die recht häufig von ganz persönlichen, rachsüchtigen Motiven geleitet wurden, ohne weiteres aus.
+*(Положение китайцев.)* Положение китайцев чрезвычайно опасно. Их запасы продовольствия подходят к концу, а караваны, которые обычно в это время года прибывают через Гоби в Улясутай с деликатесами, без которых зажиточные китайцы не мыслят празднования Нового года, так и не появились. Первые караваны, рискнувшие отправиться дальше Калгана, были разграблены монголами, а сопровождавшие их люди, большей частью бедные погонщики верблюдов или служащие торговых фирм, перебиты, засечены плетьми до смерти или подвергнуты другим мучениям. Десятипроцентный сбор со всех товаров, которыми китайцы торгуют или которые могли бы приобрести, включая продовольствие, делает для них почти невозможной даже покупку живого скота — баранов или овец — на пропитание. К моменту начала революции большинство китайских торговцев владели большими стадами овец, коров, лошадей и верблюдов. Почти весь этот скот был похищен родственниками пастухов или солдатами, большей частью с ведома и согласия самих пастухов. Каждый день на рынке Улясутая можно наблюдать, как такой награбленный скот продают на глазах у его прежних владельцев. Китайцы винят во всех этих насилиях не столько монгольского генерал-губернатора Цэцэн-Бэйсэ, сколько русского секретаря консульства Ксионина, на которого обращена вся их ненависть. Именно его они считают главным вдохновителем всех совершаемых бесчинств. И действительно, молодой и неопытный Цэцэн-Бэйсэ поначалу ничего не предпринимал, не посоветовавшись с Ксиониным, и безоговорочно следовал его советам, которые весьма часто диктовались сугубо личными, мстительными побуждениями.
 
-Keinen Moment hatten die Chinesen Ruhe, die tollsten Gerüchte wurden in Umlauf gesetzt, alles darauf ausgehend, die Chinesen aus Uljasutai wegzugraulen, ihren Handel zu zerstören und den Profit davon den paar russischen Kaufleuten von Uljasutai in die Tasche fließen zu lassen. Tatsächlich zog ein großer Teil der chinesischen Kaufleute, des ewigen Schreckens und der ständigen Schikanen müde, auf dem Wege nach Kalgan ab, indem sie versuchten, ihre kostbarsten Habseligkeiten auf diese Weise in Sicherheit zu bringen. Ihre Karawanen wurden eine leichte Beute der draußen etwa 100 Werst von Uljasutai lauernden Mon-
+Китайцам не было покоя ни на минуту. Распространялись самые невероятные слухи, и всё это было направлено на то, чтобы выжить китайцев из Улясутая, уничтожить их торговлю и передать прибыли от неё в руки немногочисленных русских купцов Улясутая. И действительно, значительная часть китайских торговцев, устав от постоянного страха и бесконечных притеснений, отправилась по дороге в Калган, надеясь таким образом спасти хотя бы самое ценное из своего имущества. Их караваны стали лёгкой добычей мон-
 
 <a id="111">**-- 111 --**</a>
 
-golen, die Chinesen wurden ermordet, die Karawanen geplündert und nur ein Einziger entkam. Es war dies der Sohn des Bain-Dorschik, dem es später nach langer Irrfahrt mitHilfe eines seinem Vater befreundeten mongolischen Fürsten gelang, nach Uljasutai zurückzukehren. Treffen solche Hiobsbotschaften in Uljasutai ein, so ist natürlich Heulen und Zähneknirschen unter den Chinamännern. Aber sie halten einstweilen hartnäckig aus, denn, sagen sie sich ganz logisch, schließlich sind wir hier sicherer als auf der Karawanenstraße und brauchen, um totgeschlagen zu werden, nicht erst einige 100 Werst durch die Wüste zu ziehen.
+голов, поджидавших их примерно в ста верстах от Улясутая. Китайцев убили, караваны разграбили, и лишь одному человеку удалось спастись. Это был сын Байин-Доршика, которому впоследствии после долгих скитаний с помощью монгольского князя, дружившего с его отцом, удалось вернуться в Улясутай. Когда такие скорбные вести доходят до Улясутая, среди китайцев, разумеется, поднимаются плач и отчаяние. Однако пока они упорно держатся, вполне логично рассуждая: в конце концов, здесь мы в большей безопасности, чем на караванной дороге, и незачем проделывать несколько сотен вёрст через пустыню только для того, чтобы нас убили.
 
-Immer noch hoffen die armen Leute auf die Hilfe ihrer Beamten und den endlichen Sieg ihrer Regierung. Um so bitterer empfinden sie es, wenn sie auf der Straße von dem Herrn Konsulatssekretär beim Eintreffen schlimmer Nachrichten öffentlich ausgelacht und verhöhnt werden; daß ein solches Vorgehen eines russischen Diplomaten würdig ist, kann wohl kaum behauptet werden.
+Несчастные люди всё ещё надеются на помощь своих чиновников и окончательную победу своего правительства. Тем горше им становится, когда при получении дурных известий господин секретарь консульства открыто смеётся над ними и издевается над ними прямо на улице. Едва ли можно утверждать, что подобное поведение достойно русского дипломата.
 
 <a id="112">**-- 112 --**</a>
 
-## KAPITEL 8. DIE RUSSISCHEN KONSULATE IN ASIEN.
+## ГЛАВА 8. РУССКИЕ КОНСУЛЬСТВА В АЗИИ.
 
-Zum Verständnis der politischen und handelspolitischen Lage in der Mongolei sei hier näher auf die Organisation der russischen Konsuln in der Mongolei eingegangen.
+Для понимания политического и торгово-политического положения в Монголии следует подробнее остановиться на организации русской консульской службы в этой стране.
 
-Durch die Energie und Unternehmungslust der sibirischen Kaufleute hatte sich der russische Handel in der Mongolei ohne jede staatliche Hilfe ausgebreitet. Es gab zwar schon seit 1860 eine russische Konsulatsvertretung in Urga, der 1872 Konsul Schichmarew vorstand, und die in letzter Zeit durch Generalkonsul Luba geleitet wurde, 1913 wurde dann das Konsulat in ein Generalkonsulat verwandelt mit einem Ministerresidenten an der Spitze. Im allgemeinen aber waren die russischen Kaufleute durch die Größe des Verwaltungsbezirkes, der dem Konsulat von Urga unterstellt war, auf sich selber angewiesen. Ein Blick auf die Karte zeigt, daß für einen solchen Riesendistrikt auch die Energie eines Luba nicht ausreichen konnte. Es ist den Kennern der Verhältnisse allgemein bekannt, daß die russischen Konsuln, durch ihre allgemeine Vorbildung behindert, schwerlich sich um den russischen Handel und dessen Ausdehnung kümmern konnten, und tatsächlich hört man von allen Seiten Klagen, daß die Konsulate nicht das leisteten, was man von ihnen erwartete. Mit Unrecht, denn hieran sind die Konsuln selbst zum kleinsten Teil schuld, sondern ihre rein diplomatische Ausbildung. Die Vorschriften über die Tätigkeit der Konsuln im russischen Konsulatsdienst sind für alle Konsulate gleich und zum größten Teil veraltet. Es wird hierbei absolut kein Unterschied zwischen den Konsuln in Paris und Urga oder Berlin und Teheran gemacht, alles wird über einen Kamm geschoren. Richtig ist es ja, daß die Vorschriften über den Konsulatsdienst drei ganze Kapitel über die Tätigkeit der Konsuln in China und Korea enthalten, aber alle drei Kapitel geben nur allgemeine Hinweise auf die russisch-chinesischen Verträge. Hieraus sollte man schließen, daß den russischen Konsuln ein möglichst weiter Spielraum für die Betätigung ihrer Selbstständigkeit gegeben werden soll, aber dem ist nicht so. Wer die russischen Verhältnisse kennt, weiß, daß der Buch-
+Благодаря энергии и предприимчивости сибирских купцов русская торговля распространилась в Монголии без какой-либо государственной помощи. Правда, уже с 1860 года в Урге существовало русское консульское представительство, которое в 1872 году возглавлял консул Шишмарёв, а в последнее время им руководил генеральный консул Люба. В 1913 году консульство было преобразовано в генеральное консульство во главе с министром-резидентом. Однако в целом русские купцы из-за огромных размеров административного округа, подчинённого консульству в Урге, были предоставлены самим себе. Достаточно взглянуть на карту, чтобы понять, что для такого громадного округа не хватило бы даже энергии Любы. Всем, кто знаком с местными условиями, хорошо известно, что русские консулы в силу характера полученного ими образования едва ли могли уделять должное внимание русской торговле и её расширению. И действительно, со всех сторон слышатся жалобы на то, что консульства не делают того, чего от них ожидают. Но эти упрёки несправедливы, поскольку сами консулы виноваты в этом меньше всего. Причина заключается в их исключительно дипломатической подготовке. Правила, регулирующие деятельность консулов на русской консульской службе, одинаковы для всех консульств и большей частью устарели. При этом не делается совершенно никакого различия между консулами в Париже и Урге или в Берлине и Тегеране — всех стригут под одну гребёнку. Правда, правила консульской службы содержат целых три главы, посвящённые деятельности консулов в Китае и Корее, но все эти главы ограничиваются лишь общими указаниями на русско-китайские договоры. Из этого можно было бы заключить, что русским консулам предоставляется как можно более широкая свобода самостоятельных действий, однако в действительности это не так. Всякий, кто знаком с российскими порядками, знает, что буква закона,
 
 Лист 28.
 
 ![112-lininfa.jpg](112-lininfa.jpg)
 
-Lininfa auf seinem Hofe. Im Hintergrund unser gemeinsames Schlafhaus.
+Лининфа в своём дворе. На заднем плане — дом, в котором мы жили и спали.
 
 ![112-kaufmann.jpg](112-kaufmann.jpg)
 
-Der chinesische Kaufmann Scho-Su-Schi vom Tonki-Nor.
+Китайский купец Шо-Су-Ши с озера Тонки-Нур.
 
 Лист 29.
 
 ![112-kaufmannsladen.jpg](112-kaufmannsladen.jpg)
 
-Chinesischer Kaufmannsladen und Hof.
+Китайская торговая лавка и двор.
 
 <a id="113">**-- 113 --**</a>
 
-stabe, zum Paragraphen zusammengesetzt der Gott ist, zu dem die gesamte russische Bureaukratie betet. Was nicht bis ins Kleinste vorgeschrieben ist, wird nicht gemacht.
+облечённая в форму параграфа, — это бог, которому поклоняется вся русская бюрократия. То, что не предписано до мельчайших подробностей, не делается.
 
-Die Konsuln in China und Korea sind auf den diplomatischen Dienst ganz speziell eingeschult und unterstehen einzig und allein dem russischen Ministerium des Äußeren, mit handelspolitischen Wissenschaften sind sie nicht allzusehr belastet, daher verdankt auch Rußland in Asien häufig seinen Konsuln seine großen diplomatischen Erfolge, und Mißerfolge im Handel, obwohl, wenn die militärischen Kräfte Rußlands und Chinas in etwa gleich wären, den chinesischen modernen Diplomaten manche Schlappe erspart bliebe. Wie so häufig, entscheidet auch hier, trotz aller diplomatischen Kunstgriffe der gelben Herren, das Recht des stärkeren und das wissen Rußlands Konsuln geschickt und gründlich auszunutzen. Auffallend ist es, daß drei der in der inneren Mongolei tätigen Konsuln Schüler der deutschen Petersburger Petri-Paul-Schule sind.
+Консулы в Китае и Корее проходят специальную подготовку исключительно для дипломатической службы и подчиняются только российскому Министерству иностранных дел. Знаниями в области торговой политики они не слишком обременены. Поэтому Россия в Азии нередко обязана своим консулам крупными дипломатическими успехами и неудачами в торговле. Впрочем, если бы военные силы России и Китая были приблизительно равны, современным китайским дипломатам удалось бы избежать многих поражений. Как это часто бывает, и здесь, несмотря на все дипломатические ухищрения жёлтых господ, решает право сильного, и русские консулы умеют ловко и основательно пользоваться этим обстоятельством. Примечательно, что трое консулов, действующих во Внутренней Монголии, были воспитанниками немецкой школы Петра и Павла в Петербурге.
 
-Auf Grund der einseitigen diplomatischen Ausbildung der Konsuln haben denn auch die russischen Handelsinteressenten, Börsenkomitees, Handelspalaten, Exportpalaten sich zusammengeschlossen, um nun ihrerseits ihre eigenen Interessen energisch zu vertreten. Die Gründe für das Fiasko dieser Kapitalistengruppen werde ich Gelegenheit haben, an anderer Stelle zu besprechen. Jedenfalls setzten es obige Interessenten durch, daß für die äußere Mongolei ein russischer Handelsagent mit seinem Sitz in Urga ernannt wurde. Herr Andrei Pawlowitsch Balaban, der neu ernannte Handelsagent, nahm sich denn auch des russischen Handels an, versuchte, ein russisches Handelsmonopol in der Mongolei zu errichten, und geriet durch seine Forderungen in Konflikt mit den Mongolen, die sich nicht ganz in die Hände der Russen geben wollten. Die russische höhere Diplomatie, durch den Ausbruch des Balkankrieges in ihrer Aktionsfreiheit im fernen Osten stark behindert, akzeptierte schließlich durch Exzellenz Iwan Karostowetz den von den Mongolen abgeänderten Handelsvertrag, der von A. P. Balaban aufs heftigste bekämpft wurde. Die alte Antipathie des Handelsagenten "gegen das Ministerium mit den weißen Hosen", wie er in seinen Schriften des öfteren die Herren vom Ministerium des Äußeren betitelt, kam hier wiederum zum Durchbruch. Mittlerweile war das russische Militär in der äußeren Mongolei eingerückt, und jetzt redete das Kriegsministerium auch schon mit. Dem geschickten Beobachter konnte es nicht entgehen, daß der Kampf bald auf der ganzen Linie entbrannte. Die Animosität der einzelnen Ministerien gegeneinander trat bei deren Vertretern in der äußeren Mongolei klar zu Tage und manch geschickt ein-
+Вследствие односторонней дипломатической подготовки консулов представители русских торговых кругов, биржевые комитеты, торговые и экспортные палаты объединились, чтобы энергично отстаивать собственные интересы. О причинах неудачи этих капиталистических объединений мне ещё представится случай рассказать в другом месте. Во всяком случае, упомянутым торговым кругам удалось добиться назначения для Внешней Монголии русского торгового агента с резиденцией в Урге. Господин Андрей Павлович Балабан, вновь назначенный торговый агент, деятельно взялся за развитие русской торговли, попытался установить русскую торговую монополию в Монголии и своими требованиями вступил в конфликт с монголами, которые не желали полностью отдавать себя в руки русских. Высшая российская дипломатия, свобода действий которой на Дальнем Востоке была сильно ограничена начавшейся Балканской войной, в конце концов в лице его превосходительства Ивана Коростовца приняла торговый договор с поправками, внесёнными монголами, против которого А. П. Балабан выступал самым решительным образом. Здесь вновь проявилась давняя неприязнь торгового агента к «министерству белых штанов», как он неоднократно именовал в своих сочинениях господ из Министерства иностранных дел. Между тем во Внешнюю Монголию вступили русские войска, и теперь своё слово стало говорить также Военное министерство. Внимательному наблюдателю было нетрудно заметить, что вскоре борьба разгорелась по всему фронту. Взаимная неприязнь отдельных министерств отчётливо проявлялась в отношениях между их представителями во Внешней Монголии, и немало искусно начатых
 
 <a id="114">**-- 114 --**</a>
 
-geleitete Aktion scheiterte nur daran, daß die einzelnen Ressorts nicht zusammen Hand in Hand arbeiten wollten.
+мероприятий терпело неудачу лишь потому, что отдельные ведомства не желали действовать сообща.
 
-Um auf das Konsulat von Urga zurückzukommen, hatte Rußland das Recht, nach § 8 des Vertrages von Peking vom 14. November 1860 in Kaschgar und Urga je ein Konsulat zu errichten, um über die Aufführung der zugewanderten Kaufleute zu wachen, die nach den Gesetzen des Landes, zu denen sie gehörten, zu bestrafen und abzuurteilen waren. Dieses Recht wurde im Vertrag von Ili vom 12. Februar 1881 in § 10 noch auf die Städte Kobdo, Uljasutai, Chami, Urumschi und Gutschen erweitert, allerdings mit der Einschränkung, Konsulate sollten nur dann errichtet werden dürfen, wenn eine wirkliche Bedürfnisfrage vorliege und nachdem dafür ein Einverständnis mit der chinesischen Regierung erzielt worden sei. Dieser Punkt erwies sich in den Händen der chinesischen Politiker als ein ganz vorzüglicher Bremsparagraph, bis sich Rußland schließlich, auf das Recht des Stärkeren pochend, über alle Paragraphen und Punkte wegsetzte und dort, wo es glaubte, eine diplomatische Vertretung zu benötigen, diese einfach einführte, ohne sich um den Widerspruch der lokalen chinesischen Behörden und des Auswärtigen Amtes in Peking zu kümmern. "Hier sind wir und hier bleiben wir" war ihre Devise, und sie blieben. Den Chinesen wurde es allmählich bei diesem Vorgehen ungemütlich, und sie kündigten den abgelaufenen Ilivertrag genau zu der vorgesehenen Frist und weigerten sich, auf eine Erneuerung desselben einzugehen. Aber die russischen Diplomaten wußten sich zu helfen. Prompt erneuerten sie ihrerseits einseitig den Vertrag im Jahre 1911, ohne sich um den Widerspruch der Chinesen zu kümmern, um weitere zehn Jahre. "Right or wrong my country" war hier die Losung, und der einseitig erneuerte Ilivertrag blieb einstweilen, durch vorgeschobene Kasakenregimeuter kräftig unterstützt, bestehen, bis ein neuer Handelsvertrag zustande kam, ohne daß die anderen interessierten Mächte es gewagt hätten, dagegen zu opponieren. 1905 eröffneten die Russen ihr Konsulat in Uljasutai unter Konsul Boley- schew. Hierzu gehörte der Uljasutai-, der Kobdo- und Uranchai-Bezirk. 1912 wurde der Kobdo-Bezirk abgetrennt und in Kobdo selbst von Generalkonsul Luba, dem bald der Konsul Kusminski folgte, das neue Konsulat eröffnet. Ebenso eröffnete Luba unter Bedeckung von 25 Kasaken das Konsulat von Charusumé, auf der Karte Tulta genannt.
+Возвращаясь к консульству в Урге, следует отметить, что согласно § 8 Пекинского договора от 14 ноября 1860 года Россия получила право учредить по одному консульству в Кашгаре и Урге для надзора за поведением прибывших туда купцов, которые подлежали суду и наказанию по законам своей страны. По § 10 Илийского договора от 12 февраля 1881 года это право было распространено также на города Кобдо, Улясутай, Хами, Урумчи и Гучен, однако с оговоркой, что консульства могут учреждаться лишь при наличии действительной необходимости и после достижения соответствующего соглашения с китайским правительством. Этот пункт оказался в руках китайских политиков превосходным средством сдерживания, пока Россия, наконец, ссылаясь на право сильного, не стала попросту игнорировать все параграфы и положения договора и учреждать дипломатические представительства там, где считала их необходимыми, не обращая внимания на возражения местных китайских властей и Министерства иностранных дел в Пекине. «Мы здесь и здесь останемся» — таков был их девиз, и они оставались. Подобные действия постепенно стали вызывать у китайцев серьёзное недовольство, и они в установленный срок заявили о прекращении действия Илийского договора и отказались его продлевать. Но русские дипломаты нашли выход. В 1911 году они незамедлительно в одностороннем порядке продлили договор ещё на десять лет, не обращая внимания на возражения китайцев. «Права или не права моя страна» — таков был здесь лозунг, и односторонне продлённый Илийский договор пока продолжал действовать, получив весомую поддержку выдвинутых вперёд казачьих полков, вплоть до заключения нового торгового договора. При этом ни одна из других заинтересованных держав не осмелилась выступить против. В 1905 году русские открыли консульство в Улясутае во главе с консулом Болейшевым. В его округ входили Улясутайский, Кобдоский и Урянхайский районы. В 1912 году Кобдоский округ был выделен, и в самом Кобдо генеральный консул Люба открыл новое консульство, которое вскоре возглавил консул Кузьминский. Точно так же Люба под охраной 25 казаков открыл консульство в Харусумэ, обозначенном на карте под названием Тульта.
 
-Dieses Vorgehen war ebenso zweckmäßig, wie eine direkte Vertragsverletzung und Vergewaltigung. Urga ist das Zentrum der mongolischen Politik und des Handels der äußeren Mongolei, rings umgeben von einer sich intensiv ausbreitenden chinesischen Kolonisation. Uljasutai liegt in seiner politischen Lage nicht so günstig wie Urga, da heute nach der Vertreibung der Chinesen die einflußreichste Persönlichkeit in der Mon-
+Эти действия были столь же целесообразными, сколь и прямым нарушением договора и насильственным навязыванием своей воли. Урга является центром монгольской политики и торговли Внешней Монголии и со всех сторон окружена районами интенсивно расширяющейся китайской колонизации. Политическое положение Улясутая не столь выгодно, как Урги, поскольку теперь, после изгнания китайцев, наиболее влиятельная личность в Мон-
 
 <a id="115">**-- 115 --**</a>
 
-golei, Dsalchensen-Gegen, in seinem Kloster 300 Werst von Uljasutai lebt. Der neue Gouverneur, der heute an Stelle von Zezen-Beese, der ins Finanzministerium berufen wurde, in Uljasutai residiert, wird wohl schwerlich viel Selbständigkeit entwickeln. Kobdo ist zerstört, und die paar russischen Händler werden sich wohl kaum dort aufhalten. Der Konsul lebt einstweilen mit seinen 500 Kosaken in Zelten und Jurten, bis die neue Stadt gebaut oder die alte zerstörte Stadt wieder hergestellt worden ist. Seine politische Tätigkeit scheint sich darauf beschränken zu wollen, die Chinesen an einem nochmaligen Bindringen in den Kobdo- . Bezirk zu hindern. Charusumé (Tulta) ist heute eigentlich der wichtigste Punkt in dieser Gegend. Hier sitzt der Herzog Palta-Wan, der treu mit dem gesamten Altai-Bezirk bei den Chinesen aushält. Die Tätigkeit des Konsuls beschränkt sich auch dort auf ein Beobachten der politischen und militärischen Vorgänge in Charusumé und Umgebung, da die drei oder vier noch lebenden russischen Untertanen eines Konsulats für ihren Handel wohl kaum bedürfen.
+голии, Джалхансен-гэгэн, живёт в своём монастыре в 300 верстах от Улясутая. Новый губернатор, который теперь пребывает в Улясутае вместо Цэцэн-Бэйсэ, назначенного в Министерство финансов, едва ли сумеет проявить большую самостоятельность. Кобдо разрушен, и немногочисленные русские торговцы вряд ли станут там задерживаться. Консул пока живёт со своими 500 казаками в палатках и юртах, пока не будет построен новый город или восстановлен старый, разрушенный. Его политическая деятельность, по-видимому, сводится к тому, чтобы не допустить повторного проникновения китайцев в Кобдоский округ. Харусумэ (Тульта) в настоящее время, собственно говоря, является важнейшим пунктом в этой области. Здесь находится князь Палта-ван, который вместе со всем Алтайским округом сохраняет верность китайцам. Деятельность консула и здесь ограничивается наблюдением за политическими и военными событиями в Харусумэ и его окрестностях, поскольку три или четыре оставшихся в живых русских подданных едва ли нуждаются в консульстве для ведения своей торговли.
 
-Das Konsulat in Uljasutai war, als ich es zum ersten Male sah, eine schmutzige chinesische Fansa mit Papierfenstern. Konsul Dolbyschew selbst lebte einige Jahre sogar in einer mongolischen Jurte und wurde von der chinesischen Behörde in Uljasutai nicht anerkannt. Ein solches Wohnen des Konsuls trug gerade nicht zur Vermehrung des russischen Ansehens bei den Chinesen bei. Schließlich war denn auch die Bedürfnisfrage brennend geworden, aber die Duma hatte noch keine Zeit gefunden, die Gelder zum Umbau resp. Neubau des Konsulats Uljasutai zu bewilligen. Da griff der Konsulatssekretär Xionin kurz vor der Urlaubsreise des Konsuls Walter zu folgenden Mitteln.
+Консульство в Улясутае, когда я впервые его увидел, помещалось в грязной китайской фанзе с бумажными окнами. Сам консул Долбышев несколько лет даже жил в монгольской юрте и не был признан китайскими властями Улясутая. Подобные условия проживания консула отнюдь не способствовали укреплению престижа России в глазах китайцев. В конце концов необходимость улучшения условий стала настоятельной, однако Дума всё ещё не нашла времени выделить средства на перестройку или постройку нового здания консульства в Улясутае. Тогда секретарь консульства Ксионин незадолго до отъезда консула Вальтера в отпуск прибег к следующему способу.
 
-Herr Xionin ließ fünf oder sechs Vertreter der größten chinesischen Firmen zu sich rufen und bat sie, da das Konsulatsgebäude doch das Eigentum eines Chinesen sei, die nötige Summe für den Umbau vorzuschießen. Die Chinesen erbaten sich einen Tag Bedenkzeit, darauf erklärten sie dem Konsulatssekretär, sie würden die verlangte Summe vorschießen, wenn er sich verpflichtete, sie im Uranchai-Bezirk, wo diese Chinesen mit Hunderttausenden Lans interessiert wären, zu schützen, und die Plünderung ihrer Läden dort zu verhindern, was Xionin auch versprach. Die Chinesen garantierten daraufhin die Bausumme und zahlten diese ratenweise ein. Trotzdem plünderten die Mongolen die Läden der betreffenden Firmen im Uranchai-Bezirk, ohne daß die Chinesen bei dem Herrn Xionin die versprochene Hilfe fanden. Sie verloren ihr Vermögen und waren schließlich auch noch verpflichtet, die letzten Ratenzahlungen zur Fertigstellung des Baues zu leisten. Bei ihrer offiziellen Beschwerde im russischen Konsulat wurden sie einfach aus dem Konsulat verwiesen. Mein Gewährsmann mußte, um überhaupt
+Господин Ксионин велел пригласить к себе пять или шесть представителей крупнейших китайских торговых фирм и попросил их авансировать необходимую для перестройки сумму, поскольку здание консульства всё равно принадлежало китайцу. Китайцы попросили день на размышление, после чего заявили секретарю консульства, что готовы предоставить требуемую сумму при условии, что он обязуется защищать их интересы в Урянхайском округе, где у этих китайцев были вложены сотни тысяч лан, и не допускать разграбления их лавок. Ксионин дал такое обещание. После этого китайцы гарантировали предоставление средств на строительство и начали вносить их частями. Тем не менее монголы разграбили лавки соответствующих фирм в Урянхайском округе, а китайцы так и не получили обещанной помощи от господина Ксионина. Они потеряли своё состояние и в конце концов оказались ещё и обязаны выплатить последние взносы на завершение строительства. Когда они подали официальную жалобу в русское консульство, их попросту выставили за дверь. Моему осведомителю, чтобы вообще
 
 <a id="116">**-- 116 --**</a>
 
-zahlen zu können, sein Brennholz --- Brennholz besitzt in Uljasutai während der Winterzeit sehr großen Wert --- verkaufen. Als aber die Uranschaizen auch die Russen bedrohten, nachdem sie den chinesischen Handel glücklich zur stillen Freude des russischen Konsulatssekretärs vernichtet hatten, wurden von Herrn Xionin vier Kasaken abgeschickt, die ohne Widerstand der Mongolen die überlebenden chinesischen Angestellten jener Firmen, die zum Ausbau des Konsulats Geld beigesteuert hatten, über die russische Grenze geleiteten. Das Konsulatsgebäude war bei unserer Ankunft in Uljasutai beinahe fertig, und Herr Xionin fuhr nach den Anstrengungen der diplomatischen Kampagne nach Südfrankreich, um sich dort auf sein diplomatisches Examen vorzubereiten. Hinter ihm her schallten die Verwünschungen der ausgeplünderten und ruinierten chinesischen Kaufleute. Aber trotz alledem kann man dem Mann in seinem fanatischem Haß gegen alles nicht rein Nationalrussische, obwohl selber ein Fremdstämmiger, wegen seiner aufs Praktische aufgebauten Politik eine gewisse Anerkennung nicht versagen. Die Tätigkeit der russischen Konsuln in der Mongolei bestand lange Zeit einfach darin, daß sie mit mehr oder weniger Energie und persönlichem Interesse auf die Einhaltung der Verträge achteten,. Dazu gehörte eben keine besondere Diplomatie. Sie fußten, durch die ganze Organisation des Konsulatsdienstes veranlaßt, auf dem Vergangenen, und beschränkten sich darauf, den etwa einlaufenden Klagen der russischen Untertanen so gut es ging abzuhelfen.
+иметь возможность заплатить, пришлось продать свои запасы дров, которые в Улясутае зимой представляют большую ценность. Но когда урянхайцы стали угрожать и русским, после того как к тайной радости русского секретаря консульства им удалось уничтожить китайскую торговлю, господин Ксионин отправил четырёх казаков. Те без какого-либо сопротивления со стороны монголов сопроводили через русскую границу уцелевших китайских служащих тех фирм, которые пожертвовали деньги на перестройку консульства. К нашему прибытию в Улясутай здание консульства было почти готово, а господин Ксионин после напряжённой дипломатической кампании отправился на юг Франции, чтобы подготовиться там к дипломатическому экзамену. Вслед ему неслись проклятия разграбленных и разорённых китайских купцов. Но, несмотря на всё это, нельзя отказать этому человеку в известном признании за практическую направленность его политики, хотя он, сам будучи инородцем, питал фанатическую ненависть ко всему, что не было чисто русским по национальности. Деятельность русских консулов в Монголии долгое время сводилась попросту к тому, что они с большей или меньшей энергией и личной заинтересованностью следили за соблюдением договоров. Для этого, собственно говоря, не требовалось особого дипломатического искусства. В силу самой организации консульской службы они опирались на прежние порядки и ограничивались тем, что по мере возможности старались удовлетворять поступавшие жалобы русских подданных.
 
-Die geschickten chinesischen Diplomaten nutzten selbstverständlich ein solches Verhalten der Konsulatsbehörden gründlich aus, die russischen Händler versuchten trotz aller Schikanen der Chinesen ihr Ziel auf hundert krummen Wegen zu erreichen, und seit langer Zeit war eine allgemeine Spannung durch den vollständigen Niedergang des russischen Handels eingetreten, die schließlich zur Katastrophe führen mußte. Die russischen Konsuln der jüngeren Generation richteten Note auf Note an ihren Gesandten nach Peking oder an ihre Regierung nach Petersburg. China kümmerte sich aber wenig um all diese papiernen Drohungen, war doch das Ansehen Rußlands durch den russisch-japanischen Krieg bei der gelben Rasse stark gesunken.
+Искусные китайские дипломаты, разумеется, в полной мере пользовались подобным поведением консульских властей. Русские торговцы, несмотря на всевозможные притеснения со стороны китайцев, пытались добиться своих целей сотней окольных путей. Уже давно полный упадок русской торговли породил всеобщую напряжённость, которая в конце концов неизбежно должна была привести к катастрофе. Русские консулы молодого поколения отправляли одну ноту за другой своему посланнику в Пекине или своему правительству в Петербурге. Однако Китай мало обращал внимания на все эти бумажные угрозы, ведь престиж России среди жёлтой расы сильно упал после Русско-японской войны.
 
-Man stelle sich nun die Lage der russischen Konsuln in der äußeren Mongolei vor. Bis vor kurzem in schlechten Gebäuden untergebracht, nur mit solchen Möbeln versehen, die sie hier und da von einem chinesischen Großkaufmann, der ihnen zum Dank verpflichtet war, geschenkt erhalten oder von chinesischen Handwerkern hatten anfertigen lassen, ohne tägliche Zeitungen und Telegramme, die sie schnell von allem, was in ihrem Bezirk vorgeht, unterrichten könnten, sind sie beauftragt, die Interessen der russischen Untertanen zu wahren, die selbst weit in einem
+Представим теперь положение русских консулов во Внешней Монголии. До недавнего времени они размещались в плохих зданиях, обставленных лишь той мебелью, которую им дарили в благодарность крупные китайские купцы или которую они заказывали китайским ремесленникам. Не имея ни ежедневных газет, ни телеграфных сообщений, которые позволяли бы им быстро узнавать обо всём происходящем в их округе, они должны защищать интересы русских подданных, разбросанных по огромной
 
 <a id="117">**-- 117 --**</a>
 
-großen Bezirk zerstreut leben und die im Durchschnitt in kultureller Beziehung nicht weit über den Mongolen und tief unter dem chinesischen Durchschnittskaufmann stehen; gibt es doch viele unter den russischen Händlern, die heute noch wenig Vertrauen zu ihren Konsuln haben und andere, die allen Grund haben, sich vor den Konsuln zu verstecken. Der Konsul soll den Mittelpunkt der Kolonie bilden, in dessen Händen alle Fäden politischer, sowie handelspolitischer Art zusammenlaufen, aber dies ist bei der Größe des Bezirkes leider unmöglich. So sind die statistischen Angaben, die die Konsuln von ihren eigenen Untertanen über ihr Handeln, ihren Umsatz, die Art des Handels erhalten, alle mit großer Vorsicht aufzunehmen, da, wie ich selbst feststellen konnte, viele russische Groß- und Kleinhändler falsche Angaben über Güte, Bezugsquelle und besonders über die Gangbarkeit der Waren machen, weil sie fürchten, durch die richtigen Angaben ihren Konkurrenten eventuelle Handhaben zu geben. Für gewöhnlich macht der Konsul nur dann die Bekanntschaft seiner Landsleute, wenn sie selber zu ihm kommen, um ihn zu bitten, ihre Interessen wahrzunehmen, oder aber, wenn von den mongolischen oder chinesischen Behörden Klagen gegen sie erhoben werden. In solchen Fällen ist dann der Konsul Richter und Schiedsrichter zu gleicher Zeit. Es hält natürlich bei der Lage der Dinge schwer, wenn der Konsul nicht schon durch vorhergehende Erfahrung mit seinem russischen Landsmann bekannt und mit seiner mehr oder minder ehrlichen Veranlagung vertraut ist, das Recht vom Unrecht zu unterscheiden, und häufig hört man Klagen wie: "Unser russischer Konsul entscheidet gegen uns und für die Mongolen oder Chinesen". Dann aber hat meistens der Konsul mit seinem salomonischen Urteil das richtige getroffen. Doppelt schwer für den Konsul ist es, bei der verzwickten Handelslage und den Kreditverhältnissen mit ihren Wucherzinsen, die mehr oder minder versteckt vom Verkäufer bei Kreditgewährung erhoben werden, richtig zu entscheiden, da den meisten Herren die juristische Vorbildung vollständig abgeht. Bei schweren Verbrechen saßen zur Zeit der Chinesenherrschaft der russische Konsul und der Dsurgan für fremde Angelegenheiten gemeinsam zu Gericht, bei kleinen Vergehen auf den Chochuni ritt der Dolmetscher, recht häufig ein Burät aus der Dolmetscherschule in Urga und ein chinesischer Schreiber hin, um die Sache zu untersuchen. Jetzt sind an Stelle der Chinesen die entsprechenden mongolischen Beamten vertreten. --- Ein solches vorzüglichesVerhältnis, wie es z. B. zwischen der Deutschen Kolonie in Moskau und ihrem leider zu früh verstorbenen Generalkonsul Dr. Kohlhaas bestand, wäre auch beim besten Willen in Uljasutai und Kobdo nicht zu erreichen, aber in Urga, wo in der Stadt selbst eine Menge russischer Untertanen leben, erstrebenswert.
+территории. При этом последние по своему среднему культурному уровню ненамного превосходят монголов и значительно уступают среднему китайскому купцу. Ведь среди русских торговцев немало таких, кто и поныне мало доверяет своим консулам, а есть и те, у кого имеются все основания скрываться от них. Консул должен быть центром русской колонии, в руках которого сходятся все нити политической и торгово-политической деятельности, но при огромных размерах округа это, к сожалению, невозможно. Поэтому ко всем статистическим сведениям, которые консулы получают от собственных подданных об их торговле, оборотах и характере торговых операций, следует относиться с большой осторожностью. Как я сам убедился, многие русские крупные и мелкие торговцы сообщают ложные сведения о качестве товаров, источниках их приобретения и особенно об их ходкости на рынке, опасаясь, что достоверная информация может дать преимущества конкурентам. Обычно консул знакомится со своими соотечественниками лишь тогда, когда они сами приходят к нему с просьбой защитить их интересы или когда монгольские либо китайские власти предъявляют им какие-либо обвинения. В таких случаях консул одновременно выступает и судьёй, и третейским посредником. При существующем положении дел ему, разумеется, трудно отличить правого от виноватого, если он прежде не был знаком со своим русским соотечественником и не знал, насколько тот честен. Поэтому нередко можно услышать жалобы вроде: «Наш русский консул решает дело не в нашу пользу, а в пользу монголов или китайцев». Но в большинстве случаев консул своим соломоновым решением попадает в самую точку. Вдвойне трудно ему вынести правильное решение при запутанных торговых отношениях и кредитных обязательствах с ростовщическими процентами, которые продавцы при продаже в кредит взимают более или менее скрытым образом, поскольку большинство консулов совершенно не имеют юридической подготовки. Во времена китайского владычества при рассмотрении тяжких преступлений русский консул и представители цзургана по иностранным делам заседали в суде совместно. Для расследования мелких правонарушений в хошуны отправлялись переводчик, весьма часто бурят, окончивший школу переводчиков в Урге, и китайский писарь. Теперь вместо китайцев в таких разбирательствах участвуют соответствующие монгольские чиновники. --- Столь прекрасных отношений, какие существовали, например, между немецкой колонией в Москве и её, к сожалению, безвременно скончавшимся генеральным консулом доктором Кольхаасом, в Улясутае и Кобдо невозможно было бы добиться даже при самом большом желании. Однако в Урге, где в самом городе проживает множество русских подданных, к этому следовало бы стремиться.
 
 <a id="118">**-- 118 --**</a>
 
-## KAPITEL 9. CHINESISCHES GESCHÄFTSGEBAREN UND HANDELSPOLITIK.
+## ГЛАВА 9. КИТАЙСКИЕ ТОРГОВЫЕ ОБЫЧАИ И ТОРГОВАЯ ПОЛИТИКА.
 
-Um die Wut der Mongolen gegen die chinesischen Beamten und auch gegen die chinesischen Kaufleute zu verstehen, sie hier kurz ein Überblick über das Geschäftsgebaren der Chinesen und als typisches Beispiel die Entstehungsgeschichte der chinesischen Firma Da-Schen-Kui erzählt.
+Чтобы понять ярость монголов по отношению к китайским чиновникам, а также к китайским купцам, приведём здесь краткий обзор торговых обычаев китайцев и в качестве характерного примера расскажем историю возникновения китайской фирмы Дашэнкуй.
 
-Die Chalcha-Mongolen zerfallen in vier Chanate: 1. Dsa-Ssak-Tu-Chan. 2. Tusché-Tu-Chan. 3. Zeezen-Chan. 4. Sain-Noin-Chan.
+Халха-монголы делятся на четыре ханства: 1. Дзасагту-хан. 2. Тушэту-хан. 3. Цэцэн-хан. 4. Сайн-Нойн-хан.
 
-In den drei ersten Chanaten hatte ausschließlich die Firma Tarchin- Chu das Monopol, im Sain-Noin-Aimak handelte die Firma Kobdo- Nasdu, und in der Stadt Kobdo selbst die Firma Archan, von der bei der Eroberung der Stadt Kobdo beinahe alle Angestellten, etwa 150, getötet wurden. --- Diese Handelshäuser, Tunchi genannt, hatten den ganzen Handel monopolisiert. Sie setzten Silbergeld, sogenanntes "Schwarzes Silber" im Gegensatz zum "Hamburger Silber" in Kurs. Dieses schwarze Silber hatte an seinem unteren Teil eine Bleifüllung, die Mongolen bekamen dieses Silber mit der Bleifüllung ausgezahlt; wollten aber die Mongolen mit demselben Silber, was sie vielleicht eine Stunde vorher von derselben Firma erhalten hatten, bezahlen, so entfernten die chinesischen Händler erst das Blei. Da nun in der Mongolei die Zahlungen mit Silber nach Gewicht geleistet werden, so hatten die Mongolen einen doppelten Verlust, und zwar beträgt der Verlust des Mongolen auf diese Weise an 5 Lan Silber 1 bis 1 1/2 Lan. Verweigern konnten die Mongolen ein solches Silber nicht, da die Chochun- Leute verpflichtet waren, nur bei dem Tunschi ihres Bezirkes oder bei von diesen abhängigen chinesischen Geschäftsleuten zu kaufen, auch wenn sie die Sachen anderwärts billiger hätten haben können. So kostete z. B. eine Kiste schwarzer Plattentee gewöhnlich 15 Rubel, beim Tunschi 30 Rubel bei Barzahlung und auf Schuld genommen plus 35%. Da die chinesischen Kaufleute ein Interesse daran hatten daß der Chochun bei
-
-ihnen möglichst verschuldet blieb --- es war dies ja eine sichere Kapitalsanlage, die sich mit jedem Jahr verdoppelte --- so nahmen die Tunschi niemals die volle Schuldsumme zurück. Hatte z. B. ein Chochun 15 000
+В первых трёх ханствах исключительной монополией обладала фирма Тарчин-Чу, в Сайн-Нойн-аймаке торговала фирма Кобдо-Насду, а в самом городе Кобдо — фирма Архан, почти все служащие которой, около 150 человек, были убиты при взятии Кобдо. --- Эти торговые дома, называемые тунчи, монополизировали всю торговлю. Они пустили в обращение серебряные деньги, так называемое «чёрное серебро», в отличие от «гамбургского серебра». В нижнюю часть такого чёрного серебра был вставлен свинец. Монголам выдавали это серебро вместе со свинцовой вставкой, но когда монголы хотели расплатиться тем же самым серебром, которое, возможно, всего час назад получили от той же фирмы, китайские торговцы сначала удаляли свинец. Поскольку в Монголии расчёты серебром производятся по весу, монголы несли двойные потери. Таким образом, с каждых 5 лан серебра монгол терял от 1 до 1½ лана. Отказаться принимать такое серебро монголы не могли, поскольку жители хошуна были обязаны покупать товары исключительно у тунчи своего округа или у зависимых от них китайских торговцев, даже если в других местах те же товары можно было приобрести дешевле. Так, например, ящик чёрного плиточного чая обычно стоил 15 рублей, а у тунчи — 30 рублей при оплате наличными, при покупке же в долг к этой цене прибавлялось ещё 35%. Поскольку китайские купцы были заинтересованы в том, чтобы хошун оставался перед ними как можно более крупным должником, — ведь это было надёжное вложение капитала, удваивавшегося с каждым годом, — тунчи никогда не принимали всю сумму долга. Если, например, хошун задолжал 15 000
 
 <a id="119">**-- 119 --**</a>
 
-Lan Schulden und brachten die Chochun-Verwalter diese volle Summe zurück, so nahmen die Chinesen nur 10 000 Lan, für die restlichen 5000 verweigerten sie glatt die Annahme, trotz aller Bitten der Mongolen. Denn diese 5000 Lan verdoppelten sich ja bis zum nächsten Jahr. Reiste irgend ein Angestellter in Chochun, um dort Handel zu treiben oder in irgend einer anderen Angelegenheit, so hatte ihm der Chochun eine Jurte zu stellen und vier oder fünf gute Pferde mußten ständig vor seiner Jurte stehen, für die er natürlich keinen Pfennig zahlte. Er selbst bezahlte den lebenden Hammel mit 1 Lan 5 Zänn, statt 3 Lan, mit einem Wort, er lebte als großer Herr auf Kosten der Mongolen, bezahlte beinahe nichts, verlangte alles umsonst, sogar die Dienerschaft. Er selbst forderte aber für seine Waren die unverschämtesten Preise. Reiste aber irgend ein mongolischer Beamter in seinem eigenen Chochun, so war er gezwungen, bei den Tunschis abzusteigen und mußte für dies Vergnügen beinahe 3 Lan Silber 8 Zänn pro Tag bezahlen.
+лан и управляющие хошуном приносили всю эту сумму для погашения долга, китайцы принимали только 10 000 лан, а оставшиеся 5000 наотрез отказывались брать, несмотря на все просьбы монголов. Ведь к следующему году эти 5000 лан удваивались. Если какой-нибудь служащий фирмы приезжал в хошун для торговли или по любому другому делу, хошун был обязан предоставить ему юрту, а перед ней постоянно должны были стоять четыре или пять хороших лошадей, за которых он, разумеется, не платил ни копейки. Сам он платил за живого барана 1 лан 5 цяней вместо 3 лан. Словом, он жил на широкую ногу за счёт монголов, почти ничего не платил и требовал всё бесплатно, даже прислугу. За собственные же товары он назначал самые бесстыдные цены. Если же какой-нибудь монгольский чиновник путешествовал по своему собственному хошуну, он был вынужден останавливаться у тунчи и платить за это удовольствие почти 3 лана серебра 8 цяней в день.
 
-Lehrreich für dieses ganze System ist, wie schon oben erwähnt, die Geschichte der Da-Schen-Kui. Sie wurde mir in Uljasutai so erzählt, wie sie dort im Umlauf ist und von dem derzeitigen Vertreter der Firma selbst bestätigt.
+Поучительным примером всей этой системы служит, как уже говорилось выше, история фирмы Дашэнкуй. В Улясутае мне рассказали её так, как она там известна, причём этот рассказ подтвердил и тогдашний представитель самой фирмы.
 
-Drei bettelarme Chinesen lebten drei ein halb Werst von Uljasutai in einer armseligen Jurte, etwa dort, wo heute das Prachtgebäude der Firma steht. An dem größten Feiertag, dem Zagan-Zar (Weißer Monat, der unserem Neujahr entspricht) wird von den Chinesen aus dem feinsten weißen Mehl eine Art Klops gemacht, wie sie auch häufig mit Fleisch gefüllt in Europa in der Suppe gegessen werden, der Wiener nennt sie Fleischtaschkerln. Diese drei armen Teufel hatten aber nichts in ihrer Jurte als gelbe Hirse (mongolisch Dsamba.) Sie überlegten nun hin und her, wie sie zu dem für die Feiertage unbedingt nötigen Mehl kommen könnten. Schließlich begaben sie sich zu einem reichen Mongolen, der am Westtor von Uljasutai draußen auf dem Felde am Nogun-Kaschan wohnte. Sie trafen dort nur den Diener an, der ihnen nach langem Betteln und Bitten denn auch etwas Mehl überließ, dessen Wert sie später abarbeiten wollten. Als nun der Hausherr nach Hause kam, machte er seinem Diener die heftigsten Vorwürfe und schickte ihn fort, um das Mehl zurückzuverlangen. Die Chinesen hatten bei dessen Ankunft schon den Teig fertig geknetet, er meldete dies seinem Herrn, der ihm kurz und bestimmt befahl, "dann bringe den Teig her". Schweren Herzens gaben die Chinesen alles zurück und kochten sich, über ihr Mißgeschick tief niedergeschlagen, die gelbe Hirse in Wasser ab. Der ärmste Mongol kocht seine Dsamba in Thee. An demselben Abend kehrte bei ihnen ein mongolischer Lama ein, mit dem sie alles teilten, was
+Три нищих китайца жили в трёх с половиной верстах от Улясутая в убогой юрте, примерно там, где теперь стоит великолепное здание фирмы. В самый большой праздник, Цаган-Сар (Белый месяц, соответствующий нашему Новому году), китайцы готовят из лучшей белой муки нечто вроде клёцок, которые часто начиняют мясом и едят с супом, как это принято и в Европе. В Вене их называют *Fleischtascherln* — мясными клёцками с начинкой. Но у этих трёх бедняг в юрте не было ничего, кроме жёлтого проса (по-монгольски дзамба). Они долго ломали голову над тем, где раздобыть муку, без которой невозможно было обойтись в праздники. Наконец они отправились к богатому монголу, жившему за западными воротами Улясутая, на поле у Ногун-Кашана. Дома они застали только слугу, который после долгих просьб и мольбы всё-таки дал им немного муки, стоимость которой они обещали впоследствии отработать. Когда хозяин вернулся домой, он принялся жестоко бранить слугу и послал его потребовать муку обратно. К тому времени китайцы уже успели замесить тесто. Слуга сообщил об этом хозяину, но тот коротко и решительно приказал: «Тогда принеси тесто». С тяжёлым сердцем китайцы вернули всё до последнего кусочка и, глубоко удручённые своей неудачей, сварили себе на воде жёлтое просо. Даже самый бедный монгол варит свою дзамбу в чае. В тот же вечер у них остановился монгольский лама, с которым они поделились всем, что
 
 <a id="120">**-- 120 --**</a>
 
-sie noch hatten. Sie befreundeten sich auf diese Weise mit dem Lama, der am anderen Tag Weiterreisen mußte und ihnen seinen Mantelsack zur Aufbewahrung zurückließ. Als nun der Lama nach einiger Zeitimmer noch nicht zurückgekehrt war, öffneten die drei den Sack und fanden darin fünfzig Lan Silber, einige mongolische Steigbügel und verschiedene andere Kleinigkeiten. Sie beschlossen nun, mit den fünfzig Lan, den Steigbügeln und den anderen Sachen einen Handel anzufangen und dem Lama bei seiner Rückkehr sein Eigentum mit Zinsen zurückzugeben. Mit einem Teil der fünfzig Lan zahlten sie die zu kaufenden Waren bar und nahmen eine andere Partie wie üblich auf Schuld. Bald blühte das Geschäft durch die Tüchtigkeit der Drei auf, aber der Lama kam nicht wieder. Einige Zeit später schlossen sie mit dem betreffenden Fürsten des Chochuns einen sehr günstigen Vertrag ab, wodurch sie dessen alleiniger Lieferant wurden und er alles, was er und sein ganzer Chochun brauchen würde, nur bei ihnen kaufen durfte. Nur wenn sie die verlangte Ware nicht auf Lager hatten, oder in kurzer Zeit nicht beschaffen konnten, hatten seine Leute das Recht, bei irgend einem anderen Händler zu kaufen.
+у них ещё оставалось. Так они подружились с ламой, которому на следующий день нужно было продолжить путь и который оставил им на хранение свою дорожную суму. Когда спустя некоторое время лама всё ещё не вернулся, трое китайцев открыли суму и обнаружили в ней пятьдесят лан серебра, несколько монгольских стремян и разные мелочи. Тогда они решили на эти пятьдесят лан, стремена и прочие вещи начать торговлю, а когда лама вернётся, возвратить ему его имущество с процентами. Часть товаров они оплатили наличными из этих пятидесяти лан, а другую часть, как было принято, взяли в долг. Благодаря предприимчивости всех троих дело вскоре стало процветать, но лама так и не вернулся. Некоторое время спустя они заключили с князем соответствующего хошуна весьма выгодный договор, по которому становились его единственными поставщиками, а он обязывался покупать всё необходимое для себя и всего своего хошуна исключительно у них. Лишь в том случае, если нужного товара не оказывалось у них на складе или они не могли доставить его в короткий срок, его подданные получали право покупать у какого-либо другого торговца.
 
-Die Mongolen der vier Chanate hatten damals in Uljasutai eine Art Hotel, Batre-Djan genannt, auf ihre Kosten auf gebaut, damit ihre Fürsten bei ihren Besuchen in Uljasutai dort eine gute Unterkunft vorfänden. Die Leitung des Hotels wurde einem Chinesen anvertraut, der bald der Besitzer des Hotels wurde. Dieser verband sich nun mit den drei oben erwähnten Chinesen, das Geschäft dehnte sich immer mehr aus, nicht lange nachher hatten sie in den drei Chanaten Tusché\-Tu- Chan, Zeezen-Chan, Dsa-Ssak-Tu-Chan ein unbestrittenes Monopol, das sie unter dem Schutze der chinesischen Beamten immer mehr ausbauten. Heute noch wird in allen Filialen und dem Stammhause der Da-Schen-Kui-Firma am "Zagan-Zar" während des ersten Tages des Festes nur gelbe Hirse zum Andenken an die Gründung der Firma und die näheren Begleitumstände gegessen. Die Da-Schen-Kui hatte beim Ausbruch der mongolischen Revolution ein Vermögen von hundert Millionen Lan in der Mongolei und China erworben.
+В то время монголы четырёх ханств построили в Улясутае за свой счёт нечто вроде гостиницы под названием Батре-Джан, чтобы их князья во время посещений Улясутая могли найти там хорошее пристанище. Управление гостиницей доверили одному китайцу, который вскоре стал её владельцем. Затем он объединился с тремя упомянутыми выше китайцами, и их дело стало всё больше расширяться. Вскоре они приобрели бесспорную монополию в трёх ханствах — Тушэту-хана, Цэцэн-хана и Дзасагту-хана, которую под покровительством китайских чиновников продолжали всё более укреплять. И по сей день во всех отделениях и главной конторе фирмы Дашэнкуй в первый день праздника Цаган-Сар едят только жёлтое просо в память об основании фирмы и обстоятельствах, сопровождавших это событие. К началу монгольской революции фирма Дашэнкуй накопила в Монголии и Китае состояние в сто миллионов лан.
 
-Diese kleine Erzählung zeigt klar, wie die hier in der Mongolei lebenden Chinesen aus den kleinsten Anfängen hervorgegangen, mit eiserner Konsequenz ihr Ziel verfolgten und schließlich zu Vampiren der Mongolen und deren Fürsten wurden.
+Этот небольшой рассказ ясно показывает, как живущие здесь, в Монголии, китайцы, начав с самого малого, с железной последовательностью шли к своей цели и в конце концов превратились в вампиров, высасывающих соки из монголов и их князей.
 
-In der ganzen Mongolei ist mir nur ein mongolischer Fürst und Chochun bekannt, der diesem chinesischen System nicht unterlegen ist. Es ist dies der zur Zeit wegen seiner politischen Gesinnung von der neuen Regierung in Uljasutai abgesetzte Dsa-Ssak-Tu-Chan.
+Во всей Монголии мне известен лишь один монгольский князь и один хошун, которые не подчинились этой китайской системе. Это Дзасагту-хан, смещённый в настоящее время новым правительством в Улясутае за свои политические убеждения, и его хошун.
 
-Die Chinesen handhaben dieses ganze Wuchersystem mit einer Ge-
+Китайцы применяют всю эту систему ростовщичества с такой лов-
 
 <a id="121">**-- 121 --**</a>
 
-schicklichkeit, die eigentlich in ihrer logischen Ausnützung der gegebenen Umstände Bewunderung verdiente, wenn sie nicht so verabscheuungswürdig wäre.
+костью, что их умение логично использовать сложившиеся обстоятельства, собственно говоря, заслуживало бы восхищения, если бы сама эта система не была столь отвратительной.
 
-Sie gewähren Vorschüsse auf Vieh und Pelze in bestimmter Anzahl mit der Bedingung, daß sich das zu Liefernde bei Nichtlieferung im nächsten Jahr verdoppelt. Selbstverständlich kommt der faule, nachlässige Mongole niemals, auch wenn er wollte, ganz aus seinem Schuldverhältnis zum Chinesen heraus. Die Tunschis treten auch als Bankiers der mongolischen Fürsten auf. Bedürfen diese für ihre obligatorischen Reisen nach Peking Geld, so streckt es ihnen der Tunschi vor, alles, was der Fürst zu einer Reise bis Peking braucht, liefert der Tunschi, auch sorgt er für den Unterhalt des Fürsten und seines Gefolges in Peking selbst und bestreitet deren Unterhalt bis ins Kleinste. Der Tunschi hält sich dann nachher an Rindern, Schafen, Kamelen, Pferden usw. schadlos, deren Wert selbstverständlich von ihm, und zwar zu den niedrigsten Sätzen, berechnet wird. Hierbei befolgen sie manchmal noch folgenden Trick. Sie kaufen das zweijährige Vieh, lassen es aber noch ein Jahr bei dem Mongolen und unter dessen Aufsicht und Verantwortung weiden. Ist das Vieh auf diese Weise kostenlos groß gefüttert, so hat es genau den doppelten Wert von dem, den der schlaue Zopfträger dafür gezahlt oder in Anrechnung gebracht hat.
+Они выдают авансы под определённое количество скота и пушнины с условием, что в случае непоставки в установленный срок количество подлежащего сдаче в следующем году удваивается. Разумеется, ленивый и небрежный монгол никогда не может полностью избавиться от долговой зависимости от китайца, даже если бы и захотел. Тунчи выступают также в роли банкиров монгольских князей. Если последним требуются деньги для обязательных поездок в Пекин, тунчи предоставляют им необходимые средства. Всё, что нужно князю для путешествия до Пекина, поставляет тунчи. Он же заботится о содержании князя и его свиты в самом Пекине, оплачивая все их расходы до последней мелочи. Впоследствии тунчи возмещает свои затраты крупным рогатым скотом, овцами, верблюдами, лошадьми и прочим имуществом, стоимость которого, разумеется, определяет сам, причём по самым низким расценкам. При этом китайцы иногда прибегают ещё и к следующей уловке. Они покупают двухлетний скот, но оставляют его ещё на год пастись у монгола под его присмотром и ответственностью. Когда скот таким образом бесплатно выращен, он стоит уже ровно вдвое больше той суммы, которую хитрый китаец с косой за него заплатил или зачёл в счёт долга.
 
-Um die ganze Ausbeutungspolitik der paar chinesischen Firmen in der Mongolei zu verstehen, die es im Laufe von 60 Jahren verstanden haben, die ganze äußere Mongolei vollständig auszusaugen, sei hier kurz auf die Organisation der chinesischen Händler und Kaufleute, sowie auf das chinesische Kreditwesen, wie es wohl überall im Reiche der Mitte besteht, und die mongolisch-chinesischen Tauschmittel eingegangen. Über ganz China sind gewaltige Handelsvereinigungen verbreitet, an die die größten europäischen Unternehmungen, was Tatkraft und Kühnheit betrifft, nicht heranreichen. So spannt sich auch über die äußere Mongolei ein dichtes Netz der chinesischen Handelsjurten und Läden. An der Spitze einer solchen Vereinigung steht ein General-Bevollmächtigter, jeder mit seinem Hausstand und Gesinde und seiner Verwandtschaft und deren Dienerschaft, dazu gehören dann noch die Verwandtschaften und Freundschaften dieser Familienmitglieder mit ihren Bediensteten, ferner in dritter Reihe von jenen Teilhabern zweiten Grades abermals die Verwandtschaften und Freundschaften nebst Dienerschaften usw., so daß z. B. der geringste Verkäufer und der Koch eines Handelshauses nicht nur besoldete Angestellte, sondern, wie ich dies von Lininfa in Uljasutai weiß, auch Teilhaber des Geschäftes sind. Der Lohn ist gering, aber jeder der Angestellten weiß ganz genau, daß er am Ende des Jahres
+Чтобы понять всю политику эксплуатации, проводимую несколькими китайскими фирмами в Монголии, сумевшими за шестьдесят лет совершенно обобрать всю Внешнюю Монголию, следует кратко остановиться на организации китайских торговцев и купцов, а также на китайской системе кредитования, существующей, по-видимому, повсюду в Поднебесной империи, и на средствах обмена в монголо-китайской торговле. По всему Китаю распространены огромные торговые объединения, с которыми крупнейшие европейские предприятия не могут сравниться по энергии и предприимчивости. Так и всю Внешнюю Монголию покрывает густая сеть китайских торговых юрт и лавок. Во главе такого объединения стоит генеральный уполномоченный, со своей семьёй, домочадцами, родственниками и их прислугой. К ним присоединяются родственники и друзья этих членов семьи вместе со своими слугами, затем, в третьем круге, родственники и друзья этих участников второго порядка, также со своей прислугой, и так далее. Таким образом, даже самый мелкий продавец или повар торгового дома является не просто наёмным служащим, но и участником предприятия, как мне известно на примере Лининфы в Улясутае. Жалованье невелико, но каждый служащий прекрасно знает, что в конце года
 
 <a id="122">**-- 122 --**</a>
 
-voll berücksichtigt wird, genau nach seinen Leistungen. Alle sind sie untereinander eng verbunden, alle arbeiten eifrig und freudig, nur an an einem Ziel, der Firma möglichst großen Verdienst zuzuführen und sie vor Verlusten jeglicher Art zu bewahren. So verfügt eine solche Gesellschaft über eine Unmenge treu ergebener Mitarbeiter, die jedem Wink von oben gehorchen und mit ihrem Gesamtkapital ein Machtmittel darstellen, daß sich nur zu oft auch in politischer Hinsicht geltend macht. Ihr Einfluß ist nicht hoch genug anzuschlagen, und ich hatte in Uljasutai Gelegenheit, Konsul Walter auf die möglichen Folgen hinzuweisen, die eine direkte Vertreibung der chinesischen Kaufleute aus der Mongolei nach sich ziehen würde. Tatsächlich zwangen dann diese vertriebenen Kaufleute Juan-Schi-Kai, der in der mongolischen Frage gerne nachgegeben hätte, um sich Rußlands Wohlwollen zu erwerben und um sich die Niederwerfung der Südrebellen zu erleichtern, zu einer energischen Haltung Rußland gegenüber. Die Kaufleute fanden sich in Kalgan zu einer machtvollen Protest-Versammlung gegen Juan-Schi-Kais mongolische Politik zusammen, die ihn schleunigst einschwenken ließ. Die nötigen Mittel zur Fortsetzung der Kampagne wurden ihm bereitwilligst in Kalgan zur Verfügung gestellt.
+его заслуги будут полностью учтены в соответствии с результатами его работы. Все они тесно связаны между собой, все усердно и охотно трудятся ради одной цели — обеспечить фирме как можно большую прибыль и уберечь её от любых убытков. Таким образом, подобное общество располагает огромным числом преданных сотрудников, повинующихся малейшему указанию сверху, а совокупный капитал придаёт ему такую силу, которая нередко проявляется и в политической сфере. Их влияние трудно переоценить, и в Улясутае мне представилась возможность указать консулу Вальтеру на возможные последствия прямого изгнания китайских купцов из Монголии. И действительно, впоследствии эти изгнанные купцы заставили Юань Шикая, который охотно пошёл бы на уступки в монгольском вопросе, чтобы заручиться благосклонностью России и облегчить себе подавление южных повстанцев, занять решительную позицию по отношению к России. Купцы собрались в Калгане на многочисленный митинг протеста против монгольской политики Юань Шикая, что заставило его поспешно изменить курс. Необходимые средства для продолжения политической кампании были охотно предоставлены ему в Калгане.
 
-Die Tunschi oder Banken verfügen über den gewaltigsten Einfluß. China besaß bis vor nicht langer Zeit nur eine etwa um das Jahr 2600 vor Christus eingeführte, durchlöcherte kupferne Scheidemünze, zu der dann erst vor kurzem die moderne chinesische Silberwährung und Papiergeld traten. Alle größeren Bezahlungen mußten in reinen Silberbarren geleistet werden, die nach ihrem Gewicht und Silbergehalt bewertet wurden. Durch die Schwerfälligkeit eines solchen Zahlungsmodus ist es klar, daß jedermann, wenn er nicht zur Bettlergilde gehörte oder von der Hand in den Mund lebte, über ein kleines Bankkonto verfügen mußte. Ein kleiner Handwerker hat vielleicht in seinem 22. bis 25. Lebensjahre ein Bankkonto von 200 bis 300 Lan. Nun gewährt jede Bank ihren Klienten gegen einen einfachen persönlichen Revers zum Tageskurs des Diskontozinses einen Vorschuß in doppelter Höhe seines Guthabens. Mit einem solchen Betrage lassen sich aber in China und in der Mongolei bei dem herrschenden System schon ganz große Geschäfte abschließen. Die Bank vermittelt sowohl für den kleinsten Bauer, wie den Großkaufmann die Zahlung. Jederzeit kann ohne vorhergehende Kündigung die Einlage zurückgezogen werden, wobei die Zinsverrechnung bis zum Moment der Auszahlung läuft, ebenso garantiert die Bank den Klienten bei Geschäften mit unbekannten Personen oder mit Bewohnern einer anderen Provinz die Sicherheit seiner Kapitalanlage, er zahlt dafür nur einen kleinen Prozentsatz mehr, aber es erleichtert den Geschäftsumsatz um ein Gewaltiges.
+Наибольшим влиянием обладают тунчи, или банки. До сравнительно недавнего времени в Китае существовала лишь медная разменная монета с отверстием, введённая в обращение примерно в 2600 году до нашей эры, к которой только недавно добавились современные китайские серебряные деньги и бумажные банкноты. Все крупные платежи приходилось производить слитками чистого серебра, стоимость которых определялась по весу и содержанию серебра. Из-за неудобства такого способа расчётов понятно, что каждый, кто не принадлежал к числу нищих или не жил со дня на день, должен был иметь хотя бы небольшой банковский счёт. Какой-нибудь мелкий ремесленник к 22–25 годам мог накопить на банковском счёте 200–300 лан. Каждый банк предоставлял своим клиентам под простую личную долговую расписку ссуду в размере, вдвое превышавшем их вклад, по действующей на тот день учётной процентной ставке. С такой суммой в Китае и Монголии при существующей системе уже можно было совершать весьма крупные торговые сделки. Банк осуществлял платежи как для самого мелкого крестьянина, так и для крупного купца. Вклад можно было забрать в любое время без предварительного уведомления, причём проценты начислялись вплоть до момента выплаты. Кроме того, банк гарантировал клиентам сохранность вложенных средств при сделках с незнакомыми лицами или жителями других провинций. За это клиент платил лишь небольшой дополнительный процент, зато подобная система чрезвычайно облегчала торговые операции.
 
 <a id="123">**-- 123 --**</a>
 
-Die Tunschi versuchten nun auch, die neue chinesische Währung in der Mongolei einzuführen. Bisher war im Handelsverkehr das reine Silber oder der Tauschhandel üblich wie vor einigen tausend Jahren. Eigentümlicherweise gelten seit langer Zeit in der Mongolei, wie auch in anderen Teilen Chinas, reine Hamburger Silberplatten als das eigentliche Standard-Silber. Diese Silberplatten führen auf der einen Seite die den Chinesen und Mongolen bekannte Hamburger Handelsmarke, auf der anderen Seite die Wertangabe in chinesischen Schriftzeichen. Das Silber entstammt der Norddeutschen Raffinerie in Hamburg und ist wegen seiner stets gleich bleibenden reinen Qualität, wie gesagt, seit langer Zeit in der Mongolei in Umlauf. Das nun von den chinesischen Tunschis in den Handel gebrachte Silber ist, wie ich schon an anderer Stelle sagte, schlecht, oder mit Blei durchsetzt und heißt deshalb im Gegensatz zum Hamburger Silber "Schwarzes Silber". Das Silber wird im Verkehr bei zu leistender Zahlung mit der chinesischen Wage gewogen. Die russischen Kaufleute rechnen in Uljasutai 445 Lan, 7 Zänn, 6 Fin auf ein Pud Silber gleich 16,32 kg. Doch kommen auch hier einige kleine Schwankungen vor. In Urga entsprechen 448 Lan einem Pud, denn dort ist der Lan um einhalb Prozent leichter. Ein chinesisches Pfund Silber wiegt in Uljasutai 14 Lan gleich 1 3/4 Pfund Russisch, aber auf den Chochun bei den Russen 12 bis 24 Lan; man sieht, auch die russischen Händler verstehen das Geschäft der Tunschis. Das Silber wird gewöhnlich von der Platte nach dem Augenmaß in rohen Brocken abgehackt und dann gewogen. Übrigens kommt das russische Wort Rubel von dem Worte "Rubit", abhacken, her. Auch alter zerbrochener Silberschmuck wird recht häufig in Zahlung gegeben. Hieraus erklärt sich auch der reiche Silberschmuck der Mongolinnen. Sie tragen eben ihre Sparkasse, wenn auch unverzinst, auf dem Kopfe herum. So ist der Reichtum einer Familie meistens, wenn die jungen Damen nicht zu den Freudenmädchen oder Freundinnen der Chinesen gehören, an den Viehherden und dem Schmuck der wirklichen Ehefrauen zu erkennen. Ein solcherSchmuck wiegt manchmal 50 bis 60 Pfund und ist von äußerst kunstvoller Arbeit. Bei Zahlungsschwierigkeiten wird der Schmuck zerschlagen und gilt dann seinem Gewicht nach als Zahlungswert. Reines Gold ist, obwohl in der Mongolei gewonnen, erst in letzter Zeit als Zahlungsmittel aufgetreten, und zwar schwankt das Solotnik zwischen 4.50 bis 6 Rubel. Die mongolischen Fürsten und Prinzen benutzen häufig die goldenen 5- und 10-Rubelstücke zu Schmuckgegenständen. Auch schmelzen die Mongolen das Rohgold ein und verarbeiten es zu einem glatten goldenen Ring, ähnlich unserem Trauring.
+Тунчи попытались ввести в Монголии и новую китайскую денежную систему. До сих пор в торговле здесь, как и несколько тысяч лет назад, использовались чистое серебро или натуральный обмен. Любопытно, что уже давно в Монголии, как и в других частях Китая, настоящим эталоном серебра считаются пластины из чистого гамбургского серебра. На одной стороне этих серебряных пластин имеется известное китайцам и монголам гамбургское торговое клеймо, а на другой — обозначение стоимости китайскими иероглифами. Серебро происходит с Северогерманского аффинажного завода в Гамбурге и благодаря своему неизменно высокому качеству, как уже говорилось, с давних пор находится в обращении в Монголии. Серебро же, введённое в торговый оборот китайскими тунчи, как я уже отмечал в другом месте, низкого качества или содержит примесь свинца и потому называется, в противоположность гамбургскому серебру, «чёрным серебром». При расчётах серебро взвешивают на китайских весах. Русские купцы в Улясутае считают, что один пуд серебра, равный 16,32 кг, содержит 445 лан 7 цяней 6 фэней. Впрочем, и здесь встречаются небольшие отклонения. В Урге одному пуду соответствуют 448 лан, поскольку тамошний лан легче на полпроцента. Один китайский фунт серебра в Улясутае весит 14 лан, что соответствует 1¾ русского фунта, тогда как в хошунах у русских торговцев его вес составляет от 12 до 24 лан. Как видим, русские купцы тоже умеют вести дела в духе тунчи. Серебро обычно отрубают от пластины на глаз грубыми кусками, которые затем взвешивают. Кстати, русское слово «рубль» происходит от слова «рубить», то есть отрубать. Довольно часто в уплату принимают и старые сломанные серебряные украшения. Этим объясняется и обилие серебряных украшений у монголок. Они, по существу, носят свою сберегательную кассу, хотя и не приносящую процентов, прямо на голове. Таким образом, о богатстве семьи чаще всего можно судить по стадам скота и украшениям законных жён, если только молодые женщины в семье не принадлежат к числу проституток или любовниц китайцев. Такие украшения иногда весят 50–60 фунтов и отличаются чрезвычайно искусной работой. При затруднениях с платежами украшения разбивают на части, после чего они принимаются в уплату по весу серебра. Чистое золото, хотя его и добывают в Монголии, лишь в последнее время стало использоваться в качестве платёжного средства, причём цена золотника колеблется от 4 рублей 50 копеек до 6 рублей. Монгольские князья и принцы часто используют золотые монеты достоинством 5 и 10 рублей для изготовления украшений. Монголы также переплавляют самородное золото и делают из него гладкие золотые кольца, похожие на наши обручальные.
 
-Die eigentliche Gewichtseinheit für das Silber ist der chinesische Lan.
+Основной единицей веса серебра является китайский лан.
 
 <a id="124">**-- 124 --**</a>
 
-Ein Lan oder Liang hat 10 Zänn(Tsien)= 100 Fin,=1000 Li,=1000 Choang. Große Kursschwankungen, auch durch außerhalb der Mongolei stattfindende Ereignisse hervorgerufen, verringern oder vermehren die Kaufkraft des Lans. Der niedrige Kurs des Lans ist dem russischen Händler günstig, der zu Hause in Rubel einkauft. Im Jahre 1907---1908 fiel der Lan von 1.75 Rubel auf 1.25 Rubel, ebenso bekam ich 1911 und 1912 wie 1913 1.50 Rubel und 1.24 Rubel pro Lan in Uljasutai und Kobdo, je nachdem erbeutetes chinesisches Silber von den Mongolen an die Russen verkauft wurde. Die Tunchi, sowie die Ta-Sching-Bank, die chinesische Reichsbank, gaben auf Waren Vorschüsse und setzten chinesisches Papiergeld zu 1.5 und 10 Dollar in der Mongolei in Verkehr, sogar kupferne chinesische Scheidemünzen im Werte von 10 Chash sah ich beinahe überall in der Mongolei. Auf der einen Seite hatte die Münze chinesische Schriftzeichen und auf der anderen Seite ist sie mit dem chinesischen Drachenbild geschmückt. Die englische Inschrift lautete: "Hu-pen-Province. Ten-chash." Aber auch hier konnten die Chinesen das Wuchern nicht ganz lassen. Sie liehen den Dollar zu 7 Zänn, 2 Fin Silber aus, vertauschten aber das ungemünzte reine Silber gegen geprägtes, nur gegen einen Diskont von 10%. Hier mag ja wohl auch das unberechenbare hohe Risiko, hervorgerufen durch die starken Silberschwankungen, eine Rolle gespielt haben, und dieses hohe Risiko veranlaßt auch zum größten Teil wiederum den landesüblichen Kursunterschied von 36 bis 100%. Die Chinesen suchen sich dadurch, daß sie den Lan als Gewichtseinheit in Zahlung nehmen und nicht nach der künstlichen Einheit des Taels rechnen, gegen das durch die Silberschwankungen hervorgerufene Risiko zu schützen. Als direktes Zahlungsmittel g 1t für die Banken, chinesische und russische Kaufleute sowohl, als auch für die Mongolen der Ziegeltee. Er ersetzt heute das Silber vollständig und dient im Kleinverkehr sowohl als Geld wie als Nahrungsmittel.
+Один лан, или лян, равен 10 цянь (Tsien) = 100 фэней = 1000 ли = 1000 чуан. Значительные колебания курса, вызываемые в том числе событиями за пределами Монголии, уменьшают или увеличивают покупательную способность лана. Низкий курс лана выгоден русскому купцу, закупающему товары у себя на родине за рубли. В 1907–1908 годах курс лана упал с 1 рубля 75 копеек до 1 рубля 25 копеек. Точно так же в 1911, 1912 и 1913 годах в Улясутае и Кобдо я получал за лан то 1 рубль 50 копеек, то 1 рубль 24 копейки, в зависимости от того, сколько захваченного у китайцев серебра монголы продавали русским. Тунчи, а также Та-Шин-банк, китайский государственный банк, выдавали ссуды под залог товаров и ввели в обращение в Монголии китайские бумажные деньги достоинством 1, 5 и 10 долларов. Даже китайские медные разменные монеты достоинством 10 кэшей я встречал почти повсюду в Монголии. На одной стороне монеты имелись китайские иероглифы, а другую украшало изображение китайского дракона. Английская надпись гласила: «Hu-pen-Province. Ten-chash». Но и здесь китайцы не могли полностью отказаться от ростовщичества. Они ссужали доллар из расчёта 7 цяней 2 фэня серебра, однако обменивали чистое серебро в слитках на чеканную монету лишь с удержанием 10% дисконта. Вероятно, здесь определённую роль играл и чрезвычайно высокий, трудно поддающийся оценке риск, вызванный сильными колебаниями стоимости серебра. Именно этим высоким риском в значительной степени объясняется и принятая в стране разница курсов, составляющая от 36 до 100%. Китайцы стараются защитить себя от риска, связанного с колебаниями стоимости серебра, принимая его в уплату по весу в ланах, а не рассчитывая по условной денежной единице — таэлю. Непосредственным средством платежа как для банков, китайских и русских купцов, так и для монголов служит кирпичный чай. В настоящее время он полностью заменяет серебро и используется в мелкой торговле одновременно как деньги и как продукт питания.
 
-Im Umlauf sind grüner und schwarzer Tee, und diese stufen sich wieder untereinander ab. Die Kisten enthalten in Uljasutai gewöhnlich 27 Stück Ziegeltee, der aus grünem Tee hergestellt ist. Das Stück kostete im Jahre 1909 bis 1911, sowie auch in den früheren Jahren 70 Kopeken, schnellte aber nach Vertreibung der Chinesen auf 2.50 Rubel bis 3.10 Rubel herauf. Jede Kiste schwarzen Ziegeltees enthält 72 Stück a 55 Kopeken, kostet aber heute gleichfalls 1.10 Rubel bis 2.20 Rubel das einzelne Stück. Der bessere grüne chinesische Ziegeltee wird auch in 100 Platten im Gewicht von 150 Pfund franko Biisk für 62 Rubel von den chinesischen Teefirmen geliefert. Die russische und eingeborene Bevölkerung Sibiriens verbraucht allgemein diesen, aus Teeblättern schlechtester Qualität mit Ochsenblut zusammengebackenen Tee, wo-
+В обращении находятся зелёный и чёрный кирпичный чай, которые, в свою очередь, подразделяются на различные сорта. В Улясутае ящики обычно содержат 27 кирпичей чая, изготовленного из зелёного чая. Один кирпич в 1909–1911 годах, как и в предшествующие годы, стоил 70 копеек, но после изгнания китайцев цена резко поднялась до 2 рублей 50 копеек — 3 рублей 10 копеек. Каждый ящик чёрного кирпичного чая содержит 72 кирпича, прежде стоивших по 55 копеек, но теперь цена одного кирпича также достигает 1 рубля 10 копеек — 2 рублей 20 копеек. Более качественный китайский зелёный кирпичный чай поставляется китайскими чайными фирмами также партиями по 100 плиток общим весом 150 фунтов по цене 62 рубля с доставкой до Бийска. Русское и коренное население Сибири повсеместно употребляет этот чай, спрессованный из чайных листьев самого низкого качества с добавлением бычьей крови, тогда
 
 <a id="125">**-- 125 --**</a>
 
-gegen der sogenannte schwarze Tee, der nur aus den schlechtesten Abfällen und Holzteilchen des Teestrauches besteht, ausschließlich von den Mongolen gekauft wird. Dieser Ziegeltee behält in der äußeren Mongolei bis zu ein Achtzigstel seinen Wert als Tauschmittel.
+как так называемый чёрный чай, состоящий исключительно из худших отходов и древесных частиц чайного куста, покупают только монголы. Этот кирпичный чай во Внешней Монголии сохраняет свою ценность как средство обмена даже в долях, составляющих одну восьмидесятую часть целого кирпича.
 
-Als anderes Tauschmittel gelten in der Mongolei die Chadaks. Es sind dies feine hellblaue, seidene Gewebe, häufig mit dem hineingewebten heiligen Zeichen des Buddhismus, "das Rad", oder dem "Bildnis des Buddha" selber verziert. Die kleineren Chadaks dienen als Scheidemünze im Werte von ^1^/~10~ Tee, während die größeren meistens zu Geschenkzwecken gebraucht werden. So ist es üblich, daß man sich gegenseitig, auch wenn man selbst den Besuch nicht abstattet, durch seinen Diener oder einen Beamten, solch einen Chadak mit der Erkundigung nach dem Befinden des zu Besuchenden zuschickt.
+Другим средством обмена в Монголии служат хадаки. Это тонкие светло-голубые шёлковые ткани, часто украшенные вытканным священным символом буддизма — «колесом» — или изображением самого Будды. Небольшие хадаки используются в качестве разменных денег стоимостью в одну десятую кирпича чая, тогда как более крупные служат главным образом для подарков. Так, существует обычай посылать друг другу такой хадак через слугу или чиновника вместе с вопросом о здоровье того, кому он предназначен, даже если отправитель лично не наносит визита.
 
-Doch sind ältere und kleinere Chadaks mit Vorsicht zu betrachten, da sie häufig auch den Toten als letzte Gabe mitgegeben werden. Die Lamas nun, die bei den mongolischen Begräbnissen anwesend sind, --- ich komme darauf noch an anderer Stelle zurück --- stehlen dem Toten diese letzte Totengabe und setzen sie dann wieder in Umlauf, ganz gleichgültig, ob der Verstorbene an irgend einer ansteckenden Krankheit, wie z. B. den schwarzen Pocken, verstorben ist.
+Однако к старым и небольшим хадакам следует относиться с осторожностью, поскольку их нередко кладут покойникам в качестве последнего дара. Ламы, присутствующие при монгольских погребениях, — об этом я ещё расскажу в другом месте, — крадут у покойников эти погребальные подношения и вновь пускают их в обращение, совершенно не заботясь о том, не умер ли человек от какой-нибудь заразной болезни, например чёрной оспы.
 
-Endlich brachten auch noch die chinesischen Großfirmen sogenannte Tees im Werte von einem Stück Tee bis zu einer ganzen Kiste in Umlauf.
+Наконец, крупные китайские фирмы также выпустили в обращение так называемые «чаи» номинальной стоимостью от одного кирпича чая до целого ящика.
 
-*(Die russisch-chinesische)* Die russisch-chinesische Bank, die im fernen Osten mit ganz be- Bank. deutenden Kapitalien arbeitet, hat auch in der Mongolei versucht, ihre Filialen zu errichten. Lininfa war einer der Bevollmächtigten der Bank in Uljasutai gewesen. Die Bank konnte gegen die örtlichen chinesischen Tunchis nichts ausrichten, und war schließlich zum Schaden der russischen Interessen gezwungen, nach einem großen Kapitalverlust sich zurückzuziehen. Hauptsächlich begründen sich die Verluste der Bank auf Fälschungen, die von ihren eigenen russischen Beamten begangen sein sollen. So wurde z. B. einigen Chochun auf Schuldscheine, die mit dem Siegel längst verstorbener Fürsten beglaubigt waren, angeblich viel Geld geliehen. Als nun diese Schuldscheine dem Chochunverwalter und dem Fürsten zur Einlösung vorgelegt wurden, erklärten diese rund heraus, sie hätten niemals die auf der Urkunde angegebenen Beträge erhalten und das Ganze sei eine raffinierte Fälschung. Diese Tatsachen sind in Urga, sowie in Uljasutai jedermann bekannt. Kurz nachdem die Filiale der russisch-chinesischen Bank in Urga eingegangen war, eröffneten die Chinesen die Ta-Tsching-Bank. So waren wieder einmal die allgewaltigen Tunchi, wenn auch nur noch für kurze Zeit, Sieger bei diesem wirtschaftlichen Kampf um die äußere Mongolei geblieben.
+*(Русско-китайский банк.)* Русско-китайский банк, оперирующий на Дальнем Востоке весьма значительными капиталами, попытался открыть свои отделения и в Монголии. Лининфа был одним из уполномоченных банка в Улясутае. Банк не смог противостоять местным китайским тунчи и в конце концов, понеся большие убытки и нанеся тем самым ущерб русским интересам, был вынужден уйти из Монголии. Главной причиной убытков банка считаются подлоги, якобы совершавшиеся его собственными русскими служащими. Так, например, некоторым хошунам будто бы выдавались крупные ссуды под долговые расписки, заверенные печатями давно умерших князей. Когда же эти расписки предъявляли управляющим хошунами и князьям для погашения долга, те прямо заявляли, что никогда не получали указанных в документах сумм и что всё это — искусная подделка. Эти обстоятельства хорошо известны каждому и в Урге, и в Улясутае. Вскоре после закрытия отделения Русско-китайского банка в Урге китайцы открыли Та-Цин-банк. Так всесильные тунчи в очередной раз, хотя теперь уже ненадолго, одержали победу в этой экономической борьбе за Внешнюю Монголию.
 
 <a id="126">**-- 126 --**</a>
 
-## KAPITEL 10. DER CHINESISCHE UND RUSSISCHE HANDEL IN ULJASUTAI.
+## ГЛАВА 10. КИТАЙСКАЯ И РУССКАЯ ТОРГОВЛЯ В УЛЯСУТАЕ.
 
-Der Handel in der äußeren Mongolei war in den letzten drei Jahren bis 1910 dank der Tüchtigkeit und Verschlagenheit der Chinesen, sowie durch die Indifferenz der Verwaltungsbeamten und der russischen Kaufleute ganz in die Hände der Chinesen geglitten. Im Uranchai- Gebiet hatten die Chinesen innerhalb acht Jahren sich mit Hilfe ihres schon vorher geschilderten Wuchersystems ein sicheres Monopolgeschäft geschaffen, gegen das die kleinen russischen Händler kaum noch ankämpfen konnten, obwohl auch sie es mit ganz ähnlichen Mitteln versuchten. In der übrigen äußeren Mongolei verteilte sich das Verhältnis der russischen Händler zu den Chinesen so, daß auf sechs russische Läden 74 chinesische kamen. Die letzteren hingen recht häufig wieder untereinander zusammen. In dem Uranchai-Bezirk waren die Chinesen vor acht Jahren gegen eine einmalige Zahlung von 600 Lan und eine jährliche Abgabe von 30 Lan an den Dsiängdsun, der damals noch aus der Reihe der mongolischen Fürsten ernannt wurde, zugelassen worden. Im Ganzen hatten sich neun Firmen das Monopol im Uranchai-Bezirk gesichert, aber selbstverständlich blieb es nicht bei der jährlich zu leistenden Abgabe von 30 Lan, sondern der mongolische Dsiängdsun erhielt nebenher auch noch entsprechende Geschenke. Früher war nämlich der chinesische Handel in der sogenannten Uranchai verboten, und zwar erstreckte sich dieses Verbot von den schon besprochenenGrenzstationen, "Karaul" genannt, über die Linie Kiachta, den südlichen Teil vom Kosolo-Gol, Sujok bis nach Tarschanti, angeblich sogar bis Kosch-Agatsch und Biisk. Jedenfalls war es vor dem politischen Vordringen der Russen von Ongudai, der alten Zollstation, nach Kosch-Agatsch erlassen worden.
+За последние три года до 1910 года торговля во Внешней Монголии благодаря предприимчивости и хитрости китайцев, а также безразличию чиновников и русских купцов почти полностью перешла в руки китайцев. В Урянхайском округе китайцы за восемь лет с помощью уже описанной выше ростовщической системы создали прочную торговую монополию, с которой мелкие русские торговцы почти не могли соперничать, хотя и пытались действовать весьма схожими методами. В остальной части Внешней Монголии соотношение русских и китайских торговцев было таково, что на шесть русских лавок приходилось 74 китайские. Последние к тому же довольно часто были связаны между собой. В Урянхайский округ китайские торговцы были допущены восемь лет назад за единовременный взнос в 600 лан и ежегодную плату в 30 лан цзянцзюню, который тогда ещё назначался из числа монгольских князей. Всего девять фирм обеспечили себе монополию в Урянхайском округе, но, разумеется, дело не ограничивалось ежегодным взносом в 30 лан: монгольский цзянцзюнь получал сверх того соответствующие подарки. Прежде китайская торговля в так называемой Урянхайской области была запрещена. Этот запрет распространялся от уже упоминавшихся пограничных постов, называемых караулами, вдоль линии Кяхта — южная часть Косогола — Суёк — Ташанта, якобы даже до Кош-Агача и Бийска. Во всяком случае, запрет был введён ещё до того, как русские в ходе своего политического продвижения перенесли старую таможенную станцию из Онгудая в Кош-Агач.
 
-Bis zum Ausbruch der Revolution kauften die Chinesen das edle Pelzwerk im ganzen Uranchai-Bezirk auf, besonders Zobel, Schwarz- und Silberfuchs, Bichhörnchen, Wolf, Luchs und Bär. Von den Russen aus dem Buchtamirski-Bezirk erhandelten sie die frischen Maral-Gehörne.
+До начала революции китайцы скупали по всему Урянхайскому округу ценную пушнину, особенно соболей, чёрных и чернобурых лисиц, белок, волков, рысей и медведей. У русских из Бухтарминского округа они выменивали свежие панты маралов.
 
 <a id="127">**-- 127 --**</a>
 
-Der ganze westliche Teil des Uljasutai-Bezirkes mit dem Dsa-Ssak-Tu- Chan-Aimak und dem Uranchai-Bezirk hat einen überaus gebirgigen Charakter. Das Klima ist rauh und kalt, die Bewohner des Gebietes betreiben beinahe ausschließlich Viehzucht und Jagd, und der Viehreichtum diese Landes ist Dank der großen, guten Weideflächen sehr groß.
+Вся западная часть Улясутайского округа, включая аймак Дзасагту-хана и Урянхайский округ, отличается чрезвычайно гористым рельефом. Климат здесь суровый и холодный, жители области занимаются почти исключительно скотоводством и охотой. Благодаря обширным хорошим пастбищам поголовье скота в этой местности очень велико.
 
-Allein in der Kuren (Klosterniederlassung) des Dsal-chen-sen-Gegen, sowie in der Kuren Dsedda-Wan-Chochun handelten ausschließlich Chinesen in achtzehn Ladenlokalen. Ich greife aus den chinesischen Firmen nur die heraus, die mir persönlich bekannt sind und mit deren Vertretern oder Angestellten ich Gelegenheit hatte, zu verhandeln.
+Только в курэ (монастырском поселении) Джалхансен-гэгэна, а также в курэ хошуна Дзедда-вана торговали исключительно китайцы, имевшие там восемнадцать лавок. Из китайских фирм я упомяну лишь те, которые известны мне лично и с представителями или служащими которых мне доводилось вести дела.
 
-1\. Yuan-Zsjui-Fin verkauft Ware für 120 000 Lan, die Firma unterhält in der östlichen Uranchai eine große Handelsniederlassung, kauft Wolle, Häute, Felle und von Russen Maral-Gehörne. Sie gründete die Zweigfirma Zsjui-Fin-Schen. Diese kauft nur Wolle und bezahlt 10 Gin --- das Gin zu anderthalb Pfund russisch gerechnet --- mit einer schwarzen Ziegelteeplatte. Das Gin kostet also der Firma 7 Kopeken beim Einkauf. Die Firma Zsjui-Fin-Schen kaufte jährlich 10000 Gin. Die Maral-Hirschgehörne kaufte die Firma ausschließlich von den in Uljasutai aus dem Tschuiski-und Burtamirski-Trakt eingetroffenen russischen Händlern, und zwar zahlten sie das russische Pfund mit 15 bis 16 Rubeln.
+1. Юань-Цзюй-Фин продавала товаров на 120 000 лан. Фирма содержала крупное торговое отделение в Восточной Урянхайской области, скупала шерсть, шкуры, пушнину, а у русских — панты маралов. Она основала дочернюю фирму Цзюй-Фин-Шэн. Последняя занималась исключительно скупкой шерсти и платила за 10 гин — при расчёте одного гина в полтора русских фунта — одну плитку чёрного кирпичного чая. Таким образом, при закупке один гин обходился фирме в 7 копеек. Фирма Цзюй-Фин-Шэн ежегодно закупала 10 000 гин. Панты маралов фирма приобретала исключительно у русских торговцев, прибывавших в Улясутай с Чуйского и Бухтарминского трактов, причём платила за русский фунт от 15 до 16 рублей.
 
-2\. Zsjui-Fin-Schen. Diese kaufte nur Rohmaterialien ein und hatte einen jährlichen Umsatz von 20 000 Lan.
+2. Цзюй-Фин-Шэн. Эта фирма занималась исключительно закупкой сырья и имела годовой оборот в 20 000 лан.
 
-3\. Guan-Mao-Schen. Umsatz 15 000 Lan.
+3. Гуань-Мао-Шэн. Оборот — 15 000 лан.
 
-4\. Hui-Fin-Sche, wurde, als sie kaum eröffnet war, durch die Mongolen zerstört.
+4. Хуэй-Фин-Шэ. Едва успев открыться, эта фирма была разгромлена монголами.
 
-5\. Die Firma Guan-Zsun-Fin gab den Einkaufspreis für mongolische Rohware folgendermaßen an:
+5. Гуань-Цзун-Фин. Фирма сообщила следующие закупочные цены на монгольское сырьё:
 
-| Ware             | Stück      | Lan                                      | Zänn | Fin |
-|------------------|------------|------------------------------------------|------|-----|
-| Tabargan         | 2 000      | ---                                      | 1    | 8   |
-| Gebirgshammel    | 12 000     | 6                                        | ---  |     |
-| kleine Hammel    | 5 000      | ---                                      | ---  | 9   |
-| alte Hammel      | 15 000     | ---                                      | 2    | 6   |
-| Lämmer           | 8 000      | ---                                      | 2    | 5   |
-| Schafwolle       | 10 000 Gin. | 10 Gin für einen gepreßten schwarzen Tee (Ziegeltee) |      |     |
+| Товар           | Количество | Лан                                                        | Цянь | Фэнь |
+|-----------------|------------|------------------------------------------------------------|------|------|
+| Тарбаганы       | 2 000      | —                                                          | 1    | 8    |
+| Горные бараны   | 12 000     | 6                                                          | —    | —    |
+| Мелкие бараны   | 5 000      | —                                                          | —    | 9    |
+| Старые бараны   | 15 000     | —                                                          | 2    | 6    |
+| Ягнята          | 8 000      | —                                                          | 2    | 5    |
+| Овечья шерсть   | 10 000 гин | 10 гин за одну прессованную плитку чёрного (кирпичного) чая |      |      |
 
-Uranchai-Roh wäre.
+Урянхайское сырьё.
 
-|                 |       |     |      |     |
-|-----------------|-------|-----|------|-----|
-| Zobel           | 20    | 30  | ---  | --- |
-| Luchs           | 50    | 9   | ---  | --- |
-| Fuchs I. Sorte  | 300   | 3   | ---  | --- |
-| Fuchs II. Sorte | 10    | 2   | ---  | --- |
+|                 |            |     |      |      |
+|-----------------|------------|-----|------|------|
+| Соболь          | 20         | 30  | —    | —    |
+| Рысь            | 50         | 9   | —    | —    |
+| Лисица I сорта  | 300        | 3   | —    | —    |
+| Лисица II сорта | 10         | 2   | —    | —    |
 
 <a id="128">**-- 128 --**</a>
 
-|                   |           |                               |      |     |
-|-------------------|-----------|-------------------------------|------|-----|
-| Wolf              | 100       | 3                             | ---  | --- |
-| Eichhörnchen grau | 80000     | ---                           | 2    | --- |
-| Dachs             | 25000     | ---                           | 4    | --- |
-| Bär               | 20        | 10                            | ---  | --- |
-| Hirschgehörne     | 3000 Gin. | 16 Lan oder 15 Rubel pro Pfd. |      |     |
-| Moschus           | ---       | 300                           | ---  | --- |
+|                   |            |                                   |      |      |
+|-------------------|------------|-----------------------------------|------|------|
+| Волк              | 100        | 3                                 | —    | —    |
+| Серая белка       | 80 000     | —                                 | 2    | —    |
+| Барсук            | 25 000     | —                                 | 4    | —    |
+| Медведь           | 20         | 10                                | —    | —    |
+| Оленьи панты      | 3 000 гин  | 16 лан или 15 рублей за фунт       |      |      |
+| Мускус            | —          | 300                               | —    | —    |
 
-Die Pracht kostet vom Kloster des Dsal-Chen-Sen-Gegen nach Urga pro Fuhre 8 Lan. Die Entfernung beträgt 837 Werst. In der Nähe des Klosters selbst und im Bezirk des Dsal-Chen-Sen-Gegen handelten 10 chinesische Firmen, wie schon gesagt, in 18 Läden und machten einen Umsatz von 250 ooo Lan. Alle diese Händler wurden beim Ausbruch der Revolte vertrieben oder erschlagen.
+Перевозка груза от монастыря Джалхансен-гэгэна до Урги обходится в 8 лан за один воз. Расстояние составляет 837 вёрст. Вблизи самого монастыря и в округе Джалхансен-гэгэна, как уже говорилось, торговали 10 китайских фирм, имевших 18 лавок и общий оборот в 250 000 лан. Все эти торговцы с началом восстания были изгнаны или убиты.
 
-Von diesen waren Pekinger Firmen folgende:
+Среди них были следующие пекинские фирмы:
 
-|                                                 |            |
-|-------------------------------------------------|------------|
-| Zjuan-Zsjoi-De (Bank) mit einem Umsatz von      | 80 000 Lan |
-| Guan-Zsin-Fin                                   | 20 000     |
-| Lun-Schun-Ju                                    | 20 000     |
-| Chun-Zsi-Chao                                   | 15 000     |
-| Gun-Zsun-Schen                                  | 5 000      |
+|                             | Оборот, лан |
+|-----------------------------|-------------|
+| Цзюань-Цзюй-Дэ (банк)       | 80 000      |
+| Гуань-Цзинь-Фин             | 20 000      |
+| Лунь-Шунь-Юй                | 20 000      |
+| Чунь-Цзи-Чао                | 15 000      |
+| Гунь-Цзунь-Шэн              | 5 000       |
 
-Aus Kalgan war die Firma Jun-Schen-Zsin mit 15000 Lan. Umsatz.
+Из Калгана происходила фирма Юнь-Шэн-Цзинь с оборотом в 15 000 лан.
 
-Der Bezirk des Dedda-Wan schuldete dieser Firma 60 000 Lan und zwar rüstete sie dafür einige nach Peking gerufene Chochun-Beamte aus und bestritt auch deren Aufenthalt in Peking.
+Хошун Дзедда-вана задолжал этой фирме 60 000 лан. В счёт этой суммы фирма снарядила нескольких хошунных чиновников, вызванных в Пекин, а также оплатила их пребывание там.
 
-Der Ziegeltee hat hier auf dem Chochun des Dedda-Wan folgenden Preis:
+Кирпичный чай в хошуне Дзедда-вана имеет следующие цены:
 
-Kredit
+Прессованный чёрный чай, упакованный в ящики по 27 плиток в каждом.
 
-Gepreßter schwarzer Tee, in Kisten verpackt, a 27 Stück pro Kiste
+| Количество ящиков | Стоимость      |
+|-------------------|----------------|
+| 1                 | 14 баранов     |
+| 2                 | 3 лошади       |
+| 3                 | 2 вола         |
 
-|         |           |
-| ------- |  -------- |
-| 1 Kolli | 14 Hammel |
-| 2       | 3 Pferde  |
-| 3       | 2 Ochsen  |
+Табак оказался чрезвычайно выгодным предметом торговли, поскольку он является одним из главных предметов потребления монголов, доставляющих им удовольствие. Фирма Юнь-Шэн-Цзинь продавала 100 тюков табака, каждый весом в 180 русских фунтов. Табак происходит из провинции Шаньси и выращивается только там. Китайцы называют его Цзы-Сян.
 
-Als ein ganz vorzüglicher Handelsartikel erwies sich der Tabak, da er ein Hauptgenußmittel der Mongolen ist. Jun-Schen-Sin verkaufte 100 Tjuk, das Tjuk a 180 russische Pfund. Der Tabak stammt aus der Provinz Schan-Sin und wird nur hier angebaut. Die Chinesen nennen ihn Zi-Sijan.
+Водку, называемую шао-цзю, монголы, как и живущие в Монголии китайцы, также употребляют в изрядных количествах. В окрестностях монастыря Дзедда-вана за один год было продано 30 возов водки. Каждый воз содержит две ёмкости по 180 гин. Продажная цена двух гин составляет одну плитку кирпичного чая.
 
-Auch Schnaps, Schao-Zsju genannt, konsumieren die Mongolen ebenso wie die in der Mongolei lebenden Chinesen in anständiger Menge. In der Nähe des Klosters Dedda-Wan wurden im Laufe eines Jahres 30 Wagen Schnaps verkauft. Jeder Wagen enthält zwei Behälter a 180 Gin, der Verkaufspreis von 2 Gin beträgt eine Teeplatte (Ziegeltee).
+Стоимость перевозки груза из Урги до монастыря составляет 15 лан, от монастыря до Урги — 10 лан за воз, а из Урги в Улясутай — 12 лан.
 
-Die Frachtkosten von Urga zum Kloster betragen 15 Lan, pro Wagen vom Kloster nach Urga 10 Lan, von Urga nach Uljasutai 12 Dan.
-
-In Uljasutai arbeiten 5 russische Firmen und 80 chinesische. Von den
+В Улясутае действуют 5 русских и 80 китайских фирм. Из числа
 
 <a id="129">**-- 129 --**</a>
 
-chinesischen Firmen hatten 40 einen Jahresumsatz von nicht weniger als 2000 Lan. Da nun aber die kleineren Firmen meistens mit den großen Zusammenhängen, so verteilt sich der ganze Handel auf etwa 20 Firmen. Davon haben ihren Stammsitz in China in der Provinz Gui-Hua-Schen:
+китайских фирм 40 имели годовой оборот не менее 2000 лан. Но поскольку мелкие фирмы большей частью связаны с крупными, вся торговля фактически сосредоточена в руках примерно 20 фирм. Из них главные конторы в Китае, в провинции Гуйхуа-чэн, имеют следующие обороты:
 
 |                                                                                           | Umsatz in Lan |
 |-------------------------------------------------------------------------------------------|---------------|
-| 1. Da-Schen-Kui (Bank) Handelsmonopol bei Zezen-Beese und Dsa-Sak-Tu-Chan-Aimak           | 150 000       |
-| 2. Schi-Schen-Zian (Handelshaus)                                                          | 30 000        |
-| 3. I-Schen-Jen                                                                            | 50 000        |
-| 4. Tian-I-De (Bank des Sain-Noin-Aimak)                                                   | 100 000       |
-| 5. Tian-Schen-Hen (Handelshaus)                                                           | 30 000        |
+| 1. Дашэнкуй (банк). Торговая монополия во владениях Цэцэн-Бэйсэ и в аймаке Дзасагту-хана  | 150 000       |
+| 2. Ши-Шэн-Цзянь (торговый дом)                                                            | 30 000        |
+| 3. И-Шэн-Жэнь                                                                             | 50 000        |
+| 4. Тянь-И-Дэ (банк аймака Сайн-Нойона)                                                    | 100 000       |
+| 5. Тянь-Шэн-Хэн (торговый дом)                                                            | 30 000        |
 
-Aus Schan-Si.
+Из Шаньси.
 
-|                                                                            |               |
-|----------------------------------------------------------------------------|---------------|
-| 1. San-Sin-De (Handelshaus)                                                | 15 000        |
-| 2. Sin-Tai-Lun (Bank) handelt ausschließlich mit Ziegeltee                 | 100 000       |
-| 3. Tjan-Schun-Ljan (Hotel, Batter-Djan genannt)                            | 15 000        |
-| 4. Hen-Lun-Guan-Bank (Transaktionen über das ganze chinesische Reich)      | 200 000       |
-| 5. Schen-Lung-Jui (Handelshaus)                                            | 70 000        |
-| 6. Schuan-Schun-Zjuan (Handelshaus)                                        | 200 000       |
-| 7. Jun-De-Kui (Handelshaus)                                                | 80 000        |
-| 8. Jun-Schen-Djan (Hotel)                                                  | 10 000        |
+|                                                                           |             |
+|---------------------------------------------------------------------------|-------------|
+| 1. Сань-Синь-Дэ (торговый дом)                                            | 15 000      |
+| 2. Синь-Тай-Лунь (банк, торгует исключительно кирпичным чаем)             | 100 000     |
+| 3. Тянь-Шунь-Лянь (гостиница, называемая Баттер-Джан)                     | 15 000      |
+| 4. Хэн-Лунь-Гуань (банк, осуществляет операции по всей Китайской империи) | 200 000     |
+| 5. Шэн-Лун-Жуй (торговый дом)                                             | 70 000      |
+| 6. Шуань-Шунь-Цзюань (торговый дом)                                       | 200 000     |
+| 7. Юнь-Дэ-Куй (торговый дом)                                              | 80 000      |
+| 8. Юнь-Шэн-Джан (гостиница)                                               | 10 000      |
 
-Aus Kalgan.
+Из Калгана.
 
-|                                                                                             |               |
-|---------------------------------------------------------------------------------------------|---------------|
-| 1. De-Fin-Kui (Handelshaus)                                                                 | 100 000       |
-| 2. Dse-Zsejui-Schui (Handelshaus)                                                           | 30 000        |
-| 3. I-Schen-Gse Urahchai-Bank                                                                | 300 000       |
-| 4. Sin-Lun-Che (Handelshaus)                                                                | 200 000       |
-| 5. Sin-Mao-Juan (Handelshaus)                                                               | 4 000         |
-| 6. Tun-I-Chou (Handelshaus)                                                                 | 6 000         |
-| 7. Tjan-Zin-Lun (Handelshaus)                                                               | 100 000       |
-| 8. Fu-Che-Kui Handelshaus                                                                   | 2 000         |
-| 9. Hse-Schen-Djan (Hotel)                                                                   | 2 000         |
-| 10. Hsen-Schen-De (Händler)                                                                 | 5 000         |
-| 11. Juan-Schen-Schan (Händler)                                                              | 3 000         |
-| 12. Jü-Zse-Jan-Schan (Handelshaus), handelt mit Ziegeltee und Tabak                         | 200 000       |
+|                                                                     |             |
+|---------------------------------------------------------------------|-------------|
+| 1. Дэ-Фин-Куй (торговый дом)                                        | 100 000     |
+| 2. Дзе-Дзюй-Шуй (торговый дом)                                      | 30 000      |
+| 3. И-Шэн-Гсэ (Урянхайский банк)                                     | 300 000     |
+| 4. Синь-Лунь-Хэ (торговый дом)                                      | 200 000     |
+| 5. Синь-Мао-Юань (торговый дом)                                     | 4 000       |
+| 6. Тун-И-Хоу (торговый дом)                                         | 6 000       |
+| 7. Тянь-Цзинь-Лунь (торговый дом)                                   | 100 000     |
+| 8. Фу-Хэ-Куй (торговый дом)                                         | 2 000       |
+| 9. Хэ-Шэн-Джан (гостиница)                                          | 2 000       |
+| 10. Хэн-Шэн-Дэ (торговец)                                           | 5 000       |
+| 11. Юань-Шэн-Шань (торговец)                                        | 3 000       |
+| 12. Юй-Дзе-Янь-Шань (торговый дом, торгует кирпичным чаем и табаком) | 200 000     |
 
-Alle diese Handelshäuser und Banken arbeiteten ausschließlich mit mongolischen Rohprodukten und chinesisch-amerikanisch-deutscher Ware, die häufig in der Heimatstadt der Banken oder Handelshäuser dem mongolischen Geschmack angepaßt wurde.
+Все эти торговые дома и банки занимались исключительно торговлей монгольским сырьём и китайскими, американскими и немецкими товарами, которые нередко в городах, где находились главные конторы банков или торговых домов, приспосабливались к вкусам монголов.
 
-Firmen aus Peking, die nur mit Pekinger Ware handelten.
+Фирмы из Пекина, торговавшие исключительно пекинскими товарами.
 
-|                   | Umsatz in Lan |
-|-------------------|---------------|
-| 1. Boo-Juan-Schen | 8 000         |
-| 2. De-Schen-He    | 10 000        |
-| 3. Sje-He-Gun     | 10 000        |
+|                   | Оборот, лан |
+|-------------------|-------------|
+| 1. Бо-Юань-Шэн    | 8 000       |
+| 2. Дэ-Шэн-Хэ      | 10 000      |
+| 3. Се-Хэ-Гун      | 10 000      |
 
 <a id="130">**-- 130 --**</a>
 
-|                                                   | Umsatz in Lan |
-|---------------------------------------------------|---------------|
-| 4. Tjan-Zsui-Tschsen                              | 7 000         |
-| 5. Hsin-Lun-Hou                                   | 30 000        |
-| 6. Hen-He-I                                       | 100 000       |
-| 7. Zsjui-He-Sin                                   | 3 000         |
-| 8. Zsjui-Tschan-Jun                               | 50 000        |
-| 9. Juan-Zseen-He                                  | 4 000         |
-| 10. Juan-Schen-He                                 | 50 000        |
-| 11. Jun-Sin-Hen                                   | 100 000       |
-| 12. Jun-Zsejui-Tschen kauft auch Russische Rubel  | 100 000       |
+|                                                      | Оборот, лан |
+|------------------------------------------------------|-------------|
+| 4. Тянь-Цзюй-Чжэнь                                   | 7 000       |
+| 5. Синь-Лунь-Хоу                                     | 30 000      |
+| 6. Хэн-Хэ-И                                          | 100 000     |
+| 7. Цзюй-Хэ-Синь                                      | 3 000       |
+| 8. Цзюй-Чжан-Юнь                                     | 50 000      |
+| 9. Юань-Цзэн-Хэ                                      | 4 000       |
+| 10. Юань-Шэн-Хэ                                      | 50 000      |
+| 11. Юнь-Синь-Хэн                                     | 100 000     |
+| 12. Юнь-Цзюй-Чжэнь (скупает также русские рубли)      | 100 000     |
 
-Von allen diesen Firmen erhob die chinesisch-mongolische Regierung für ein-, sowie ausgeführte Waren keinen eigentlichen Zoll. Dagegen war die Polizei berechtigt, für jedes mit Ware beladene Kamel 3 Zänn, für jedes mit Schnaps beladenene Kamel einen Lan zu erheben. Diese Einnahme, die zwischen 60 und 70 000 Rubel schwankte, floß in die Kasse des Dsjan-Dsyn, der sie zur Deckung der laufenden örtlichen Ausgaben verwenden durfte.
+Со всех этих фирм китайско-монгольское правительство не взимало собственно таможенных пошлин ни за ввозимые, ни за вывозимые товары. Зато полиция имела право взимать по 3 цянь за каждого верблюда, нагруженного товарами, и по одному лану за каждого верблюда, нагруженного водкой. Эти сборы, составлявшие от 60 000 до 70 000 рублей, поступали в казну цзянцзюня, который имел право использовать их для покрытия текущих местных расходов.
 
-Zum Uljasutai-Bezirk gehören, wie ich schon betonte, auch der Klosterbezirk des Dsal-Chan-Sen-Gegen und der Bezirk des Dedda-Wan.
+К Улясутайскому округу, как я уже отмечал, относятся также монастырский округ Джалхансен-гэгэна и округ Дзедда-вана.
 
-Der Dedda-Wan-Bezirk ist als ein schlechter und böswilliger Zahler bekannt. Sechs oder sieben russische Firmen konnten ihr Geld auf keine Weise von dem Chochun-Verwalter erhalten. So schuldete der Chochun Dedda-Wan einem einzelnen Russen etwa 18 Jahre schon eine größere Summe.
+Округ Дзедда-вана известен тем, что его жители крайне неохотно платят долги и злонамеренно уклоняются от их погашения. Шесть или семь русских фирм никак не могли получить свои деньги от управляющего хошуном. Так, хошун Дзедда-вана уже около 18 лет задолжал одному русскому довольно крупную сумму.
 
-Ob der Vorwurf, das russische Konsulat in Uljasutai hindere mehr die Eintreibung alter Schulden, als es diese fördere, berechtigt ist, möchte ich hier nicht entscheiden. Hier spielt wieder einmal die Politik mit hinein, die in den letzten Jahren, als der Aufstand organisiert wurde, es um keinen Preis mit den mongolischen Fürsten verderben wollte, aber jetzt werden sich die russischen Konsuln wohl bald keinen Zwang mehr aufzulegen brauchen und ebenso energisch bei der Schuldeintreibung ihren Schutzbefohlenen Hilfe leisten, wie es früher der Dsiäng-Dsun bei so böswilligen - Zahlern für seine Chinesen machte. Allerdings hat der russische Konsul hierbei keinen allzu leichten Stand; denn häufig sind solche Schuldforderungen sehr zweifelhafter Natur und bei dem weiten Gewissen des russischen Händlers, der versteckten Form des Wuchers, die der Art und Weise der Chinesen in nichts nachsteht, hat es ein gewissenhafter Konsul nicht leicht, das Richtige zu treffen und anzuordnen. Meistens trifft die Mongolen die Schuld, denn sie sind die faulsten Zahler, die es wohl auf der Erde gibt. So verbot Dedda-Wan einfach einem Russen, der etwas zu energisch auftrat, um sein Geld zu erhalten, den Aufenthalt in seinem Chochun. Dies ist jedenfalls ein praktisches Mittel, um einen unbe-
+Я не берусь здесь судить, справедливо ли обвинение в том, что русское консульство в Улясутае скорее препятствует взысканию старых долгов, чем содействует ему. Здесь снова вмешивается политика, которая в последние годы, когда готовилось восстание, ни за какую цену не желала портить отношения с монгольскими князьями. Однако теперь русским консулам, вероятно, вскоре уже не придётся столь сильно себя сдерживать, и они смогут столь же энергично помогать находящимся под их покровительством соотечественникам взыскивать долги, как прежде это делал цзянцзюнь для своих китайцев, когда сталкивался с такими злостными неплательщиками. Правда, положение русского консула в подобных случаях далеко не простое, поскольку зачастую долговые требования бывают весьма сомнительного характера. При не слишком щепетильной совести русского торговца и скрытых формах ростовщичества, ничуть не уступающих китайским, добросовестному консулу нелегко принять правильное решение и отдать соответствующее распоряжение. Впрочем, чаще всего виноваты сами монголы, поскольку более нерадивых плательщиков, вероятно, не найти на всём земном шаре. Так, Дзедда-ван попросту запретил одному русскому, который слишком настойчиво добивался возвращения своих денег, находиться на территории его хошуна. Это, во всяком случае, весьма практичный способ избавиться от неудобного
 
 <a id="131">**-- 131 --**</a>
 
-quemen Gläubiger los zu werden. Auf dem Chochun von Dedda-Wan existieren heute drei russische Händler, die sich recht kümmerlich durchschlagen müssen, zwei davon sind heute schon bankerott und der dritte von ihnen kauft jährlich nur 2000 Pud Wolle und 10 000 Tabargan.
+кредитора. В настоящее время в хошуне Дзедда-вана имеются три русских торговца, которым приходится с большим трудом сводить концы с концами. Двое из них уже обанкротились, а третий ежегодно закупает всего 2000 пудов шерсти и 10 000 тарбаганов.
 
-Auf dem Chochun Abascha-Gun leben ebenfalls drei Russen. Der eine davon ist der frühere Duma-Abgeordnete Iwanow. Er vertrat in der zweiten Duma die Bauern des Gouvernements Irkutsk. Herr Iwanow vertreibt auf dem Chochun 3000 Pud russischer Ware, dagegen 18 000 Pud chinesischer und ausländischer Ware, die ihm über Irkutsk zugeschickt werden.
+В хошуне Абаша-гуна также живут трое русских. Один из них — бывший депутат Государственной думы Иванов. Во Второй думе он представлял крестьян Иркутской губернии. Господин Иванов сбывает в хошуне 3000 пудов русских товаров и, кроме того, 18 000 пудов китайских и иностранных товаров, которые доставляются ему через Иркутск.
 
-Östlich vom Chochun Abascha-Gun liegt der Chochun Birba-Zsasaka. Hier handeln zwei russische Kleinhändler. Der eine davon kauft jährlich etwa 1000 Pud Wolle und 7000 Stück Tabargan, der zweite erreicht diese Quantitäten überhaupt nicht. In Uljasutai waren selbstverständlich die Einkaufspreise wegen der scharfen Konkurrenz, die sich die Chinesen und Russen untereinander machten, bedeutend höher als auf den Chochunen.
+К востоку от хошуна Абаша-гуна расположен хошун Бирба-дзасака. Здесь торгуют два мелких русских торговца. Один из них ежегодно закупает около 1000 пудов шерсти и 7000 шкурок тарбаганов, второй же не достигает и этих объёмов. В самом Улясутае закупочные цены были, разумеется, значительно выше, чем в хошунах, вследствие острой конкуренции между китайцами и русскими.
 
-Die russischen Händler sind teilweise schon 1860 nach Uljasutai ge- gekommen und haben sich hier nach und nach festgesetzt. Der jährliche Umsatz der russischen Händler in Uljasutai beläuft sich nach den Angaben des russischen Konsulats in Uljasutai selbst auf 3 Millionen Rubel, und zwar verteilt sich dieser Umsatz auf fünf russische und eine deutsche Exportfirma. Vier von diesen russischen Firmen haben auch offene Läden, die fünfte Firma kauft ausschließlich Wolle und Tabargan gegen Silber. Rings im Uljasutai-Bezirk zerstreut leben etwa 200 Russen, die mehr oder minder in geschäftlicher Beziehung zu den genannten Firmen stehen und auch häufig von diesen abhängig sind.
+Некоторые русские торговцы появились в Улясутае ещё в 1860 году и постепенно здесь обосновались. Согласно сведениям самого русского консульства в Улясутае, годовой оборот русских торговцев в городе достигает 3 миллионов рублей. Этот оборот приходится на пять русских и одну немецкую экспортную фирму. Четыре из этих русских фирм имеют также собственные открытые лавки, пятая же занимается исключительно скупкой шерсти и шкурок тарбаганов за серебро. По всему Улясутайскому округу разбросаны около 200 русских, которые в той или иной степени поддерживают торговые отношения с названными фирмами, а нередко и находятся от них в зависимости.
 
-Wer zum ersten Male durch die Stadt Uljasutai wandert, wird kaum einen Unterschied zwischen den Läden der Chinesen und Russen bemerken, da die russischen Läden meistens in chinesischen Fansen untergebracht sind, weil bis zur Vertreibung der Chinesen die Russen in Uljasutai keinen Grund und Boden erwerben durften. Sogar das russische Konsulat ist ja, wie ich schon an anderer Stelle erwähnte, eine chinesische, allerdings umgebaute Fansa. Für gewöhnlich erkennt man die Läden der russischen Firmen des Abends oder, wenn das Ladenlokal z. B. an einem russischen Feiertag geschlossen ist, erst dann, wenn man den gewöhnlich sehr geräumigen Hof betritt. Hier fehlen die geschnitzten, feinen papierbeklebten chinesischen Fenster, sie sind durch solide Fensterscheiben in festen Fensterrahmen ersetzt. Welch unsägliche Mühe und Arbeit es kostet, diese Fensterscheiben unzerbrochen durch den Tschuiski-Trakt zu bringen, kann nur der verstehen, der dort hindurch ge-
+Тот, кто впервые проходит по улицам Улясутая, едва ли заметит разницу между китайскими и русскими лавками, поскольку русские лавки большей частью размещаются в китайских фанзах: до изгнания китайцев русским не разрешалось приобретать в Улясутае землю. Даже русское консульство, как я уже упоминал в другом месте, располагается в китайской фанзе, хотя и перестроенной. Обычно отличить лавки русских фирм удаётся лишь вечером или, например, в русский праздничный день, когда торговое помещение закрыто, если войти в их, как правило, весьма просторный двор. Здесь уже нет изящных китайских окон с резными переплётами, затянутых бумагой: вместо них установлены настоящие стеклянные окна в прочных рамах. Сколько неимоверных усилий и труда стоит доставить эти оконные стёкла в целости по Чуйскому тракту, может понять лишь тот, кому самому довелось по нему проехать,
 
 <a id="132">**-- 132 --**</a>
 
-mußt hat, bekamen doch 1911 meine auf dem Tarantas auf geladenen Stahlblechkoffer von den Stößen faustgroße Beulen und Löcher.
+ведь в 1911 году мои чемоданы из листовой стали, погруженные на тарантас, от толчков покрылись вмятинами и пробоинами величиной с кулак.
 
 Die vier russischen Läden machen durchschnittlich einen großen Umsatz, allerdings gibt es auch noch einige kleinere russische Händler, die von der Hand in den Mund leben. Sehen wir einstweilen von diesen kleineren Händlern ab. Alle europäischen Firmen, also die fünf russischen und die drei Vertreter einer deutschen Firma kaufen hauptsächlich Rohprodukte bei den Mongolen in scharfer Konkurrenz mit den Chinesen.
 
-Die Durchschnittsumsätze der einzelnen Firmen sind ungefähr folgende:
+Средние обороты отдельных фирм приблизительно следующие:
 
-|                                                 | Umsatz in Rubel |
-|-------------------------------------------------|-----------------|
-| Ignatieff (Laden)                               | 300 000         |
-| Kalmikow (arbeitet hauptsächlich in Silber)     | 250 000         |
-| Bodonow (Laden)                                 | 200 000         |
-| Koschunow (Laden)                               | 100 000         |
+| Фирма                                           | Оборот, рублей |
+|-------------------------------------------------|----------------|
+| Игнатьев (лавка)                                | 300 000        |
+| Калмыков (торгует преимущественно серебром)     | 250 000        |
+| Бодонов (лавка)                                 | 200 000        |
+| Кошунов (лавка)                                 | 100 000        |
 
-Die deutsche Firma Biedermann aus Leipzig hatte einen Durchschnittsumsatz von 250 000 Rubel.
+Немецкая фирма Бидерман из Лейпцига имела средний оборот в 250 000 рублей.
 
-In Uljasutai befinden sich auch fünf Wollwäschereien, die den obengenannten russischen Firmen gehören.
+В Улясутае находятся также пять шерстомоек, принадлежащих вышеупомянутым русским фирмам.
 
-Eingekauft wird nach Angabe des chinesischen Großkaufmanns Lininfa sowohl von Russen, wie von Chinesen zu folgenden Preisen. Ich füge die mir von ihm genannten Verkaufspreise in China hinzu. Die Verkaufspreise der Russen werden unabhängig von ihrem Einkaufspreis in Irbit, Jakutzk und Nischni-Nowgorod, sowie Leipzig bestimmt.
+По сведениям крупного китайского купца Лининфа, русские и китайцы закупают товары по следующим ценам. Я добавляю к ним названные им продажные цены в Китае. Продажные цены русских, независимо от закупочных цен, определяются в Ирбите, Якутске, Нижнем Новгороде, а также в Лейпциге.
 
-|                              | Einkauf---Rubel          | Verkauf Chinas in Rubel                           |
-|------------------------------|--------------------------|---------------------------------------------------|
-| Zobel pr. St                 | 30 40 50                 | 50 70 100---1000                                  |
-| Eichhörnchen                 | 0,25 0,30 0,35           | 0,40 Kop.                                         |
-| Fuchs                        | 5---25                   | 7 9 12 50                                         |
-| Wolf                         | 3                        | 7                                                 |
-| Kleine Schaffelle Merluschki | 0,20 0,25                | 0,40 0,50                                         |
-| Ziegenfelle                  | 0,45 0,50                | 0,60 0,65                                         |
-| Schaffelle                   | 0,45 0,50                | 0,60 0,65                                         |
-| Kuhfelle                     | 2,50 3,50 4,0            | werden von den Chinesen nur in Uljasutai verkauft |
-| Pferdefelle                  | 1,25 1,50 2,50 3,0       | ebenfalls                                         |
-| Tabargan                     | 0,50 1,50                | 1,50 1,80                                         |
-| Storia                       | 4.0                      | Verkauf in Uljasutai 6,0 bis 7,0                  |
-| Maralgehörn                  | 6,0 7,0---15,0 16,0      | Preis in China Geheimnis                          |
-| Maralfelle                   | 2,0 3,0                  | 6,0---8,0                                         |
-| Yackschwänze                 | 0,60 0,70                | 1,0---1,40                                        |
-| Pferdeschwänze               | 0,50                     | Weiterverkauf in Uljasutai zu 0,60---0,70         |
+| Товар                         | Закупочная цена, руб. | Продажная цена в Китае, руб.                |
+|-------------------------------|-----------------------|---------------------------------------------|
+| Соболь (за штуку)             | 30 40 50              | 50 70 100–1000                              |
+| Белка                         | 0,25 0,30 0,35        | 0,40                                        |
+| Лисица                        | 5–25                  | 7 9 12 50                                   |
+| Волк                          | 3                     | 7                                           |
+| Мелкие овчины (мерлушки)      | 0,20 0,25             | 0,40 0,50                                   |
+| Козьи шкуры                   | 0,45 0,50             | 0,60 0,65                                   |
+| Овчины                        | 0,45 0,50             | 0,60 0,65                                   |
+| Коровьи шкуры                 | 2,50 3,50 4,0         | Китайцы продают только в Улясутае           |
+| Конские шкуры                 | 1,25 1,50 2,50 3,0    | То же                                       |
+| Тарбаганы                     | 0,50 1,50             | 1,50 1,80                                   |
+| Стория                        | 4,0                   | Продажная цена в Улясутае — от 6,0 до 7,0   |
+| Панты маралов                 | 6,0 7,0–15,0 16,0     | Цена в Китае держится в секрете             |
+| Шкуры маралов                 | 2,0 3,0               | 6,0–8,0                                     |
+| Хвосты яков                   | 0,60  0,70            | 1,0–1,40                                    |
+| Конские хвосты                | 0,50                  | Перепродажа в Улясутае по 0,60–0,70         |
 
 <a id="133">**-- 133 --**</a>
 
-|                    | Einkauf---Rubel         | Verkauf Chinas in Rubel                                                   |
-|--------------------|-------------------------|---------------------------------------------------------------------------|
-| Hammelfett, Pfund  | 0,15                    | 0,20---0,30                                                               |
-| Kulifett, Pfund    | 0,25                    | 0,30---0,35                                                               |
-| Ochsen (Yak)       | 20,0 25,0 30,0          | unbekannt. Weiterverkauf an die russischen Händler zu 50,0 60,0 und 100,0 |
-| Kamele             | 50,0---110,0            |                                                                           |
-| Pferde             | 20,0 25,0 100,0---300,0 | Gute Rennpferde, Paßgänger 300,0---3000,0                                 |
-| Hammel p. St       | 1,50---2,0              | 3,0 3,50                                                                  |
-| Gold (Solotnik)    | 4.50                    | 5,50 6,50                                                                 |
+|                            | Закупочная цена, руб. | Продажная цена в Китае, руб.                                   |
+|----------------------------|-----------------------|----------------------------------------------------------------|
+| Бараний жир (за фунт)      | 0,15                  | 0,20–0,30                                                      |
+| Жир кули (за фунт)         | 0,25                  | 0,30–0,35                                                      |
+| Быки (яки)                 | 20,0 25,0 30,0        | Неизвестна. Перепродажа русским торговцам по 50,0 60,0 100,0   |
+| Верблюды                   | 50,0–110,0            |                                                                |
+| Лошади                     | 20,0 25,0 100,0–300,0 | Хорошие скаковые лошади и иноходцы — 300,0–3000,0              |
+| Бараны (за штуку)          | 1,50–2,0              | 3,0 3,50                                                       |
+| Золото (за золотник)       | 4,50                  | 5,50 6,50                                                      |
 
-Verkaufspreis der Ware in Uljasutai vor dem Ausbruch der Unruhen und nach der Vertreibung der Chinesen.
+Продажные цены на товары в Улясутае до начала беспорядков и после изгнания китайцев.
 
-|                                    |                 |                                                          |
-|------------------------------------|-----------------|----------------------------------------------------------|
-| Dalambu (Drell) pr. Archin         | 1.30            | 2,50                                                     |
-| Teeplatte (Ziegeltee) grün         | 0,70            | 1,20---3,0 pr. Stück, in Kisten                          |
-| Tabak (Paket)                      | 0 40            | zu 27 Stück 0,80---2,50                                  |
-| Teeplatte (Ziegeltee) schwarz      | 0,50            | 1,10---3,50 pr. St., in Kisten zu 72 Stück gekauft       |
-| Tojambu (Stoff) das ganze Stück    | 3,50---7,50     |                                                          |
-| Seide (Fansa) für Männer das ganze Stück a 12 Archin. Einkaufspreis in China 6 Lan | 12,50---16,0       |       |
-| Seide für Frauen, Einkauf 3 Lan    | 7,0---10,0      |                                                          |
-| Schin-Schun-Scha (rohgewebte Seide) Männer St. a 12 Archin. Einkauf 9 Rbl | 15,0                        | 25,0  |
-| Seide für Frauen 12 Archin. Einkauf 4 Rbl                                 | 8,0                         | 12,0  |
-| Kupferne Teekannen                 | ---             |                                                          |
-| Emaillierte Teekannen.             | Deutsches Fabrikat, über Lodz und Moskau eingeführt, Preise unbekannt. |   |
+| Товар                                                             | До изгнания, руб.| После изгнания, руб.                      |
+|-------------------------------------------------------------------|------------------|-------------------------------------------|
+| Даламбу (тик), за аршин                                           | 1,30             | 2,50                                      |
+| Зелёный кирпичный чай (плитка)                                    | 0,70             | 1,20–3,0 за штуку, в ящиках по 27 штук    |
+| Табак (пакет)                                                     | 0,40             | 0,80–2,50                                 |
+| Чёрный кирпичный чай (плитка)                                     | 0,50             | 1,10–3,50 за штуку, в ящиках по 72 штуки  |
+| Тоямбу (ткань), за целый кусок                                    | 3,50–7,50        |                                           |
+| Шёлк (фанса), мужской, кусок в 12 аршин (закупка в Китае — 6 лан) | 12,50–16,0       |                                           |
+| Женский шёлк (закупка — 3 лан)                                    | 7,0–10,0         |                                           |
+| Шин-Шун-Ша (груботканый шёлк), мужской, кусок в 12 аршин (закупка — 9 руб.) | 15,0   | 25,0                                      |
+| Женский шёлк, 12 аршин (закупка — 4 руб.)                         | 8,0              | 12,0                                      |
+| Медные чайники                                                    | —                |                                           |
+| Эмалированные чайники                                             | Немецкого производства, ввозятся через Лодзь и Москву; цены неизвестны | |
 
-Durchwandert man die Straßen der Stadt Uljasutai, so fallen einem sofort die ganz offenen Läden, nur durch eine durchgehende Theke mit Klapptür versehen, auf. Es sieht genau so aus, als habe der Baumeister die vordere Wand im Ladenraum vergessen. Der Handel spielt sich hierdurch gewissermaßen auf der Straße ab, doch sind die ausgestellten Sachen meistens nur für die Zufallskäufer zur Schau gestellt. Häufig sieht man die Mongolen, scheinbar hilflose, krummbeinige Reitergestalten, meistens in roten Stoff gekleidet mit gelbem Gürtel --- es sind dies Lamas niedrigeren Grades --- in ihren mongolischen Stiefeln von
+Прогуливаясь по улицам Улясутая, сразу обращаешь внимание на совершенно открытые лавки, отгороженные от улицы лишь сплошным прилавком с откидной дверцей. Кажется, будто строитель попросту забыл возвести переднюю стену торгового помещения. Таким образом, торговля здесь происходит как бы прямо на улице, хотя выставленные товары большей частью предназначены лишь для привлечения случайных покупателей. Нередко можно видеть монголов — с виду беспомощных, кривоногих всадников, одетых преимущественно в красную ткань с жёлтым поясом (это ламы низших степеней), — которые в своих монгольских сапогах переваливаются от
 
 <a id="134">**-- 134 --**</a>
 
-Laden zu Laden wackeln, um hier ein Stück Dalambu, dort Tabak oder irgend etwas anderes von den ausgestellten Herrlichkeiten zu erhandeln. In den russischen Läden werden sie von russischen Verkäufern bedient, die meistens als kleine Knaben in die Mongolei gekommen sind, selbstverständlich sind diese später mit Sitten, Sprache, und Gebräuchen der Mongolen ebenso vertraut wie diese selbst. Von den russischen Firmen handelt die Firma Ignatieff ausschließlich nur mit russischer Ware. Der alte verstorbene I. G. Ignatieff, dessen Bekanntschaft ich in Ongudai 1910 machte, war einer der letzten alten Pioniere, die noch übrig geblieben waren; er lebte in der Mongolei ungefähr 45 Jahre--- die mir von seinem Sohn mitgeteilte genaue Zeit ist mir entfallen. So viel mir bekannt, hat I. G. Ignatieff mit Hilfe seiner überaus tüchtigen Frau in dieser Zeit nur ein Vermögen von etwa 50 000 Rubel erworben. Das beweist, daß entweder der ausschließlich russische Ware führende Kaufmann weniger Aussicht hat, ein gutes Geschäft zu machen, als seine auf das Ganze ausgehenden russischen und chinesischen Konkurrenten, wie z. B. die Firma Assanow in Kobdo, oder aber er war zu ehrlich, um sich auf solche verzweifelte und häufig recht schmutzige Spekulationen einzulassen, wie das bei anderen Firmen üblich war. Heute nach seinem Tod wird das Geschäft von seinem ältesten Sohn in Uljasutai, der auch der Vorsteher der russischen Kaufmannschaft in Uljasutai ist, unter Oberaufsicht seiner allzu energischen Mutter weitergeführt.
+лавки к лавке, чтобы выторговать здесь кусок даламбу, там табак или ещё что-нибудь из выставленных соблазнительных товаров. В русских лавках их обслуживают русские приказчики, которые большей частью приехали в Монголию ещё маленькими мальчиками и впоследствии, разумеется, освоили нравы, язык и обычаи монголов не хуже самих монголов. Из русских фирм только фирма Игнатьева торгует исключительно русскими товарами. Покойный И. Г. Игнатьев, с которым я познакомился в Онгудае в 1910 году, был одним из последних оставшихся в живых старых первопроходцев. Он прожил в Монголии около 45 лет — точный срок, сообщённый мне его сыном, я забыл. Насколько мне известно, за всё это время И. Г. Игнатьев с помощью своей чрезвычайно деятельной жены нажил состояние всего около 50 000 рублей. Это доказывает либо то, что купец, торгующий исключительно русскими товарами, имеет меньше шансов на успех, чем его русские и китайские конкуренты, стремящиеся извлечь выгоду из всего, как, например, фирма Асанова в Кобдо, либо то, что он был слишком честен, чтобы пускаться в столь отчаянные и зачастую весьма грязные спекуляции, какие были обычным делом для других фирм. Теперь, после его смерти, дело продолжает в Улясутае старший сын, являющийся также старшиной русского купечества в городе, под верховным надзором своей чрезмерно энергичной матери.
 
-Die Firma Bodonow, vertreten durch A. G. Bodonow, hat neben der Firma Ignatieff ihren Laden. A. G. Bodonow selber ist ein hochintelligenter, tüchtiger Kaufmann mit einem für Biisker Verhältnisse überaus weiten Blick und großer Unternehmungslust. Seine geschäftliche, wie sportliche Kaltblütigkeit ist unter seinen Bekannten sprichwörtlich. Der Umsatz im Laden der Firma Bodonow war, genau so wie der Umsatz bei den anderen Russen, bis kurz vor der Vernichtung des chinesischen Handels sehr stark zurückgegangen. Betrug des Handelsumsatz früher 200 Lan pro Tag, so galt in letzter Zeit 50 Lan pro Tag schon als eine gute Hinnahme.
+Фирма Бодонова, представленная А. Г. Бодоновым, имеет лавку по соседству с фирмой Игнатьева. Сам А. Г. Бодонов — исключительно умный, способный купец, отличающийся необычайно широким для бийских условий кругозором и большой предприимчивостью. Его хладнокровие как в делах, так и в спорте вошло среди знакомых в поговорку. Оборот лавки Бодонова, как и обороты других русских торговцев, вплоть до незадолго до разгрома китайской торговли сильно сокращался. Если прежде дневной оборот составлял 200 лан, то в последнее время уже выручка в 50 лан за день считалась хорошей.
 
-Der Laden selber ist eine Art Kaufhaus, ähnlich Tietz und Wertheim im Kleinen, nur für Mongolen, Chinesen und Europäer eingerichtet und den mongolischen Verhältnissen entsprechend zugestutzt. Hier findet man feingearbeitete Metallwaren aus Deutschland, englische photographische Platten, deutschen Agfa-Entwickler, mit einem Wort, hier kann sich auch ein nach hierher verschlagener Reisender oder Sportsmann mit manchen nützlichen, und wenn er nicht allzu große Ansprüche stellt, auch zum Komfort nötigen Sachen versehen.
+Сама лавка представляет собой нечто вроде небольшого универсального магазина, наподобие магазинов Тица и Вертгейма, только рассчитанного на монголов, китайцев и европейцев и приспособленного к местным монгольским условиям. Здесь можно найти изящно изготовленные металлические изделия из Германии, английские фотографические пластинки, немецкий проявитель «Агфа» — словом, даже случайно занесённый сюда путешественник или любитель спорта может приобрести немало полезных вещей, а если он не слишком требователен, то и всё необходимое для некоторого комфорта.
 
 <a id="135">**-- 135 --**</a>
 
-Betritt man einen der russischen Läden, so wird man von einem der Angestellten --- die halb russisch, halb mongolisch gekleidet sind --- in das Kontor des betreffenden Kaufmanns geführt. Auch hier nimmt, wie bei den Chinesen, der "Kamon", --- allerdings nicht immer ganz so sauber wie bei diesen --- beinahe ein Drittel des Zimmers ein. Dieser niedrige, die ganze Zimmerbreite ausfüllende Kamon ist mit besserem Filz und rotem Tuch überzogen. Bei Bodonow und Ignatieff sind die eigentlichen Wohnungen der Inhaber der Firmen vollständig russisch eingerichtet. So steht z. B. im Empfangsraume der Firma Ignatieff ein mächtiges, stark vergoldetes, protzenhaft bis zur Decke reichendes Heiligenbild. Hier wird man mit ruhiger Gastfreundschaft, die mir gegenüber mit einem tüchtigen Teil Mißtrauen gewürzt war, bewirtet. Betrat ich den Laden eines chinesischen Großkaufmanns, so war ich gewöhnlich überrascht von der klugen und doch zurückhaltenden Liebenswürdigkeit des chinesischen Besitzers. Kaum hatte ich auf dem sauberen Kamon Platz genommen --- der Hausnerr trat mir gewöhnlich mit ausgesuchter Höflichkeit seinen Platz ab --- so stand auch schon, von einem flinken, schwarzgekleideten Chinesen herbeigetragen, eine kleine, mit köstlich schmeckendem Tee gefüllte Teeschale auf dem rot lackierten Tische. Rosinen, Mandeln und ein gezuckertes, trockenes, nach ranziger Butter schmeckendes Gebäck hatte ebenso flink ein anderer schon aufgetischt. Der dritte und vierte schob die langen chinesischen Tabakspfeifen mit dem nötigen Tabak vor mich hin, ein anderer reichte mir einen brennenden, dünnen, wohlriechenden, kerzenartig fest zusammengerollten Papierfidibus. Alle Hantierungen dieser chinesischen Dienerschaft geschehen schnell und geräuschlos und verdoppeln dadurch die Annehmlichkeit der Bewirtung. In der Nähe des Fensters hockte gewöhnlich der Buchhalter der Firma, der mit senkrechtem, nach unten gehaltenen spitzen Pinsel seine Eintragungen in das Hauptbuch machte und hier liegt, glaube ich, die Hauptstärke und Überlegenheit der Chinesen den Russen gegenüber. Alles, auch das geringste, wird mit pedantischer Genauigkeit eingetragen und vermerkt. Ist doch der Buchhalter nicht etwa nur dem Vorsteher der Abteilung, sondern auch dem eigentlichen Spezialbevollmächtigten in der Heimat besonders verantwortlich. Vor dem Kamon brennt in einem kreisrunden, schwarzen, zugedeckten, dünnwandigen Eisenblechbehälter ständig ein Holzkohlenfeuer, um den Tee warm zu erhalten. An den Wänden hängen Papierrollbilder mit Abbildungen aus dem Heldenzeitalter der Chinesen. Sämtliche Rollbilder erzählen meist die ganze Geschichte eines Helden. Wilde Reitergestalten mit fratzenhaften, Furcht erweckenden Gesichtern, speerschwingende Amazonen, böse und gute Geister im Himmel und auf der
+Войдя в одну из русских лавок, посетитель попадает в руки одного из служащих, одетых наполовину по-русски, наполовину по-монгольски, который провожает его в контору купца. Здесь, как и у китайцев, «камон» занимает почти треть комнаты, хотя содержится не всегда в такой же чистоте. Этот невысокий помост, простирающийся во всю ширину комнаты, покрыт хорошим войлоком и красным сукном. У Бодонова и Игнатьева собственные жилые помещения владельцев фирм обставлены совершенно по-русски. Так, например, в приёмной фирмы Игнатьева стоит огромная, сильно позолоченная, вычурная икона, достигающая почти самого потолка. Здесь гостя угощают со спокойным радушием, которое в отношении меня было приправлено изрядной долей недоверия.
+
+Когда я входил в лавку крупного китайского купца, меня обычно поражала умная и вместе с тем сдержанная любезность китайского хозяина. Едва я успевал расположиться на чистом камоне — хозяин, как правило, с изысканной учтивостью уступал мне своё место, — как на красном лакированном столике уже появлялась небольшая чашка восхитительного чая, принесённая проворным китайцем в чёрной одежде. Другой столь же быстро выставлял изюм, миндаль и сухое сладкое печенье, отдававшее прогорклым маслом. Третий и четвёртый пододвигали ко мне длинные китайские курительные трубки и необходимый табак, ещё один подавал зажжённую тонкую ароматную бумажную лучинку, туго скрученную наподобие свечи. Все движения китайской прислуги совершаются быстро и бесшумно, что делает угощение вдвойне приятным.
+
+Возле окна обычно сидел на корточках бухгалтер фирмы, который тонкой кистью, держа её вертикально кончиком вниз, делал записи в главной книге. И именно в этом, как мне кажется, заключается главная сила и превосходство китайцев над русскими. Всё, даже самая незначительная мелочь, записывается и учитывается с педантичной точностью. Ведь бухгалтер несёт особую ответственность не только перед заведующим отделением, но и перед главным уполномоченным фирмы на родине.
+
+Перед камоном в круглом чёрном закрытом сосуде из тонкого листового железа постоянно горит древесный уголь, чтобы чай оставался горячим. На стенах висят бумажные свитки с изображениями героических времён китайской истории. Каждый такой свиток обычно повествует о целой истории какого-нибудь героя. Дикие всадники с гротескными, внушающими ужас лицами, амазонки, размахивающие копьями, злые и добрые духи на небесах и на
 
 <a id="136">**-- 136 --**</a>
 
-Erde in feiner, bunter, aber geschmackvoller Ausführung, geben dem Ganzen einen künstlerischen Ausdruck.
+земле, искусно изображённые яркими, но гармонично подобранными красками, придают всему убранству художественную выразительность.
 
-Legt man sich nach all dem die Frage vor, warum ist eigentlich der russische Handel in Uljasutai, sowie in der ganzen äußeren Mongolei zurückgegangen, oder vielmehr warum hat er niemals eigentlich im Verhältnis zu dem chinesischen Handel festen Fuß fassen können, so sind dafür folgende Gründe anzuführen:
+Если после всего сказанного задаться вопросом, почему русская торговля в Улясутае, как и во всей Внешней Монголии, пришла в упадок, или, вернее, почему она так и не смогла по-настоящему укрепить свои позиции в сравнении с китайской торговлей, то следует назвать следующие причины:
 
-1\. Die Chinesen haben eine straffere Organisation und haben sich dort, wo der Handel am einträglichsten war, auf den vier Aimaks der Chalcha eine Monopolstellung gesichert.
+1. Китайцы имеют более строгую организацию и обеспечили себе монопольное положение в наиболее прибыльных торговых районах четырёх аймаков Халхи.
 
-2\. Die russische Ware ist teurer und meistens bedeutend schlechter als die von den Chinesen vertriebene ausländische Ware.
+2. Русские товары дороже и большей частью значительно хуже иностранных товаров, продаваемых китайцами.
 
-3\. Die Russen nehmen auf russische Ware von ihren Händlern zu hohe Prozente.
+3. Русские торговцы устанавливают слишком высокие наценки на русские товары, приобретаемые у них мелкими торговцами.
 
-4\. Die Moskauer und Lodzer Fabrikanten können keinen so wohlfeilen und den mongolischen Verhältnissen angepaßten Stoff, wie z. B. der englische Dalambu (Drell) und Zujamba (Tuch), liefern.
+4. Московские и лодзинские фабриканты не могут поставлять столь же дешёвые и приспособленные к монгольским условиям ткани, как, например, английские даламбу (тик) и зуямба (сукно).
 
-5\. Die Unredlichkeit und Raubgier der kleineren russischen Händler.
+5. Недобросовестность и алчность мелких русских торговцев.
 
-Rings um Uljasutai sitzen, wie schon erwähnt, 200 dieser kleinen russischen Händler, die häufig ihre feststehenden Jurten und auch kleinen Häuschen haben, oder aber mit den auf und ab nomadisierenden Mongolen ziehen, doch ist letzteres selten der Fall. In solch einem kleinen, für die Mongolen aber wichtigen Handelspunkt ist die Ware gewöhnlich in einer geräumigen Jurte, die als Lagerraum dient, untergebracht, während eine andere Jurte als Empfangsraum dient. Die verschiedenartigsten Waren werden von diesen Kleinhändlern auf den Chochunen verkauft. Folgende Tabelle soll über diesen Kleinhandel einigermaßen Auskunft geben:
+Как уже упоминалось, вокруг Улясутая живут около 200 таких мелких русских торговцев. Нередко они имеют постоянные юрты и небольшие домики, иногда же кочуют вместе с монголами, переходящими с одного места на другое, хотя последнее встречается редко. В таком небольшом, но важном для монголов торговом пункте товары обычно размещаются в просторной юрте, служащей складом, тогда как другая юрта используется для приёма посетителей. Эти мелкие торговцы продают в хошунах самые разнообразные товары. Следующая таблица даёт некоторое представление об этой мелкой торговле:
 
-| Ware                                                                                      | Archin   | Rubel | Tee     | Tabargan |
-|-------------------------------------------------------------------------------------------|----------|-------|---------|----------|
-| Suknow (Tuch), dünn, bei den Mongolen sehr behebt, zahlen jeden Preis                     | 1        | 3,20  |         |          |
-| Soldatentuch dick, rot gefärbt (Zujamba), ist die begehrteste Ware                        | 1        | 3,30  | ---     | ---      |
-| Plüsch (im Bezirk des Chan-Dischi-Wan)                                                    | 1        | 0,30  | 1/2     | ---      |
-| Halbsamt bunt, geht sehr gut                                                              | 1 1/2 qu.| 0,60  | 1       | ---      |
-| Moleskin                                                                                  | 2        | 0,60  | 1       | ---      |
-| Satin, geht mittelmäßig                                                                   | 1        | 0,60  | 1       | ---      |
-| Flanell, geht schwach                                                                     | 2        | 0,60  | ---     | ---      |
-| Kaschmir                                                                                  | 1        | ---   | 1 1/2   | ---      |
-| Boumassé leichter Stoff                                                                   | 1 1/2    | 0,60  | 1       | ---      |
-| Lastik                                                                                    | 1 1/2    | 0,60  | 1       | ---      |
+| Товар                                                                 | Аршин        | Рубли | Чай  | Тарбаганы |
+|-----------------------------------------------------------------------|--------------|-------|------|-----------|
+| Сукно тонкое, очень любимое монголами, готовыми платить любую цену    | 1            | 3,20  |      |           |
+| Солдатское сукно, толстое, окрашенное в красный цвет (зуямба), самый ходовой товар | 1 | 3,30 |—    | —         |
+| Плюш (в округе Хан-Диши-вана)                                         | 1            | 0,30  | ½    | —         |
+| Полубархат цветной, очень хорошо раскупается                          | 1½ кв.       | 0,60  | 1    | —         |
+| Молескин                                                              | 2            | 0,60  | 1    | —         |
+| Сатин, продаётся посредственно                                        | 1            | 0,60  | 1    | —         |
+| Фланель, продаётся плохо                                              | 2            | 0,60  | —    | —         |
+| Кашемир                                                               | 1            | —     | 1½   | —         |
+| Бумазея, лёгкая ткань                                                 | 1½           | 0,60  | 1    | —         |
+| Ластик                                                                | 1½           | 0,60  | 1    | —         |
 
 <a id="137">**-- 137 --**</a>
 
-| Ware                                      | Aichin | Rubel  | Tee   | Tabargan |
-|-------------------------------------------|--------|--------|-------|----------|
-| Zwillich                                  | 2 1/2  | 0,60   | 2 1/2 | ---      |
-| Teekannen                                 | ---    | 1,20   | ---   | ---      |
-| Kessel                                    | ---    | 1,50   | ---   | ---      |
-| Krüge                                     | ---    | 0,30   | ---   | ---      |
-| Tassen                                    | ---    | 0,50   | ---   | ---      |
-| Kochkessel                                | ---    | 0,40   | ---   | 2        |
-| Teller                                    | ---    | 0,30   | ---   | ---      |
-| Emailleeimer                              | ---    | 2,40   | ---   | ---      |
-| Emaillierte Waschbecken                   | ---    | 12,--- | ---   | ---      |
-| Emaillierte Krüge                         | ---    | 1,40   | ---   | 7        |
-| Kleine kupferne Krüge                     | ---    | 2,---  | ---   | 50       |
-| Eisenstangen                              | 8      | ---    | 2     | ---      |
-| Stabeisen                                 | 2 1/2  | ---    | 2     | ---      |
-| Rundeisenstab                             | 2 1/2  | ---    | 2     | ---      |
-| Hammer                                    | ---    | 1,20   | ---   | ---      |
-| Feile                                     | ---    | ---    | 4     | ---      |
-| Gußeiserne Kessel, groß                   | ---    | 4.50   | ---   | ---      |
-| Gußeiserne Kessel, klein                  | ---    | 1.50   | ---   | ---      |
-| Bohrer                                    | ---    | ---    | 1     | ---      |
-| Schloß                                    | ---    | ---    | 1/2   | ---      |
-| Nägel klein, dünn, 120 Stück              | ---    | 1,60   | ---   | ---      |
-| Ketten                                    | ---    | ---    | ---   | 8        |
-| Bratpfanne                                | ---    | ---    | 1 1/2 | ---      |
-| Taschenmesser, gewöhnlichste Sorte        | ---    | 1,40   | ---   | 7        |
-| Einfaches Stellmesser                     | ---    | 0,60   | ---   | 3        |
-| Verarbeitetes Leder (Fabrik Marosow)      | 1/4    | 1,90   | ---   | ---      |
-| Leder (Kiachta)                           | 1/4    | 1,20   | ---   | ---      |
-| Ganzes Lederstück                         | ---    | ---    | ---   | 100      |
-| Streichhölzchen (sehr gesucht)            | ---    | 0,20   | ---   | 2        |
-| Antwerpener Kerzen                        | ---    | 0,60   | ---   | ---      |
-| Zucker, 2 1/2 Pfund                       | ---    | 0,80   | ---   | ---      |
-| Schreibpapier, 3 Bogen                    | ---    | 0,05   | ---   | ---      |
-| Migränestift (sehr gesucht)               | ---    | 0,20   | ---   | 2        |
-| Toillettenseife mit Blumengeruch          | ---    | 0,30   | ---   | ---      |
-| Wachstuch                                 | 1      | 0,60   | ---   | ---      |
+| Товар                                                       | Аршины | Рубли | Чай (плитки) | Тарбаганы (шкурки) |
+|-------------------------------------------------------------|--------|-------|--------------|--------------------|
+| Двунитка (плотная ткань)                                    | 2½     | 0,60  | 2½           | —                  |
+| Чайники                                                     | —      | 1,20  | —            | —                  |
+| Котлы                                                       | —      | 1,50  | —            | —                  |
+| Кувшины                                                     | —      | 0,30  | —            | —                  |
+| Чашки                                                       | —      | 0,50  | —            | —                  |
+| Котелки для варки пищи                                      | —      | 0,40  | —            | 2                  |
+| Тарелки                                                     | —      | 0,30  | —            | —                  |
+| Эмалированные вёдра                                         | —      | 2,40  | —            | —                  |
+| Эмалированные умывальные тазы                               | —      | 12,00 | —            | —                  |
+| Эмалированные кувшины                                       | —      | 1,40  | —            | 7                  |
+| Маленькие медные кувшины                                    | —      | 2,00  | —            | 50                 |
+| Железные прутья                                             | 8      | —     | 2            | —                  |
+| Железо в прутках                                            | 2½     | —     | 2            | —                  |
+| Круглый железный прут                                       | 2½     | —     | 2            | —                  |
+| Молоток                                                     | —      | 1,20  | —            | —                  |
+| Напильник                                                   | —      | —     | 4            | —                  |
+| Большой чугунный котёл                                      | —      | 4,50  | —            | —                  |
+| Маленький чугунный котёл                                    | —      | 1,50  | —            | —                  |
+| Сверло                                                      | —      | —     | 1            | —                  |
+| Замок                                                       | —      | —     | ½            | —                  |
+| Мелкие тонкие гвозди (120 штук)                             | —      | 1,60  | —            | —                  |
+| Цепи                                                        | —      | —     | —            | 8                  |
+| Сковорода                                                   | —      | —     | 1½           | —                  |
+| Перочинный нож, самый простой сорт                          | —      | 1,40  | —            | 7                  |
+| Простой выкидной нож                                        | —      | 0,60  | —            | 3                  |
+| Выделанная кожа (фабрика Маросова)                          | ¼      | 1,90  | —            | —                  |
+| Кожа (из Кяхты)                                             | ¼      | 1,20  | —            | —                  |
+| Цельный кусок кожи                                          | —      | —     | —            | 100                |
+| Спички (пользуются большим спросом)                         | —      | 0,20  | —            | 2                  |
+| Антверпенские свечи                                         | —      | 0,60  | —            | —                  |
+| Сахар (2½ фунта)                                            | —      | 0,80  | —            | —                  |
+| Писчая бумага (3 листа)                                     | —      | 0,05  | —            | —                  |
+| Ментоловый карандаш от мигрени (пользуется большим спросом) | —      | 0,20  | —            | 2                  |
+| Туалетное мыло с цветочным ароматом                         | —      | 0,30  | —            | —                  |
+| Клеёнка                                                     | 1      | 0,60  | —            | —                  |
 
-Brillen und Konserven werden, letztere besonders in der Stadt Ulja- sutai flott verkauft, kleine Taschenspiegel, sowie eingerahmte Spiegel, auf deren Rückseite die Photographie irgend einer chinesischen Schönheit angebracht ist, sind sehr gesucht. Die oben angeführten Preise sind als die niedrigsten anzusehen, da es dem Kleinhändler jeden Augenblick freisteht, dieselben nach oben abzurunden. Um einen Begriff über die Kaufkraft der Mongolen zu bekommen, sei hier einmal das Budget einer mittleren begüterten Mongolenfamilie nach I. M. Marosow, Mitglied der Moskauer Handelsexpedition in der Mongolei, aufgeführt:
+Очки и консервы, особенно последние в самом Улясутае, продаются бойко. Большим спросом пользуются маленькие карманные зеркальца, а также зеркала в рамах, на обратной стороне которых помещена фотография какой-нибудь китайской красавицы. Приведённые выше цены следует считать самыми низкими, поскольку мелкий торговец в любой момент может по своему усмотрению округлить их в большую сторону. Чтобы дать представление о покупательной способности монголов, приведу здесь бюджет монгольской семьи среднего достатка по данным И. М. Маросова, участника Московской торговой экспедиции в Монголию:
 
 <a id="138">**-- 138 --**</a>
 
-Wert eines Haushaltes.
+Стоимость имущества одного хозяйства.
 
-| ------------------ |  ------- |
-| Jurte              | 37 Rubel |
-| Vieh               | 775      |
-| Kleider und Schuhe | 165      |
-| Arbeitsinventar    | 24       |
-| Hausgeräte         | 57       |
+| Имущество          | Стоимость, руб. |
+|--------------------|-----------------|
+| Юрта               | 37              |
+| Скот               | 775             |
+| Одежда и обувь     | 165             |
+| Хозяйственный инвентарь | 24         |
+| Домашняя утварь    | 57              |
+| Итого              |   1058          |
 
-Summe 1058 Rubel
+Составные части отдельной юрты, сроки их службы и ежегодная амортизация.
 
-Zubehör zu einer Privatjurte während ihres Gebrauches und ihre jährliche Amortisation.
+| Материал или работа                                                   | Количество | Цена, руб.     | Сумма, руб. | Срок службы, лет | Амортизация за год, руб. | Примечание                             |
+|-----------------------------------------------------------------------|------------|----------------|-------------|------------------|--------------------------|----------------------------------------|
+| Деревянный обруч                                                      | 1          | 1,40           | 1,40        | 4                | 0,35                     | 1,40 руб. — расход на деревянные части |
+| Деревянные жерди к нему                                               | 60         | 0,28 за дюжину | 1,40        | 4                | 0,35                     |                                        |
+| Деревянный решётчатый каркас                                          | 4          | 0,70           | 2,80        | 4                | 0,70                     |                                        |
+| Верёвка                                                               | —          | 2,60           | 2,60        | 4                | 0,65                     | 65 коп. — домашняя работа              |
+| Очищенная шерсть для верхнего покрытия (5 алданов = 15 аршин = 11¼ м) | 2 пуда     | 4,80           | 9,60        | 4                | 2,40                     | 6 руб. — валяные войлочные изделия     |
+| Очищенная шерсть для бокового покрытия (7 алданов = 21 аршин = 17½ м) | 3 пуда     | 4,80           | 14,40       | 4                | 3,60                     |                                        |
+| Изготовление войлока из шерсти                                        | 12 алданов | 0,40           | 4,80        | 4                | 1,20                     |                                        |
+| Итого                                                             |            |                | 37,00   |                  | 9,25                 |                                        |
 
-| Ware                          | Anzahl        | Preis Rbl. | Summe Rbl. | Anzahl der Jahre im Gebrauch | Jährl. im Amortisation Rbl. Kop.   |                                      |
-|-------------------------------|---------------|------------|------------|------------------------------|------------------------------------|--------------------------------------|
-| Holzreifen                    | 1             | 1,40       | 1,40       | 4                            | 0,35                               | 1,40 Rubel Verbrauch Holzteile       |
-| Holzstangen dazu              | 60            | Dtz. 0,28  | 1,40       | 4                            | 0,35                               |                                      |
-| Holzgerüst in Scherenform     | 4             | 0,70       | 2,80       | 4                            | 0,70                               |                                      |
-| Schnur                        | ---           | 2,60       | 2,60       | 4                            | 0,65                               | 65 Kop. Hausarbeit                   |
-| Gereinigte Wolle für 5 Aldan = 15 Archin = 11 1/4 m für obere Bedeckung | 2 Pud         | 4,80       | 9,60       | 4    | 2,40             | 6 Rubel gewalkte Filzgegenstände     |
-| Gereinigte Wolle für Filz für die seitliche Bedeckung 7 Aldan = 21 Archin = 17 1/2 m | 3 Pud         | 4.80       | 14,40      | 4   | 3.60 |                                      |
-| Verarbeitung der Wolle zu Filz| 12 Aldan      | 0,40       | 4.80       | 4                            | 1,20                               |                                      |
-| Summe                         |               |            | 37, ---    |                              | 9,25                               |                                      |
+Поголовье скота в хозяйстве среднего достатка.
 
-Viehbestand einer mittleren Haushaltung.
+| Вид скота          | Количество | Цена, руб. | Сумма, руб. |
+|--------------------|------------|------------|-------------|
+| Овцы, козы         | 40         | 3          | 120         |
+| Крупный рогатый скот | 15       | 15         | 225         |
+| Лошади             | 20         | 20         | 400         |
+| Верблюды и яки     | ½          | 60         | 30          |
+| Итого              |            |            | 775         |
 
-| Art                 | Anzahl | Preis Rbl. | Summe Rbl. |
-|---------------------|--------|------------|------------|
-| Schafe, Ziegen      | 40     | 3          | 120        |
-| Hornvieh            | 15     | 15         | 225        |
-| Pferde              | 20     | 20         | 400        |
-| Kamele und Yacks    | 1/2    | 60         | 30         |
-|                     |        |            | 775        |
+Количество, стоимость и ежегодный износ одежды и сапог семьи из шести человек, состоящей из трёх взрослых и трёх детей.
 
-Anzahl, Preis und jährliche Abnutzung der Kleider und Stiefel einer sechsköpfigen Familie, bestehend aus drei Erwachsenen und drei Kindern.
-
-| Ware                           | Anzahl | Kostenpreis | Summe Rbl. | Anzahl d. Gebrauchsjahre | Jährliche Amortisation  |                                 |
-|--------------------------------|--------|-------------|------------|--------------------------|-------------------------|---------------------------------|
-| Rockartiger Mantel auf Pelz    | 2      | 12,---      | 24,---     | 5                        | 4,80                    | 44,80 Rubel Manufakturwaren     |
-| Rockartiger Mantel (Sommer)    | 3      | 3,10        | 9,30       | 2                        | 4,65                    |                                 |
-| Für Festtage                   | 2      | 15,---      | 30,---     | 3                        | 10,0                    |                                 |
-| Regenmantel                    | 2      | 8,40        | 16,80      | 4                        | 4,20                    |                                 |
-| Rock, Kinder                   | 3      | 2,---       | 6,---      | 2                        | 3,---                   |                                 |
+| Предмет одежды                  | Количество | Цена за штуку, руб. | Общая стоимость, руб. | Срок службы, лет | Ежегодная амортизация, руб. | Примечание                         |
+|---------------------------------|------------|---------------------|-----------------------|------------------|-----------------------------|------------------------------------|
+| Шуба халатообразного покроя      | 2          | 12,00               | 24,00                 | 5                | 4,80                        | 44,80 руб. — мануфактурные товары  |
+| Летний халат                    | 3          | 3,10                | 9,30                  | 2                | 4,65                        |                                    |
+| Праздничный халат               | 2          | 15,00               | 30,00                 | 3                | 10,00                       |                                    |
+| Дождевой плащ                   | 2          | 8,40                | 16,80                 | 4                | 4,20                        |                                    |
+| Детский халат                   | 3          | 2,00                | 6,00                  | 2                | 3,00                        |                                    |
 
 <a id="139">**-- 139 --**</a>
 
-| Ware                                  | Anzahl | Kostenpreis | Summe Rbl. | Anzahl d. Gebrauchsjahre | Jährliche Amortisation |                                          |
-|---------------------------------------|--------|-------------|------------|--------------------------|------------------------|------------------------------------------|
-| Pluderhosen, Männer und Frauen        | 3      | 0,80        | 2,40       | 1                        | 2,40                   | 44,80 Rubel Manufakturwaren              |
-| Beinkleider, Kinder                   | 3      | 0,40        | 1,20       | 1                        | 1,20                   |                                          |
-| Große Hemden                          | 6      | 1,10        | 6,60       | 1                        | 6,60                   |                                          |
-| Kinderhemden                          | 6      | 0,55        | 3,30       | 1                        | 3,30                   |                                          |
-| Hut, Erwachsene                       | 3      | 4, ---      | 12, ---    | 5                        | 2,40                   |                                          |
-| Hut, Kinder                           | 3      | 0,50        | 1,50       | 2                        | 0,75                   |                                          |
-| Gürtel, Männer                        | 3      | 1, ---      | 3, ---     | 2                        | 1,50                   |                                          |
-| Frauen, Kopfschmuck                   | I      | 15, ---     | 15, ---    | 10                       | 1,50                   | Galanteriewaren                          |
-| Schuhe, Erwachsene                    | 3      | 6, ---      | 18, ---    | 2                        | 9, ---                 | 12,75 Rubel Lederwaren                   |
-| Schuhe, Kinder                        | 3      | 2,50        | 7,50       | 2                        | 3,75                   |                                          |
-| Strümpfe, Erwachsene                  | 3      | 0,80        | 2,40       | 1                        | 2,40                   | 4,40 Rubel gewalkter Filz (Hausarbeit)   |
-| Filz für Betten und Unterlage         | 5      | 1,20        | 6, ---     | 3                        | 2, ---                 |                                          |
-|                                       |        |             | 165, ---   |                          | 64,20                  |                                          |
+| Предмет одежды                  | Количество | Цена за штуку, руб. | Общая стоимость, руб. | Срок службы, лет | Ежегодная амортизация, руб. | Примечание                               |
+|---------------------------------|------------|---------------------|-----------------------|------------------|-----------------------------|------------------------------------------|
+| Шаровары мужские и женские       | 3          | 0,80                | 2,40                  | 1                | 2,40                        | 44,80 руб. — мануфактурные товары        |
+| Детские штаны                   | 3          | 0,40                | 1,20                  | 1                | 1,20                        |                                          |
+| Рубахи для взрослых             | 6          | 1,10                | 6,60                  | 1                | 6,60                        |                                          |
+| Детские рубахи                  | 6          | 0,55                | 3,30                  | 1                | 3,30                        |                                          |
+| Головные уборы для взрослых     | 3          | 4,00                | 12,00                 | 5                | 2,40                        |                                          |
+| Детские головные уборы          | 3          | 0,50                | 1,50                  | 2                | 0,75                        |                                          |
+| Мужские пояса                   | 3          | 1,00                | 3,00                  | 2                | 1,50                        |                                          |
+| Женский головной убор           | 1          | 15,00               | 15,00                 | 10               | 1,50                        | Галантерейные товары                     |
+| Обувь для взрослых              | 3          | 6,00                | 18,00                 | 2                | 9,00                        | 12,75 руб. — кожевенные изделия          |
+| Детская обувь                   | 3          | 2,50                | 7,50                  | 2                | 3,75                        |                                          |
+| Чулки для взрослых              | 3          | 0,80                | 2,40                  | 1                | 2,40                        | 4,40 руб. — валяный войлок (домашняя работа) |
+| Войлок для постелей и подстилок | 5          | 1,20                | 6,00                  | 3                | 2,00                        |                                          |
+| Итого                       |            |                     | 165,00            |                  | 64,20                   |                                          |
 
-Arbeitsinventar. Preis, Zeit des Verbrauchs und jährliche Amortisation.
+Хозяйственный инвентарь. Стоимость, срок службы и ежегодная амортизация.
 
-| Ware                   | Anzahl | Kostenpreis | Summe Rbl. | Anzahl d. Gebrauchsjahre | Jährliche Amortisation |                             |
-|------------------------|--------|-------------|------------|--------------------------|------------------------|-----------------------------|
-| Zweirädriger Karren    | 1      | 5,50        | 5,50       | 2                        | 2,75                   | 2,92 Rbl. Abnutzungs Holzt. |
-| Joch                   | 1      | 0,50        | 0,50       | 3                        | 0,17                   |                             |
-| Sattel                 | 3      | 6, ---      | 18, ---    | 5                        | 3,60                   | 3,60 Lederverbr.            |
-|                        |        |             | 24, ---    |                          | 6,52                   |                             |
+| Предмет               | Количество | Цена за штуку, руб. | Общая стоимость, руб. | Срок службы, лет | Ежегодная амортизация, руб. | Примечание                               |
+|-----------------------|------------|---------------------|-----------------------|------------------|-----------------------------|------------------------------------------|
+| Двухколёсная телега   | 1          | 5,50                | 5,50                  | 2                | 2,75                        | 2,92 руб. — износ деревянных изделий     |
+| Ярмо                  | 1          | 0,50                | 0,50                  | 3                | 0,17                        |                                          |
+| Седло                 | 3          | 6,00                | 18,00                 | 5                | 3,60                        | 3,60 руб. — износ кожаных изделий        |
+| Итого             |            |                     | 24,00             |                  | 6,52                    |                                          |
 
-Hausrat. Preis, Dauer des Gebrauchs, jährliche Amortisation.
+Домашняя утварь. Стоимость, срок службы и ежегодная амортизация.
 
-| Ware                              | Anzahl | Kostenpreis | Summe Rbl. | Anzahl d. Gebrauchsjahre | Jährliche Amortisation |                                                       |
-|-----------------------------------|--------|-------------|------------|--------------------------|------------------------|-------------------------------------------------------|
-| Großer gußeiserner Kochkessel     | 1      | 4, ---      | 4, ---     | 4                        | 1, ---                 | 583 Rbl. für eiserne, kupferne und gußeiserne Sacher. |
-| Kleiner dto                       | 1      | 0,80        | 0,80       | 6                        | 0,14                   |                                                       |
-| Kupferne Teekanne (Dambo)         | 2      | 1,90        | 3,80       | 4                        | 0,95                   |                                                       |
-| Mörser z. Teestampfen (Metall)    | 1      | 2,10        | 2,10       | 7                        | 0,30                   |                                                       |
-| Messer                            | 2      | 2,50        | 5, ---     | 4                        | 1,20                   |                                                       |
-| Schöpflöffel                      | 1      | 0,70        | 0,70       | 5                        | 0,14                   |                                                       |
-| Rasierzeug                        | 1      | 1,60        | 1,60       | 6                        | 0,26                   |                                                       |
-| Schere                            | 1      | 0,60        | 0,60       | 4                        | 0,15                   |                                                       |
-| Gewehr                            | 1      | 8, ---      | 8, ---     | 10                       | 0,80                   |                                                       |
-| Fallen (Wolf u. Fuchs)            | 1      | 2, ---      | 2, ---     | 5                        | 0,40                   |                                                       |
-| Götterfiguren                     | 3      | 1,60        | 4,80       | 4                        | 1,20                   |                                                       |
-| Leuchtschalen f. Talgkerzen       | 1      | 1, ---      | 1, ---     | 2                        | 0,50                   |                                                       |
-| Tabaksbeutel                      | 1      | 2, ---      | 2, ---     | 2                        | 1, ---                 | 1 Rbl. Galanteriewaren                                |
-| Holzeimer                         | 2      | 1, ---      | 2, ---     | 2                        | 1, ---                 | 3,10 Rbl. Ausgaben für Holzgeschirr                   |
-| Teetassen (Holz)                  | 6      | 0,20        | 1,20       | 1                        | 1,20                   |                                                       |
-| Kisten                            | 3      | 3, ---      | 9, ---     | 10                       | 0,90                   |                                                       |
+| Предмет                          | Количество | Цена за штуку, руб. | Общая стоимость, руб. | Срок службы, лет | Ежегодная амортизация, руб. | Примечание                                      |
+|----------------------------------|------------|---------------------|-----------------------|------------------|-----------------------------|-------------------------------------------------|
+| Большой чугунный котёл           | 1          | 4,00                | 4,00                  | 4                | 1,00                        | 5,83 руб. — изделия из железа, меди и чугуна    |
+| Маленький чугунный котёл         | 1          | 0,80                | 0,80                  | 6                | 0,14                        |                                                 |
+| Медный чайник (дамбо)            | 2          | 1,90                | 3,80                  | 4                | 0,95                        |                                                 |
+| Металлическая ступка для чая     | 1          | 2,10                | 2,10                  | 7                | 0,30                        |                                                 |
+| Ножи                             | 2          | 2,50                | 5,00                  | 4                | 1,20                        |                                                 |
+| Половник                         | 1          | 0,70                | 0,70                  | 5                | 0,14                        |                                                 |
+| Бритвенные принадлежности        | 1          | 1,60                | 1,60                  | 6                | 0,26                        |                                                 |
+| Ножницы                          | 1          | 0,60                | 0,60                  | 4                | 0,15                        |                                                 |
+| Ружьё                            | 1          | 8,00                | 8,00                  | 10               | 0,80                        |                                                 |
+| Капканы на волков и лисиц        | 1          | 2,00                | 2,00                  | 5                | 0,40                        |                                                 |
+| Статуэтки божеств                | 3          | 1,60                | 4,80                  | 4                | 1,20                        |                                                 |
+| Плошки для сальных свечей        | 1          | 1,00                | 1,00                  | 2                | 0,50                        |                                                 |
+| Кисет                            | 1          | 2,00                | 2,00                  | 2                | 1,00                        | 1 руб. — галантерейные товары                   |
+| Деревянные вёдра                 | 2          | 1,00                | 2,00                  | 2                | 1,00                        | 3,10 руб. — расходы на деревянную утварь        |
+| Деревянные чашки для чая         | 6          | 0,20                | 1,20                  | 1                | 1,20                        |                                                 |
+| Ящики                            | 3          | 3,00                | 9,00                  | 10               | 0,90                        |                                                 |
 
 <a id="140">**-- 140 --**</a>
 
-| Ware                                      | Anzahl | Kostenpreis | Summe Rbl. | Anzahl d. Gebrauchsjahre | Jährliche Amortisation |                       |
-|-------------------------------------------|--------|-------------|------------|--------------------------|------------------------|-----------------------|
-| Lampen vor d. Heiligenbildern             | 3      | 0,80        | 2,40       | 4                        | 0,60                   | 1,75 Rbl. Fabrikware  |
-| Schnupftabaksdose                         | 2      | 1, ---      | 2, ---     | 5                        | 0,40                   | 1,75 Rbl. Fabrikware  |
-| Tabakspfeife                              | 1      | 1,50        | 1,50       | 2                        | 0,75                   | 1,75 Rbl. Fabrikware  |
-| Kuhmagen als Sack für Pferdemilch         | 1      | 2,50        | 2,50       | 2                        | 1,25                   | 1,25 Rbl. Hautware    |
-|                                           |        | 57, ---     |            |                          | 14,13                  |                       |
+| Предмет                                     | Количество | Цена за штуку, руб. | Общая стоимость, руб. | Срок службы, лет | Ежегодная амортизация, руб. | Примечание                           |
+|---------------------------------------------|------------|---------------------|-----------------------|------------------|-----------------------------|--------------------------------------|
+| Лампады перед изображениями божеств          | 3          | 0,80                | 2,40                  | 4                | 0,60                        | 1,75 руб. — фабричные изделия        |
+| Табакерки для нюхательного табака            | 2          | 1,00                | 2,00                  | 5                | 0,40                        | 1,75 руб. — фабричные изделия        |
+| Курительная трубка                          | 1          | 1,50                | 1,50                  | 2                | 0,75                        | 1,75 руб. — фабричные изделия        |
+| Коровий желудок в качестве мешка для кобыльего молока | 1 | 2,50           | 2,50                  | 2                | 1,25                        | 1,25 руб. — изделия из шкур          |
+| Итого                                   |            |                     | 57,00             |                  | 14,13                   |                                      |
 
-Einnahmen einer mittleren Familie.
+Доходы семьи среднего достатка.
 
-Die hier aufgeführten Verkaufspreise sind niedriger als in Tabelle II, weil der Mongole das jüngere und schwächere Vieh verkauft und das stärkere zur Überwinterung behält.
+Приведённые здесь продажные цены ниже, чем в таблице II, поскольку монгол продаёт более молодой и слабый скот, а более сильный оставляет на зимовку.
 
-| Ware                                      | Anzahl    | Preis   | Summe    | Bemerkung                    |
-|-------------------------------------------|-----------|---------|----------|------------------------------|
-| Verkauf, Hornvieh                         | 3         | 20, --- | 60, ---  | 306,60 Rubel Viehbestand     |
-| Pferdeverkauf                             | 4         | 25, --- | 100, --- |                              |
-| Kamele und Yacks                          | 1 --- 10  | 80, --- | 8, ---   |                              |
-| Hammelfleisch v. 8 Hammeln                | Pud 6     | 2, ---  | 12, ---  |                              |
-| Hammelfett                                | Pud 2     | 4, ---  | 8, ---   |                              |
-| Fleisch v. anderen Tieren                 | Pud 7 1/2 | 2, ---  | 15, ---  |                              |
-| Milch                                     | Eimer 88  | 0,50    | 44, ---  |                              |
-| Pferdemilch gegoren                       | Eimer 55  | 0,50    | 25, ---  |                              |
-| And. Produkte aus Milch                   | Pud 4     | 2, ---  | 8, ---   |                              |
-| Kuh- und Ochsenfelle                      | Stck. 5   | 1,70    | 8,50     |                              |
-| Hammelfelle von geschlachteten Hammel     | Stck. 8   | 0,45    | 3,60     |                              |
-| Lammfelle                                 | Stck. 5   | 0,20    | 1, ---   |                              |
-| Hammelwolle                               | Pud 3     | 4, ---  | 12, ---  |                              |
-| Kamelwolle                                | Pfd. 10   | 0,15    | 1,50     |                              |
-| Tabargan                                  | 4         | 0,70    | 2,80     | ---                          |
-| Haarwild                                  | 1/2       | 4, ---  | 2, ---   | 4,80 Rbl. aus Jagd           |
-| Ackerbau                                  | ---       | ---     | 10, ---  | 10 Rbl. Landwirtschaft       |
-|                                           |           |         |          | 6 Rubel                      |
-| Transport und Botenreiten                 | ---       | ---     | 6, ---   | Transport u. Reiten          |
-| Verschiedene Einnahmen                    | ---       | ---     | 2, ---   | 2 Rbl. Verschied.            |
-|                                           |           |         | 330, --- |                              |
+| Источник дохода                            | Количество  | Цена, руб. | Сумма, руб. | Примечание                     |
+|--------------------------------------------|-------------|------------|-------------|--------------------------------|
+| Продажа крупного рогатого скота            | 3           | 20,00      | 60,00       | 306,60 руб. — доходы от скота   |
+| Продажа лошадей                            | 4           | 25,00      | 100,00      |                                |
+| Верблюды и яки                             | 1/10        | 80,00      | 8,00        |                                |
+| Баранина от 8 баранов                      | 6 пудов     | 2,00       | 12,00       |                                |
+| Бараний жир                                | 2 пуда      | 4,00       | 8,00        |                                |
+| Мясо других животных                       | 7½ пуда     | 2,00       | 15,00       |                                |
+| Молоко                                     | 88 вёдер    | 0,50       | 44,00       |                                |
+| Квашеное кобылье молоко                    | 55 вёдер    | 0,50       | 25,00       |                                |
+| Другие молочные продукты                   | 4 пуда      | 2,00       | 8,00        |                                |
+| Коровьи и бычьи шкуры                      | 5 штук      | 1,70       | 8,50        |                                |
+| Овчины от забитых баранов                  | 8 штук      | 0,45       | 3,60        |                                |
+| Шкурки ягнят                               | 5 штук      | 0,20       | 1,00        |                                |
+| Овечья шерсть                              | 3 пуда      | 4,00       | 12,00       |                                |
+| Верблюжья шерсть                           | 10 фунтов   | 0,15       | 1,50        |                                |
+| Тарбаганы                                  | 4           | 0,70       | 2,80        | —                              |
+| Прочая добытая на охоте дичь (звери)       | ½           | 4,00       | 2,00        | 4,80 руб. — доходы от охоты     |
+| Земледелие                                 | —           | —          | 10,00       | 10 руб. — земледелие           |
+|                                            |             |            |             | 6 руб.                        |
+| Перевозка грузов и курьерская езда         | —           | —          | 6,00        | Перевозки и верховая езда      |
+| Различные доходы                           | —           | —          | 2,00        | 2 руб. — прочие доходы         |
+| Итого                                      |             |            | 330,00      |                                |
 
-Der Mongole verbraucht von seinem Viehbestand 20% zur Ernährung der Familie, die Schafe liefern ihm Fleisch, Fett und teilweise Winterkleidung. Bei gutem Winter beträgt der jährliche Abgang von Vieh 10%, von Lämmchen 20%. Der Mongole läßt aber gewöhnlich das Tier nicht eingehen, sondern tötet es, um es im Haushalt zu verbrauchen.
+На питание семьи монгол расходует 20% своего поголовья скота. Овцы дают ему мясо, жир и отчасти зимнюю одежду. При благополучной зимовке ежегодная убыль скота составляет 10%, а ягнят — 20%. Однако монгол обычно не даёт животному пасть, а забивает его, чтобы использовать в домашнем хозяйстве.
 
 <a id="141">**-- 141 --**</a>
 
-Jährliche Ausgaben.
+Ежегодные расходы.
 
-| Ware                               | Anzahl     | Preis Rbl. | Produkt s. Betriebes Rbl. | Produkte bez. mit Silber u. Ware | Summe Rbl.          | Bemerkung                         |
-|------------------------------------|------------|------------|---------------------------|----------------------------------|---------------------|-----------------------------------|
-| Fleisch und Fett                   | Pud 13 1/2 | 2, ---     | 27, ---                   | ---                              | 27, ---             | Nahrung 157,30 Rbl.               |
-| Fett                               | Pud 2      | 4, ---     | 8, ---                    | ---                              | 8, ---              |                                   |
-| Milch                              | Eimer 88   | 0,50       | 44, ---                   | ---                              | 44, ---             |                                   |
-| Pferdemilch, gegoren               | Eimer 50   | 0,50       | 25, ---                   | ---                              | 25, ---             |                                   |
-| And. Milchprodukte                 | Pud 4      | 2, ---     | 8, ---                    | ---                              | 8, ---              |                                   |
-| Tee                                | Ziegel 24  | 0,70       | ---                       | 16,80                            | 16,80               |                                   |
-| Salz                               | Pud 2      | 1, ---     | ---                       | 2, ---                           | 2, ---              |                                   |
-| Zucker                             | Pfund 5    | 0,30       | ---                       | 1,50                             | 1,50                |                                   |
-| Mehl, geröstete Gerste             | Pud 12     | 2, ---     | 10, ---                   | 14, ---                          | 24, ---             |                                   |
-| Getränke                           | ---        | ---        | ---                       | 1, ---                           | 1, ---              |                                   |
-| Tabak                              | Pak. 30    | 0,40       | ---                       | 12, ---                          | 12, ---             |                                   |
-| Feiertag (Dsam)                    | ---        | ---        | ---                       | 3, ---                           | 3, ---              |                                   |
-| Seelsorge                          | ---        | ---        | ---                       | 4, ---                           | 4, ---              |                                   |
-| Amortisation der Jurte             | ---        | ---        | 6, ---                    | 3,25                             | 9,25                | Besondere Ausgaben 114,70 Rbl.    |
-| Amort. Kleider u. Stiefel          | ---        | ---        | 2, ---                    | 62,20                            | 64,20               |                                   |
-| Amort. Handwerkszeug               | ---        | ---        | ---                       | 6,52                             | 6,52                |                                   |
-| Amort. Haushaltungsgegenstände     | ---        | ---        | ---                       | ---                              | ---                 |                                   |
-| Kleinere Ausgaben                  | ---        | ---        | ---                       | ---                              | ---                 |                                   |
-| Alba (Steuer) 10% des Besitzes     |            |            |                           | 77, ---                          | 77, ---             | Steuer 77 Rbl.                    |
-| Weideunkosten Vieh                 | ---        | ---        | ---                       | 8, ---                           | 8, ---              | Viehzucht 10 Rbl. Ackerbau 1 R.   |
-| Salz für Vieh                      | Pud 2      | 1, ---     | ---                       | 2, ---                           | 2, ---              |                                   |
-| Ackerbau                           | ---        | ---        | ---                       | 1, ---                           | 1, ---              |                                   |
-|                                    |            |            | 138, ---                  | 222, ---                         | 360, ---            |                                   |
+| Статья расходов                       | Количество | Цена, руб. | Из своего хозяйства, руб. | Оплачено серебром и товарами, руб. | Всего, руб. | Примечание                                  |
+|---------------------------------------|------------|------------|---------------------------|------------------------------------|-------------|---------------------------------------------|
+| Мясо и жир                            | 13½ пуда   | 2,00       | 27,00                     | —                                  | 27,00       | Питание — 157,30 руб.                       |
+| Жир                                   | 2 пуда     | 4,00       | 8,00                      | —                                  | 8,00        |                                             |
+| Молоко                                | 88 вёдер   | 0,50       | 44,00                     | —                                  | 44,00       |                                             |
+| Квашеное кобылье молоко               | 50 вёдер   | 0,50       | 25,00                     | —                                  | 25,00       |                                             |
+| Другие молочные продукты              | 4 пуда     | 2,00       | 8,00                      | —                                  | 8,00        |                                             |
+| Чай                                   | 24 кирпича | 0,70       | —                         | 16,80                              | 16,80       |                                             |
+| Соль                                  | 2 пуда     | 1,00       | —                         | 2,00                               | 2,00        |                                             |
+| Сахар                                 | 5 фунтов   | 0,30       | —                         | 1,50                               | 1,50        |                                             |
+| Мука, жареный ячмень                  | 12 пудов   | 2,00       | 10,00                     | 14,00                              | 24,00       |                                             |
+| Напитки                               | —          | —          | —                         | 1,00                               | 1,00        |                                             |
+| Табак                                 | 30 пакетов | 0,40       | —                         | 12,00                              | 12,00       |                                             |
+| Праздник (Цам)                        | —          | —          | —                         | 3,00                               | 3,00        |                                             |
+| Религиозные услуги                    | —          | —          | —                         | 4,00                               | 4,00        |                                             |
+| Амортизация юрты                      | —          | —          | 6,00                      | 3,25                               | 9,25        | Прочие расходы — 114,70 руб.                |
+| Амортизация одежды и сапог            | —          | —          | 2,00                      | 62,20                              | 64,20       |                                             |
+| Амортизация инструментов              | —          | —          | —                         | 6,52                               | 6,52        |                                             |
+| Амортизация домашней утвари           | —          | —          | —                         | —                                  | —           |                                             |
+| Мелкие расходы                        | —          | —          | —                         | —                                  | —           |                                             |
+| Алба (налог, 10% стоимости имущества) |            |            |                           | 77,00                              | 77,00       | Налоги — 77 руб.                            |
+| Расходы на выпас скота                | —          | —          | —                         | 8,00                               | 8,00        | Скотоводство — 10 руб.; земледелие — 1 руб. |
+| Соль для скота                        | 2 пуда     | 1,00       | —                         | 2,00                               | 2,00        |                                             |
+| Земледелие                            | —          | —          | —                         | 1,00                               | 1,00        |                                             |
+| Итого                             |            |            | 138,00                | 222,00                         | 360,00  |                                             |
 
-Berechnet man nun die Einwohnerzahl der äußeren Mongolei auf 3 Millionen Seelen mit 500 000 Jurten, so stellt sich der Reichtum der Chalcha folgendermaßen dar:
+Если принять численность населения Внешней Монголии за 3 миллиона человек, проживающих в 500 000 юрт, то богатство Халхи представится следующим образом:
 
-Anzahl der Jurten und Wert des Viehbestandes, in der äußeren Mongolei bei 500 000 Familien.
+Количество скота и его стоимость во Внешней Монголии при 500 000 семейных хозяйств.
 
-| Art                 | Anzahl     | Summe Rbl.  |
-|---------------------|------------|-------------|
-| Hammel und Ziegen   | 20 000 000 | 60 000 000  |
-| Pferde              | 7 500 000  | 112 500 000 |
-| Hornvieh            | 10 000 000 | 200 000 000 |
-| Kamele und Yacks    | 225 000    | 15 000 000  |
-|                     | 37 725 000 | 387 500 000 |
+| Вид скота            | Количество     | Стоимость, руб. |
+|----------------------|----------------|-----------------|
+| Бараны и козы        | 20 000 000     | 60 000 000      |
+| Лошади               | 7 500 000      | 112 500 000     |
+| Крупный рогатый скот | 10 000 000     | 200 000 000     |
+| Верблюды и яки       | 225 000        | 15 000 000      |
+| Итого                | 37 725 000     | 387 500 000     |
 
 <a id="142">**-- 142 --**</a>
 
-Aus den obengenannten Zahlen ist es nun nicht schwer, die Einnahmen und Ausgaben der Einwohnerschaft der äußeren Mongolei herauszuziehen und auch die Kaufkraft für die verschiedenen Fabrikate festzustellen.
+На основании приведённых выше цифр нетрудно теперь определить доходы и расходы населения Внешней Монголии, а также установить его покупательную способность в отношении различных фабричных изделий.
 
-Jährliche Einnahmen.
+Ежегодные доходы.
 
-| Art                 | Eine Haushaltung Rbl. | In der ganzen äuß. Mongolei Rbl. | Prozentual |
-|---------------------|-----------------------|----------------------------------|------------|
-| Viehzucht           | 306,70                | 153 350 000                      | 92,8       |
-| Ackerbau            | 10, ---               | 5 000 000                        | 3, ---     |
-| Fuhr- und Botenwesen| 6, ---                | 3 000 000                        | 1,0        |
-| Jagd                | 4,80                  | 2 400 000                        | 1,5        |
-| Verschiedenes       | 2,50                  | 1 250 000                        | 0,8        |
-|                     | 330, ---              | 165 000 000                      | 100 %      |
+| Источник дохода              | Одно хозяйство, руб. | Вся Внешняя Монголия, руб. | Доля, % |
+|------------------------------|----------------------|----------------------------|---------|
+| Скотоводство                 | 306,70               | 153 350 000                | 92,8    |
+| Земледелие                   | 10,00                | 5 000 000                  | 3,0     |
+| Гужевые перевозки и курьерская служба | 6,00        | 3 000 000                  | 1,0     |
+| Охота                        | 4,80                 | 2 400 000                  | 1,5     |
+| Прочие доходы                | 2,50                 | 1 250 000                  | 0,8     |
+| Итого                        | 330,00               | 165 000 000                | 100     |
 
 Jährliche Ausgaben.
 
@@ -2339,118 +2341,129 @@ Jährliche Ausgaben.
 | Ackerbau           | 1, ---           | 500 000                             | 0,2        | ---                                                  |---                                                      |
 |                    | 360, ---         | 180 000 000                         | 100 %      | 30, ---                                              |15 000 000                                               |
 
-Nachfrage nach den einzelnen Handelsartikeln, ihre Art und Benennung in Rubel.
+Спрос на отдельные предметы торговли, их виды и наименования, в рублях.
 
-Aus obigen angegebenen Ziffern ergibt sich ganz von selbst, welch ein großes Interesse Rußland und China, sowie die über China impor-
+Из приведённых выше цифр само собой становится ясно, насколько велики интересы России и Китая, а также других государств, ввозящих свои товары через Китай,
 
 <a id="143">**-- 143 --**</a>
 
-tierenden anderen Staaten an der Anknüpfung fester Handelsbeziehungen oder einer Monopolstellung, wie sie von den Russen und Chinesen an*gestrebt wurde, haben. Das jährliche Defizit von 30 Rubel pro Familie, die bei 500 000 Familien etwa 15 Millionen Rubel jährlich ausmachen, spielt absolut keine Rolle, wenn der Mongole sich entschlösse, jährlich nur einen Monat zu arbeiten, da es überall an Arbeitskräften fehlt, wie z. B. auf den Jero-Goldminen. Ebenso wäre diese jährliche Schuldenlast durch eine etwas bessere Ernährung und vorsichtigere Behandlung seiner Viehherden, die er im strengsten Winter sich selbst überläßt und durch seine Faulheit dem Hungertode nahe bringt, leicht aus der Welt du schaffen. Für Rußland kommt besonders die Produktion von 153 Millionen Rubel Lebendvieh in Betracht, da es über kurz oder lang darauf angewiesen ist, seine ganze sibirische Armee mit mongolischem Fleisch zu versorgen, ebenso wären den naheliegenden Kreisen des westlichen Sibiriens bei einer rationellen Einfuhr des Getreides nach der Mongolei statt nach Rußland und dem fernen Osten die besten Aussichten geboten, für dieses in der Mongolei äußerst seltene Produkt einen vorzüglichen Käufer zu finden.*
+в установлении прочных торговых отношений или завоевании монопольного положения, к чему и стремились русские и китайцы. Ежегодный дефицит в 30 рублей на семью, составляющий при 500 000 семей около 15 миллионов рублей в год, не имел бы совершенно никакого значения, если бы монгол решил работать хотя бы один месяц в году, поскольку повсюду ощущается недостаток рабочих рук, например на золотых приисках Еро. Столь же легко можно было бы избавиться от этой ежегодной задолженности, несколько улучшив питание скота и обращаясь бережнее со своими стадами, которые монгол в самые суровые зимы предоставляет самим себе и по собственной лени доводит до голодной смерти. Для России особое значение имеет производство живого скота на сумму 153 миллиона рублей, поскольку рано или поздно ей придётся снабжать всю свою сибирскую армию монгольским мясом. Точно так же перед прилегающими районами Западной Сибири открылись бы самые благоприятные перспективы, если бы они наладили рациональный вывоз зерна в Монголию, а не в Россию и на Дальний Восток: здесь они нашли бы превосходного покупателя на этот чрезвычайно редкий в Монголии продукт.
 
-Um nun zu dem mongolisch-chinesischen Kleinhandel zurückzukehren. Der mongolische Kleinhandel spielt sich häufig folgendermaßen ab --- ich spreche von den Zeiten, da die Chinesen noch die Herren waren ---:
+Вернёмся теперь к мелкой монголо-китайской торговле. Она нередко происходила следующим образом — я говорю о временах, когда китайцы ещё были хозяевами положения.
 
-Ein Mongole betritt den Laden oder den Hof eines Chinesen, um ihm Schaffelle zu verkaufen. Er verlangt dafür zwei Pakete Tabak; der Chinese taxiert die Felle ruhig, schmeißt sie auf den Boden und bietet ein Paket Tabak. Erst bleibt der Mongole fest, geht dann auf anderthalb Paket herunter, der Chinese geht daraufhin zu seinem Stapel, nimmt dort aus der Ecke ein schon am Rande aufgerissenes Paket, was vielleicht nicht einmal das volle Gewicht hat, drückt es dem sich sträubenden Mongolen in die Hand und läßt die Felle in den Lagerraum bringen. Der Mongole sucht noch etwas herauszuschlagen, aber für den Chinesen ist die Sache erledigt, brummend trottet der Mongole weiter. Ein anderes Mal betritt ein Mongole mit seiner ganzen Familie einen chinesischen Laden, um ein Pferdegeschirr zu kaufen. Der Chinese verlangt für das allerbeste, was er ihm zeigt, einen ganz horrenden Preis, der Mongole bietet die Hälfte. Der Chinese schaut ruhig in seinem großen. Hauptbuch nach, und nach einiger Zeit nennt er gelassen seinen äußersten Preis. Jetzt fängt der Mongole erst recht an zu handeln und zu feilschen, und da alles nichts hilft, behauptet er, das Zaumzeug wäre schlecht gearbeitet, das Material tauge nichts usw. Ohne die geringste Aufregung nimmt der Chinese das Zaumzeug dem Mongolen aus den Händen und haut es ihm einige Male recht kräftig über den Schädel, damit er sich von
+Монгол входит в лавку или во двор китайца, чтобы продать ему овчины. Он требует за них два пакета табака. Китаец спокойно осматривает и оценивает шкуры, швыряет их на землю и предлагает один пакет табака. Сначала монгол твёрдо стоит на своём, затем снижает требование до полутора пакетов. Тогда китаец подходит к своим запасам, достаёт из угла пакет, уже надорванный с краю и, возможно, даже не имеющий полного веса, суёт его в руки сопротивляющемуся монголу и приказывает отнести шкуры на склад. Монгол ещё пытается что-нибудь выторговать, но для китайца дело уже закончено. Ворча, монгол плетётся дальше.
+
+В другой раз монгол приходит со всей своей семьёй в китайскую лавку, чтобы купить конскую сбрую. Китаец запрашивает за самую лучшую сбрую, которую показывает ему, совершенно баснословную цену. Монгол предлагает половину. Китаец спокойно заглядывает в свою большую главную книгу и спустя некоторое время невозмутимо называет окончательную цену. Тут монгол начинает торговаться и препираться ещё усерднее, а когда это ни к чему не приводит, заявляет, что узда плохо изготовлена, материал никуда не годится и так далее. Не выказывая ни малейшего волнения, китаец выхватывает узду из рук монгола и несколько раз крепко ударяет его ею по голове, чтобы тот мог убедиться
 
 <a id="144">**-- 144 --**</a>
 
-der Güte des Materials überzeugen könne und jagt ihn zum Laden hinaus. Wunderlich war es mir damals, daß sich diese, durch ihren sportlichen Ringkampf gewandten Mongolen eine solche Behandlung von den phy*sisch bedeutend schwächeren Chinesen gefallen ließen. Jedenfalls fürchteten die Mongolen, durch Erfahrung gewitzigt, die Folgen einer Keilerei mit den Chinesen, da der finanzielle Einfluß der chinesischen Händler sowohl bei den mongolischen, wie chinesischen Beamten stets gegen sie entschied.
+в добротности материала, после чего выгоняет его из лавки. Меня тогда удивляло, что монголы, столь ловкие благодаря своим спортивным состязаниям по борьбе, позволяют китайцам, значительно уступающим им в физической силе, обращаться с собой подобным образом. Очевидно, наученные горьким опытом, монголы опасались последствий драки с китайцами, поскольку финансовое влияние китайских торговцев как на монгольских, так и на китайских чиновников неизменно приводило к тому, что любое разбирательство решалось не в их пользу.
 
 Лист 30.
 
 ![144-lininfa.jpg](144-lininfa.jpg)
 
-Der chinesische Großkaufmann Lininfa.
+Крупный китайский купец Лининфа.
 
 Лист 31.
 
 ![144-ming-bao.jpg](144-ming-bao.jpg)
 
-Ming-Bao verhindert in Uljasutai die Plünderung des Handelshauses des Ältesten der chinesischen Kaufmannschaft.
-1\. Ming-Bao. 2\. Der Älteste der chinesischen Handelskammer. 3\. Chailaimongole.
+Мин-Бао предотвращает разграбление торгового дома старшины китайского купечества в Улясутае.
+
+1. Мин-Бао. 2. Старшина китайской торговой палаты. 3. Цайдамский монгол.
 
 <a id="145">**-- 145 --**</a>
 
-## KAPITEL 11. DIE MONGOLEN ALS BESIEGER DER CHINESEN.
+## ГЛАВА 11. МОНГОЛЫ — ПОБЕДИТЕЛИ КИТАЙЦЕВ.
 
-*(Wieder in Uljasutai.)* Nach dieser Abschweifung nehme ich den Faden der Erzählung wieder auf und halte mich dabei an die Aufzeichnungen meines Tagebuchs. Kobdo war gefallen, die schönste Stadt der äußeren Mongolei war ein einziger großer Trümmerhaufen, alles Leben in der Handelsstadt war von den mongolischen Truppen vernichtet worden, nur was sich in die Festung geflüchtet hatte, 780 Mann von etwa 5000 (chinesische Angabe), wurde gerettet. Die Mongolen arbeiteten im 20. Jahrhundert genau nach dem bewährten Rezept des Tschengis-Chan oder des Timur- Leng. Rings um die Stadt Kobdo war die Luft durch die, für die Hunde dort hingeworfenen Leichen der Erschlagenen verpestet. In Uljasutai herrscht ein Leben wie nie zuvor. Frische mongolische Truppen durchziehen die Stadt. Kurze russische Trompetensignale durchgellen morgens und abends die Gassen. Es sind dies die Mongolen truppen, die von den russischen Instrukteuren in aller Eile in Urga ausgebildet worden sind. Dazwischen tauchen die klugen, fein geschnittenen Gesichter der zum Kampf und Raub herbeigeeilten Zizikar oder Chailar-Mongolen auf. Ming-Bao und ich bummeln durch die Straßen der Stadt. Hier und da fällt ein Schuß, der schnell und sicher, meistens aber unblutig, irgend eine Meinungsverschiedenheit zwischen einem mongolischen Soldaten und einem Chinamann erledigt, da der Chinese meistens nach dem abgegebenen Drohschuß, wobei ihm die Kugel dicht an dem Schädel vorbeigeht und in seinen Wänden stecken bleibt oder diese durchschlägt, zu jedem unannehmbaren Preis seine nicht versteckten Sachen verkauft. Gerade als ich mit Ming-Bao in die Nähe des Ladens des Chinesen Bain Dorschit komme, versucht ein Chailar-Mongole nach langem, vergeblichem Klopfen an die Bohlenwände, die den Laden gegen die Straße abschließen, die Durchschlagskraft seiner Mauserpistole. Es ist ihm anscheinend ganz gleichgültig, ob sich hinter den Bohlenwänden im Zimmer Leute befinden oder nicht. Tatsächlich fehlte nicht viel, so wäre Bain Dorschit mit einem Verkäufer durch die die Holzwand durchschlagenden Kugeln erschossen worden. Ein kurzer, energischer Zuruf Ming-Baos und eine nicht miß-
+*(Снова в Улясутае.)* После этого отступления я возвращаюсь к нити повествования, придерживаясь записей своего дневника. Кобдо пал. Самый красивый город Внешней Монголии превратился в одну огромную груду развалин. Вся жизнь торгового города была уничтожена монгольскими войсками. Спастись удалось лишь тем, кто укрылся в крепости, — 780 человек из примерно 5000 (по китайским сведениям). Монголы в XX веке действовали в точности по испытанному рецепту Чингисхана или Тамерлана. Вокруг Кобдо воздух был отравлен трупным смрадом: тела убитых бросили там на съедение собакам.
+
+В Улясутае царит небывалое оживление. По городу проходят всё новые монгольские войска. Утром и вечером в переулках раздаются резкие сигналы русских военных труб. Это монгольские части, наскоро обученные в Урге русскими инструкторами. Среди них мелькают умные лица с тонкими чертами прибывших ради войны и грабежа монголов из Цицикара и Хайлара.
+
+Мы с Мин-Бао прогуливаемся по улицам города. То здесь, то там раздаётся выстрел, который быстро и надёжно, а чаще всего и бескровно, разрешает какое-нибудь разногласие между монгольским солдатом и китайцем. После предупредительного выстрела, когда пуля пролетает у самого виска китайца и застревает в стене его дома или пробивает её насквозь, тот обычно соглашается продать все свои товары, которые не успел спрятать, за любую, даже совершенно неприемлемую цену.
+
+Как раз когда мы с Мин-Бао подходим к лавке китайца Байна Доршита, один хайларский монгол после долгого и безуспешного стука в доски, которыми лавка отгорожена от улицы, решает испытать пробивную силу своего пистолета Маузера. Его, по-видимому, совершенно не заботит, находятся ли за деревянной стеной люди. В действительности Байн Доршит и один из его продавцов едва не погибли от пуль, пробивших деревянную стену.
+
+Короткий, решительный окрик Мин-Бао и наш недвусмысленный жест в сторону собственных браунингов заставляют полупьяного негодяя прекратить стрельбу. Несколько подоспевших людей из личной охраны Мин-Бао обезоруживают его и тут же во дворе дома Мин-Бао
 
 <a id="146">**-- 146 --**</a>
 
-zuverstehende Handbewegung unsererseits nach unseren Brownings lassen den halbbetrunkenen Halunken aufhören zu feuern. Einige herbeigeeilte Leute, die zur persönlichen Leibwache Ming-Baos gehören, entwaffnen den Mann und verabfolgen ihm sofort auf dem Hofe der Wohnung Ming-Baos 25 Hiebe mit einem Bambusstock.
+дают ему 25 ударов бамбуковой палкой.
 
-Die Türen der Chinesen sind noch fester verrammelt als sonst, alles, was sie in Sicherheit haben bringen können, ist versteckt worden, kaum wagt sich einer von ihnen noch auf die Straße.
+Двери китайских домов и лавок заперты ещё крепче обычного. Всё, что только можно было убрать в безопасное место, спрятано. Почти никто из китайцев уже не осмеливается показаться на улице.
 
-Der Postkasak ist seit langem wieder einmal in Uljasutai eingetroffen, selbstverständlich ohne mein Kinostativ, und ich beschließe nach langer Überlegung mit meinem Wirt Lininfa, mir mit Hilfe eines chinesischen Handwerkers ein neues zu konstruieren. Auf der Post wurde mir ein an mich adressierter Brief geöffnet übergeben. Als ich den Posthalter darüber zur Rede stellte, behauptete dieser, den Brief hätte er so mit dem Postsack empfangen. Ich sagte ihm glatt auf den Kopf zu, daß ich genau wüßte, wer den Brief habe öffnen lassen, der Brief sei aber widerrechtlich aufgemacht worden, dies sei daraus zu ersehen, daß ein Vermerk über das Öffnen des Briefes und der Name des betreffenden Beamten, der den Brief geöffnet habe, auf dem Briefumschlag . fehle. Durch Zufall traf ich Konsul Walter und Frau, als ich die Post verließ und zeigte ihnen den geöffneten Brief. Selbstverständlich hielt ich nicht mit meiner Meinung über das Zulässige oder Unzulässige eines solchen Vorgehens zurück, um so mehr, als Frau Konsul das Öffnen des Briefes auf das Fehlen der Briefmarke zurückführen wollte. Ich konnte ihr aber erklären, daß der Empfänger eines ohne Briefmarke aufgegebenen Briefes auch bei der russischen Post nur mit der Zahlung eines doppelten Portos bestraft wird, niemals aber mit dem Durchlesen des Inhalts des Briefes. Übrigens war unter meiner, sofort aus der Tasche gezogenen Lupe der feine Rand des schwarzen Poststempels um die Stelle der abgerissenen Marke zu erkennen. Bei der eine Woche später eintreffenden Post war die Ecke eines Briefes, den ich persönlich aus den Händen des Konsuls erhielt, abgerissen, der Brief war an mich aufgegeben und zwar zu Händen des russischen Konsuls, auch hier behauptete der Konsul, der Brief sei mit der abgerissenen Ecke eingetroffen. Aber eine genaue Untersuchung unter meiner stark vergrößernden Lupe zeigte ganz deutlich, daß die Ecke erst ganz vor kurzem abgerissen sein mußte, da die feinen Härchen der Reißstelle noch nicht verscheuert waren. Da nun aber die nächste Poststation vierzehn Tage zu Pferd entfernt liegt, so wäre wohl an der abgerissenen Stelle der Rand des Risses stark verscheuert gewesen.
+После долгого перерыва в Улясутай наконец снова прибыл почтовый казак, разумеется, без моего штатива для кинокамеры. После долгих раздумий и обсуждений с моим хозяином Лининфой я решил с помощью китайского мастера изготовить новый штатив. На почте мне вручили адресованное мне письмо во вскрытом конверте. Когда я потребовал от начальника почты объяснений, тот заявил, что получил письмо в таком виде вместе с почтовым мешком. Я прямо сказал ему, что прекрасно знаю, кто распорядился вскрыть письмо, однако сделано это было незаконно, о чём свидетельствовало отсутствие на конверте отметки о вскрытии и имени чиновника, который его произвёл. По случайности, выходя с почты, я встретил консула Вальтера с супругой и показал им вскрытое письмо. Разумеется, я не стал скрывать своего мнения о допустимости или недопустимости подобных действий, тем более что супруга консула попыталась объяснить вскрытие письма отсутствием почтовой марки. Однако я мог разъяснить ей, что получатель письма, отправленного без марки, даже на русской почте наказывается лишь необходимостью уплатить двойной почтовый сбор, но никак не прочтением содержимого его письма. К тому же под своей лупой, которую я тут же достал из кармана, я сумел различить тонкий край чёрного почтового штемпеля вокруг места, где была сорвана марка. С почтой, прибывшей неделю спустя, я получил лично из рук консула ещё одно письмо, у которого был оторван угол. Письмо было адресовано мне, но направлено на имя русского консула для передачи. И на этот раз консул утверждал, что письмо уже прибыло с оторванным углом. Однако тщательный осмотр через мою сильно увеличивающую лупу совершенно ясно показал, что угол должен был быть оторван совсем недавно, поскольку тонкие волокна бумаги по краю разрыва ещё не успели истереться. Между тем до ближайшей почтовой станции было четырнадцать дней пути верхом, так что края разрыва за это время наверняка успели бы сильно обтрепаться.
 
 <a id="147">**-- 147 --**</a>
 
-*(Leben und Treiben in Uljasutai. Ein chinesisches Gastmahl.)* Eines Abends waren wir, d. h. der Kommandant des Kasaken-Convoys M. O. Charanow, der Konsul, seine Frau und noch einige andere russisehe Honoratioren, sowie auch ich zum Abendessen bei einer chinesischen Firma eingeladen. Wir trafen uns alle in dem großen Empfangssaale der Firma, einzeln von den Angestellten abgeholt. Die zuerst Angekommenen, darunter auch ich, hockten mit untergeschlagenen Beinen auf dem Kamon teetrinkend, Mandeln und süßes, ranziges Gebäck dazu knabbernd. Der Raum ist ähnlich dem Lininfas und wohl bei allen chinesisch-mongolischen Kaufleuten fast ganz gleich eingerichtet.
+*(Жизнь и события в Улясутае. Китайский званый ужин.)* Однажды вечером мы, то есть командир казачьего конвоя М. О. Харанов, консул, его супруга, ещё несколько видных представителей русского общества и я сам, были приглашены на ужин в одну китайскую фирму. Все мы собрались в большом приёмном зале фирмы, куда каждого по отдельности проводили служащие. Прибывшие первыми, в том числе и я, сидели на камоне, поджав ноги, пили чай и закусывали миндалём и сладким печеньем с прогорклым привкусом. Помещение было обставлено примерно так же, как у Лининфы, да и вообще, вероятно, почти одинаково у всех китайско-монгольских купцов.
 
-Hier lernte ich auch einige der wenigen in der Mongolei lebenden russischen Frauen kennen. Darunter die Ehefrau eines russischen kleinen Kaufmannes Paromonow, energisch und klug scheint sie das Zepter im Hause zu führen. Endlich erscheint auch der Konsul mit seiner Frau, mit dem Kasakenoffizier Charanow. Rings um zwei kreisrunde russische Tische nimmt die Gesellschaft in hohen chinesischen, mit roten Kissen belegten Stühlen Platz. Auf jedem Tisch stehen etwa zwanzig kleine und große, grünlich-gelbe, henkellose, kostbare chinesische Porzellantassen, gefüllt mit ebenso vielen verschiedenen chinesischen Speisen. Es ist dies nur der Auftakt zum eigentlichen Essen, ähnlich, wie der russische "Sakuski". Obwohl die Vorräte der Chinesen dadurch, daß sie schon seit einem Jahr keinerlei Zufuhr aus Kalgan erhalten haben, sehr erschöpft waren, so war das Essen doch noch überraschend mannigfaltig und gut. Die verschiedenartigsten chinesischen Leckerbissen wurden uns gereicht. Kaulquabben in einer grünlich dünnen Suppe schwimmend, wurmartige Fische, gezuckert oder in einer süßlichen Brühe liegend, eine wohlschmeckende Schlange, weich gekocht und in Würfel geschnitten, sowie die grünlich glitscherigen, feinschmeckenden Rückenflossen des Haifisches, Tintenfische in verschiedenster Aufmachung und Schwalbennestersuppe waren wohl die Hauptgerichte mit wunderbar zubereitetem Geflügel und Hammel, die uns gereicht wurden. Als Zwischengerichte gab es Bambus gekocht und als Salat, Seetang und Algen als Suppe. Zwischen jedem gewöhnlichen Gericht erhielten wir zur Abwechslung immer ein süßes, wie gezuckertes Holundermark oder in Zucker glasierte glühend heiße, gebratene Kartoffeln. Diese Abwechlung gab dem Essen einen ganz besonders pikanten Geschmack. Zu den gezuckerten Kartoffeln wurden kleine Schalen mit kaltem Wasser neben jeden Gast hingesetzt. Man nahm, selbstverständlich alle gemeinsam, aus der kleinen Kartoffelschüssel dieses duftende Meisterwerk chinesischer Kochkunst mit den Stäbchen heraus und tauchte die Kartoffel dann mit den Eßstäbchen in die Wasserschale, um den glasierten Zucker abzukühlen. Wer zu happig war und das Abkühlen des glühend heißen
+Здесь я познакомился также с несколькими русскими женщинами из числа тех немногих, что жили в Монголии. Среди них была жена мелкого русского купца Парамонова — энергичная и умная женщина, которая, по-видимому, держит в своих руках бразды правления в доме. Наконец появляется и консул со своей супругой в сопровождении казачьего офицера Харанова. Общество рассаживается вокруг двух круглых столов русского образца на высоких китайских стульях с красными подушками. На каждом столе стоят около двадцати маленьких и больших дорогих китайских фарфоровых чаш без ручек, зеленовато-жёлтого цвета, наполненных столькими же разнообразными китайскими кушаньями. Это лишь вступление к настоящей трапезе, нечто вроде русских «закусок». Хотя запасы китайцев сильно истощились из-за того, что уже целый год они не получали никаких товаров из Калгана, угощение всё же оказалось на удивление разнообразным и хорошим. Нам подавали всевозможные китайские деликатесы. Головастики, плававшие в жидком зеленоватом супе, червеобразные рыбы в сахаре или сладковатом бульоне, вкусная змея, сваренная до мягкости и нарезанная кубиками, а также зеленоватые, скользкие, изысканные на вкус спинные плавники акулы, кальмары, приготовленные самыми различными способами, и суп из ласточкиных гнёзд составляли, пожалуй, главные блюда наряду с удивительно приготовленными птицей и бараниной, которыми нас угощали. В качестве промежуточных блюд подавали варёный бамбук и салат из него, а также суп из морской капусты и водорослей. Между обычными блюдами нам для разнообразия непременно подавали что-нибудь сладкое, например подслащённое пюре из бузины или обжаренный, обжигающе горячий картофель, глазированный сахаром. Такое чередование придавало трапезе особую пикантность. К засахаренному картофелю возле каждого гостя ставили маленькую чашечку с холодной водой. Все, разумеется, брали палочками из общей миски с картофелем это ароматное произведение китайского кулинарного искусства, а затем окунали картофелину, удерживая её палочками, в чашечку с водой, чтобы охладить сахарную глазурь. Тот, кто проявлял излишнюю жадность и забывал остудить раскалённый
 
 <a id="148">**-- 148 --**</a>
 
-Zuckers in der Wasserschale vergaß, verbrannte sich gründlich den Mund. Die Neulinge, die es noch ungewohnt waren, mit den feinen, unten silberbeschlagenen Eßstäbchen umzugehen, verloren übrigens die Hälfte ihrer Portionen beim Herauslangen aller dieser Leckerbissen aus der gemeinsamen Schüssel auf dem Wege von der Schüssel zum Munde oder zu den kleinen silbernen Tellerchen. Daß unser kreisrunder Tisch dadurch nachher sehr appetitlich aussah, konnte keiner behaupten. Eingemachter Knoblauch und von den Chinesen aus Brot hergestellter Essig, der übrigens in kleiner Menge zu jeder europäischen Suppe hinzugefügt, auch dieser einen wunderbar feinen Geschmack verleiht, fehlte natürlich nicht. Chinesische Eier, dunkelgrün, ähnlich unseren Kibitzeiern, die einige Monate in einer ganz besonderen Art von Tonerde unter der Erde gelegen haben, bildeten ein übliches Zwischengericht. Dazu wurde aus kleinen silbernen, chinesischen Täßchen, etwa so groß wie ein Fingerhut, chinesischer heißer und lauwarmer Reisschnaps getrunken. Die Chinesen sind im allgemeinen wunderbare und feine Gesellschafter und Gastgeber. Witzige Bemerkungen, Anspielungen auf ihre bedrängte Lage fliegen auch hier hin und her. Der Sohn des Gastgebers, der wie durch ein Wunder dem allgemeinen Blutbad in Kobdo entgangen war, machte uns, die er doch alle innerlich als seine und seines Volkes Todfeinde betrachtete, die Honneurs. Bei den Chinesen habe ich ein eigentliches Zutrinken, wie es bei uns Europäern Sitte ist, nie bemerkt. Aber lustig, mit schlagendem Witz fordert irgend einer seinen Nachbar zu einem Spielchen auf; wer verliert, muß trinken, und zwar stets bis zur Nagelprobe. Eines dieser Spiele ist mit unserem Fingerknobeln, das ja beim deutschen Militär im Schwünge ist, verwandt, nur mit dem Unterschiede, daß der Chinese als leidenschaftliche Spielratte das Spiel bedeutend verwickelter zu spielen liebt. Jeder Finger der Hand ist dem anderen über- oder unterlegen. Die beiden Gegner beobachten einander scharf, häufig wird mit beiden Händen zu gleicher Zeit gespielt, Zahlen, die im umgekehrten Verhältnis zum Spielwert der Finger stehen, feintreffende Witzworte werden dem Gegner plötzlich mit hoher, voller Bruststimme entgegen geschleudert, um ihn verwirrt zu machen. Dabei dauert häufig die Entscheidung nur einige Sekunden. Bei ebenbürtigen Spielern wie Lininfa und sein Gegner, interessiert ein solches Fingerduell die ganze Gesellschaft, und unter den Chinesen bildeten sich sofort zwei Parteien, die wieder untereinander wetteten. Wessen Spieler verlor, mußte seinen Fingerhut voll Reisbranntwein bis zur Neige austrinken. Häufig versuchten sie, die Undurchsichtigkeit der silbernen Schälchen ausnutzend, mit mächtigem Schwung nur den halben Fingerhut leer zu trinken. Aber der Gegner gab nicht locker, ausgetrunken mußte werden.
+сахар в воде, основательно обжигал себе рот. Новички, ещё не привыкшие обращаться с тонкими палочками для еды, окованными снизу серебром, к тому же теряли половину своих порций, пытаясь перенести все эти лакомства из общей миски ко рту или на маленькие серебряные тарелочки. Никто не мог бы утверждать, что после этого наш круглый стол выглядел особенно аппетитно. Разумеется, не обошлось без маринованного чеснока и уксуса, который китайцы приготовляют из хлеба и который, кстати сказать, даже обычному европейскому супу при добавлении в небольшом количестве придаёт удивительно тонкий вкус. Обычным промежуточным блюдом служили китайские яйца тёмно-зелёного цвета, похожие на наши яйца чибиса, которые несколько месяцев пролежали под землёй в особом виде глины. При этом из маленьких китайских серебряных чашечек величиной примерно с напёрсток пили горячую и тепловатую китайскую рисовую водку. Китайцы вообще удивительно приятные и изысканные собеседники и хозяева. Остроумные замечания и намёки на их бедственное положение звучат и здесь со всех сторон. Сын хозяина, каким-то чудом избежавший всеобщей резни в Кобдо, исполнял обязанности гостеприимного хозяина перед нами, хотя в глубине души считал всех нас смертельными врагами — своими и своего народа. У китайцев я никогда не замечал обычая пить за чьё-либо здоровье, как это принято у нас, европейцев. Зато кто-нибудь весело, с искромётной шуткой, вызывает соседа на небольшую игру. Проигравший обязан выпить, причём непременно до последней капли. Одна из таких игр родственна нашей игре в угадывание пальцев, распространённой среди немецких военных, с той лишь разницей, что китаец, будучи страстным любителем азартных игр, предпочитает играть в значительно более сложный её вариант. Каждый палец руки имеет преимущество перед одним пальцем и уступает другому. Оба противника пристально следят друг за другом, нередко играют одновременно обеими руками. Числа, находящиеся в обратном соотношении с игровым достоинством пальцев, и меткие остроты внезапно выкрикиваются противнику громким, полным голосом, чтобы сбить его с толку. При этом исход игры нередко решается за считаные секунды. Когда состязаются равные по силе игроки, такие как Лининфа и его противник, подобная дуэль на пальцах захватывает всё общество, а китайцы немедленно разделяются на две партии, которые, в свою очередь, заключают между собой пари. Те, чьи игроки проигрывали, должны были выпить свой напёрсток рисовой водки до дна. Нередко они пытались, пользуясь непрозрачностью серебряных чашечек, одним широким взмахом выпить лишь половину содержимого напёрстка. Но противник не уступал: выпить следовало всё до последней капли.
 
 <a id="149">**-- 149 --**</a>
 
-Jedenfalls habe ich selten, auch bei ihren Festlichkeiten, so mäßige Leute im Essen und Trinken gesehen, wie die Chinesen. Ein anderes Spiel bestand darin, daß ein Chinese an den Gegner herantrat, er legte vor dessen Augen eine Mandel in die mittlere Handfläche der linken Hand, bedeckte dann den Mandelkern mit dem Zeige- und Mittelfinger der rechten Hand, ein blitzschneller Ruck, und die Mandel war ver*schwunden. Nun hielt der Chinese dem Gegner die beiden geballten Fäuste hin mit der Frage: "Wo ist die Mandel ?" Erriet man die richtige Hand nicht, und das war mit der Schnelligkeit, womit die ganze Bewegung vollführt wurde, anfangs sehr schwierig, so mußte wieder das stets von dem aufmerksamen, bedienenden Chinesen gefüllte Schälchen leer* getrunken werden. *(Chinesisches Gastmahl)* Bald stand ich bei diesem Spiel im Mittelpunkt des Interesses, da ich mit größter Sicherheit stets erriet, in welcher Hand die Mandel versteckt war. Ich benutzte nämlich den Trick, den Chinesen bei der ganzen Geschichte scheinbar nicht zu beobachten, beobachtete dabei aber scharf, nicht etwa seine Hände, sondern sein Gesicht und seine Augen, und je leidenschaftlicher mein Partner wurde, je leichter wurde für mich das Spiel. --- Den Schluß eines jeden Essens macht das Reisgericht mit Schwalbennestersuppe oder einer wunderbaren Kraftbrühe. Zu meinem größten Erstaunen meldete sich plötzlich "Veuve Cliquot" mit einem echt französischen Knalleffekt an. Alles hätte ich in der Mongolei gesucht, nur keinen guten französischen Champagner.
+Во всяком случае, мне редко доводилось видеть людей столь умеренных в еде и питье, как китайцы, даже во время их празднеств. Другая игра заключалась в следующем: один китаец подходил к своему противнику и у него на глазах клал миндальный орех на середину ладони левой руки, затем накрывал его указательным и средним пальцами правой руки. Молниеносное движение — и миндаль исчезал. Тогда китаец протягивал противнику обе сжатые в кулаки руки с вопросом: «Где миндаль?» Если не удавалось угадать нужную руку, а поначалу это было очень трудно из-за быстроты, с которой производилось всё движение, приходилось снова выпивать до дна чашечку, которую неизменно наполнял внимательный китайский слуга. *(Китайский званый ужин.)* Вскоре я оказался в центре всеобщего внимания во время этой игры, поскольку с величайшей уверенностью всегда угадывал, в какой руке спрятан миндаль. Я пользовался одной хитростью: делал вид, будто совершенно не наблюдаю за китайцем во время всей этой процедуры, но при этом пристально следил не за его руками, а за лицом и глазами. И чем азартнее становился мой партнёр, тем легче мне было играть. Завершением каждой трапезы служит блюдо из риса с супом из ласточкиных гнёзд или превосходным крепким бульоном. К моему величайшему удивлению, внезапно с истинно французским хлопком появилась «Вдова Клико». Чего только я не ожидал встретить в Монголии, но уж никак не хорошего французского шампанского.
 
-Als wir unseren chinesischen Gastgeber verließen, erwartete uns der chinesische Koch vor der Ausgangstür und dankte uns dort unter Kniebeugungen dafür, daß wir ihm dieEhre angetan hatten, seine geringe Kochkunst zu probieren. Papierlaternen tragende Chinesen erleuchteten uns den Weg und brachten uns zu unseren Wohnungen zurück.
+Когда мы покидали нашего китайского хозяина, у выходной двери нас ожидал китайский повар, который, кланяясь и сгибая колени, благодарил нас за то, что мы оказали ему честь отведать плоды его скромного кулинарного искусства. Китайцы с бумажными фонарями освещали нам дорогу и проводили нас обратно до наших жилищ.
 
-Wer China und die Chinesen kennt, wird wohl nie bei allen Festlichkeiten, die er auch dort mitgemacht haben mag, die weiblichen Mitglieder der Familie zu Gesicht bekommen haben. Ausgenommen sind vielleicht die Hafenstädte --- die man wohl kaum als chinesisch ansehen kann --- und Peking, wo man glaubt, den Europäern jetzt einige gesellschaftliche Konzessionen machen zu müssen. Bei allen offiziellen Festlichkeiten, wozu auch Nachbarn eingeladen werden, erscheinen im eigentlichen China die weiblichen Mitglieder der Familie nicht. Dagegen bei den Familienfesten, auf denen nur die Mitglieder der Familie, d. h. der ganze Clan erscheint, mischen sich die Frauen unter die Männer. Es ist dies stets ein harmloser, lustiger Verkehr, dem jedes Kokettieren, Anbändeln und Flirten fehlt, ein Verkehr, der auch zwischen den entfernteren Verwandten sich in den Normen bewegt, wie bei uns zwischen sich gut verstehenden Brüdern und Schwestern. Das erotische Moment
+Тому, кто знаком с Китаем и китайцами, вероятно, ни разу не доводилось видеть женщин из семьи хозяина ни на одном из празднеств, в которых он там участвовал. Исключение составляют, пожалуй, портовые города, которые едва ли вообще можно считать китайскими, и Пекин, где теперь полагают необходимым идти на некоторые уступки европейцам в области общественных обычаев. На всех официальных празднествах, куда приглашаются и соседи, женщины из семьи хозяина в собственно Китае не появляются. Зато на семейных праздниках, где присутствуют только члены семьи, то есть весь род, женщины свободно общаются с мужчинами. Это всегда непринуждённое, весёлое общение, совершенно лишённое кокетства, заигрывания и флирта. Даже между дальними родственниками оно протекает в тех же рамках, что у нас между хорошо ладящими друг с другом братьями и сёстрами. Эротический элемент
 
 <a id="150">**-- 150 --**</a>
 
-ist hierbei ebenso selbstverständlich ausgeschlossen wie bei uns. China kennt durch den Aufbau seines Staatswesens, dem die Familie auch heute noch als das Wichtigste im ganzen Staat erscheint, --- da dieser auf der*selben Grundlage beruht wie die Familie --- keine Frauenfrage und keinen Heiratsmarkt mit all dem daraus entspringenden Luxus, der den Ehemann ruiniert. Frauenkultus in abendländischer Form, öffentliches Kurmachen, Kokettieren, Flirten sind den Frauen Chinas unbekannte Begriffe. Dafür bietet aber China den Frauen eine sichere, dem Manne gleichwertige Existenz. Alle Erzählungen über Mädchenmord, kinderfressende Schweine sind in das Reich der Fabel zu verweisen.*
+при этом, разумеется, столь же исключён, как и у нас. Благодаря устройству своего государства, в котором семья и поныне считается важнейшей основой всего государственного строя, поскольку само государство построено на тех же началах, что и семья, Китай не знает ни женского вопроса, ни брачного рынка со всей порождаемой им роскошью, разоряющей мужей. Культ женщины в западном понимании, публичные ухаживания, кокетство и флирт — понятия, неизвестные китаянкам. Зато Китай обеспечивает женщинам прочное положение, равноценное положению мужчины. Все рассказы об убийстве новорождённых девочек и свиньях, пожирающих детей, следует отнести к области вымысла.
 
-Lininfa, mit dem ich abends die Tagesneuigkeiten bespreche, ist seit einiger Zeit doppelt liebenswürdig. Seitdem ich bei ihm wohne, betritt unter irgend einem Vorwand kein Mongole mehr sein Haus. Ich zeigte ihm eines Abends meinen, vom chinesischen Ministerpräsidenten Lu unterzeichneten chinesischen Reisepaß. Seit dieser Zeit erhalte ich von den chinesischen Großkaufleuten Tag für Tag Besuche, die mir ihr Leid klagen. Die armen Leute fürchten für ihr Leben. Ich verspreche ihnen, bei der mongolischen Behörde ein gutes Wort für sie einzulegen. Unter den Besuchern befand sich auch ein Chinese, der am Tonki-Nor für die russische Firma Batujow-Kawani aus Tientsien handelte und dort eine Faktorei betrieb. Er wurde am 10. August 1912 von einer mongolischen Bande vom Mani-Gun-Chochun unter Führung des Mongolen Chambete-Changa überfallen. Seine sämtlichen Angestellten und auch ihn bedrohten die Mongolen mit dem Tode, wenn er nicht das bare Silbergeld herausgäbe. Als sich die Chinesen weigerten, wurden sie alle ohne Ausnahme gequält, gemartert und gepeitscht. Mein Besucher erhielt 250 Hiebe mit der schweren, mongolischen Peitsche, ohne daß er den Ort angegeben hätte, wo er das seiner Firma gehörige Geld versteckt hielt. Die Mongolen bemerkten bald, daß sie auf diese Weise ihr Ziel nicht erreichen würden. Sie brachten dann einen ganz raffinierten Plan zur Ausführung. Zwar waren sie überzeugt, mein Besucher allein kenne das Geheimnis, wo das Geld verborgen liege, aber aus Furcht, ihn nach den 250 Hieben durch weitere Martern zu töten, ließen sie ihn persönlich unbehelligt. Dafür nahmen sie sich die beiden jüngsten Angestellten vor, peitschten sie ganz fürchterlich, hingen sie mit den Zöpfen auf und drohten, alle Angestellten einen nach dem anderen sofort zu erschießen. Keiner der Angestellten verriet auch unter den fürchterlichsten Qualen das Geheimnis. Schließlich erbarmte sich Scho-Su-Schi seiner Leute und nannte den Aufbewahrungsort des Geldes. Dicht vor der Hundehütte, von einem Haufen Kehricht zugedeckt, lagen 24 000 Lan in Silber, bewacht von dem riesigen mongolischen Hund. Der Hund
+Лининфа, с которым я по вечерам обсуждаю новости дня, с некоторых пор стал вдвойне любезен. С тех пор как я поселился у него, ни один монгол больше не входит в его дом ни под каким предлогом. Однажды вечером я показал ему свой китайский паспорт, подписанный председателем китайского правительства Лу. С этого времени меня изо дня в день навещают крупные китайские купцы, жалующиеся на свои беды. Бедняги опасаются за свою жизнь. Я обещаю им замолвить за них доброе слово перед монгольскими властями. Среди посетителей оказался и один китаец, который торговал на озере Тонки-Нур от имени русской фирмы Батуёва-Кавани из Тяньцзиня и содержал там факторию. 10 августа 1912 года на него напала монгольская шайка из хошуна Мани-гуна под предводительством монгола Чамбете-Чанги. Монголы угрожали смертью ему и всем его служащим, если он не выдаст наличные серебряные деньги. Когда китайцы отказались, всех без исключения подвергли истязаниям, пыткам и порке. Мой посетитель получил 250 ударов тяжёлой монгольской плетью, но так и не указал место, где спрятал принадлежавшие его фирме деньги. Вскоре монголы поняли, что таким способом не достигнут своей цели. Тогда они привели в исполнение весьма хитроумный план. Они были убеждены, что только мой посетитель знает тайну местонахождения денег, но, опасаясь убить его дальнейшими пытками после 250 ударов, оставили его самого в покое. Вместо этого они взялись за двух самых молодых служащих, жестоко избили их плетьми, подвесили за косы и пригрозили немедленно расстрелять всех служащих одного за другим. Ни один из служащих даже под страшнейшими пытками не выдал тайны. Наконец Шо-Су-Ши сжалился над своими людьми и назвал место, где хранились деньги. Прямо перед собачьей конурой, под кучей мусора, лежали 24 000 лан серебром, охраняемые огромной монгольской собакой. Собаку
 
 <a id="151">**-- 151 --**</a>
 
-wurde erschossen und das Geld, sowie alles, was nicht niet- und nagel*fest war, geraubt. Dann legten die Mongolen Scho-Su-Schi an Händen und Füßen, mit dem Zopf nach rückwärts zusammen gebunden, auf ein Kamel, um ihn ins Lager nach Kobdo zu bringen. Wie dieser Mann mit seinen ganz fürchterlich zerfleischten Lenden den viertägigen Transport nach Kobdo --- auf dem er nichts zu essen und zu trinken erhielt --- ausgehalten hat, ist mir heute noch unverständlich. Zwei ihm bekannte Chinesen, die auf der Flucht vor anderen Mongolen mit der Bande zusammen trafen, wurden, als sie ihren stöhnenden Landsmann durch einige mitleidige Zurufe trösten wollten, kurzer Hand erschossen, weil die nicht Chinesisch verstehenden Mongolen eine Verständigung zwischen Scho- Su-Schi und den beiden befürchteten. Bei seiner Ankunft in Kobdo wurde Scho-Su-Schi sofort in Ketten gelegt. Als einzige Antwort auf sein wiederholtes Verlangen, den Dolmetscher des russischen Konsuls oder den russischen Konsul Kusminski selbst sprechen zu dürfen--- da er unter russischem Schutz stehe --- wurde ihm der Büchsenlauf an die Stirne gesetzt. In der dritten Nacht wurde er dann ebenso plötzlich, ohne jemand anders als seine Mitgefangenen gesehen zu haben, nach Tonki- Nor abgefertigt und dort in Freiheit gesetzt. Ein mitleidiger mongolischer Lama verband ihn hier, so daß er schließlich nach Uljasutai gelangen konnte. Ich habe selten so etwas Entsetzliches gesehen, als die zerfleischten, in allen Farben schimmernden Lenden des Scho-Su-Schi.
+застрелили, а деньги и всё, что не было намертво прикреплено, разграбили. Затем монголы связали Шо-Су-Ши руки и ноги, привязав к ним сзади его косу, положили его на верблюда и повезли в лагерь под Кобдо. Как этот человек со страшно изодранными бёдрами выдержал четырёхдневную перевозку до Кобдо, во время которой ему не давали ни есть, ни пить, мне и сегодня непонятно. Двое знакомых ему китайцев, которые, спасаясь бегством от других монголов, повстречали эту шайку, попытались несколькими сочувственными словами утешить своего стонущего соотечественника. Но их без дальнейших разговоров застрелили, поскольку монголы, не понимавшие китайского языка, опасались, что Шо-Су-Ши сумеет о чём-то с ними договориться. По прибытии в Кобдо Шо-Су-Ши немедленно заковали в цепи. В ответ на его неоднократные просьбы позволить ему поговорить с переводчиком русского консула или с самим русским консулом Кузьминским, поскольку он находился под русским покровительством, ему лишь приставляли к лбу ружейный ствол. На третью ночь его столь же неожиданно отправили обратно в Тонки-Нур и там освободили, так и не позволив ему увидеть никого, кроме товарищей по заключению. Здесь один сострадательный монгольский лама перевязал ему раны, благодаря чему он в конце концов смог добраться до Улясутая. Мне редко доводилось видеть что-либо столь ужасное, как изодранные, переливавшиеся всеми цветами бёдра Шо-Су-Ши.
 
-*(Haisan.)* Große Angst haben jetzt die Chinesen Uljasutais vor dem Anrücken Haisans, der mit einer Bande von etwa 300 Mann im Anmarsch auf Uljasutai ist. Die tollsten Gerüchte schwirren wieder einmal durch Uljasutai und werden prompt von den Russen ausgenutzt. Selbstverständlich verkauften die Chinesen, sobald sich der Anmarsch Haisans fühlbar machte, alles zu einem Viertel des Wertes und dazu noch auf langfristige Wechsel. War nun aber ein Chinamann besonders hartnäckig und wollte er nicht zu den ihm gebotenen Preisen die Ware losschlagen, so wurde ein kleiner mongolischer Überfall inszeniert und der so von den Mongolen geängstigte Zopfträger verkaufte nachher seine Ware zu jedem annehmbaren Preise an die Russen, denn besser "wenig als gar nichts".
+*(Хайсан.)* Большой страх внушает теперь китайцам Улясутая приближение Хайсана, который с отрядом примерно в 300 человек движется к городу. По Улясутаю вновь распространяются самые невероятные слухи, которыми русские незамедлительно пользуются. Разумеется, как только стало известно о приближении Хайсана, китайцы начали распродавать всё за четверть стоимости, да ещё и под векселя с длительным сроком погашения. Если же какой-нибудь китаец проявлял особое упрямство и не желал отдавать товары по предлагаемым ему ценам, устраивался небольшой набег монголов, после чего напуганный ими обладатель косы продавал свои товары русским по любой приемлемой цене, поскольку лучше «хоть что-то, чем совсем ничего».
 
-Die Lage der Chinesen in Uljasutai wurde mit jedem Tag verzweifelter. Ich saß eines Abends beim Konsul, als der Chinese Bain-Dorschit plötzlich mit einem unserer chinesischen Gastgeber, bei dem wir einige Abende vorher zu einem großartigen chinesischen Essen eingeladen gewesen waren, atemlos hereingestürzt kam mit der Meldung, daß die Mongolen den Laden unseres Gastgebers, einige Dutzend Häuser weit vom Konsulat
+Положение китайцев в Улясутае с каждым днём становилось всё отчаяннее. Однажды вечером я сидел у консула, когда внезапно, запыхавшись, ворвались китаец Байн Доршит и один из наших китайских хозяев, у которого несколькими вечерами раньше мы были приглашены на великолепный китайский ужин. Они сообщили, что монголы грабят лавку нашего хозяина, расположенную всего в нескольких десятках домов от консульства.
 
 <a id="152">**-- 152 --**</a>
 
-entfernt, plünderten. Konsul Walter wurde bei dieser Nachricht etwas verwirrt und blaß, ebenso erschrak seine Frau, denn die zu erwartende russische Verstärkung von 120 Mann Kasaken war noch nicht eingetroffen. Als der Konsul noch zögerte, sagte ich ihm gerade ins Gesicht, daß die Zustände in Uljasutai allmählich unhaltbar geworden seien. Fine jetzt einsetzende Plünderung sei in der Nacht gefährlich, da wohl die Mongolen Haisans kaum vor den Fäden der Russen, wo jetzt eine Menge angekaufter und zur Aufbewahrung gegebener chinesischer Waren lagern, Halt machen würden. Auch mache etwaiges bei einer Plünderung ausbrechendes Feuer bei dem herrschenden Winde wohl schwerlich einen Unterschied zwischen den chinesischen und russischen Wohnungen. Eine einsetzende Plünderung müsse unbedingt im Keime erstickt werden, da die anwesenden 25 Mann Konvoi-Kasaken nicht den mit alten Berdang- und Mauserkarabinern bewaffneten Mongolen gewachsen wären. Während der Konsul noch unentschlossen zögerte, fielen draußen mehrere Schüsse. Unwillkürlich fühlte ich nach meinem Browning, erklärte aber lachend der Frau Konsul auf ihre ängstliche Frage, dies sei eine alte, schlechte afrikanische Angewohnheit; wenn in einem unruhigen Bezirk plötzlich scharfe Schüsse fielen, müsse man sich stets davon überzeugen, ob man in der Lage sei, gegebenenfalls in derselben Tonart antworten zu können. Nun ließ Konsul Walter seinen Konvoi-Offizier M. O. Charanow rufen. Dieser erschien sofort mit einem .etwas stark geröteten Kopf ohne Mütze und Säbel. Denn er war durch den Konsul gerade bei der Feier der Ankunft seines Regimentskameraden und Vorgesetzten, des Fürsten Uchtomski, gestört worden. Er versprach sofort, einige Leute zu den angegriffenen Läden zu schicken, und Patrouillen während der ganzen Nacht durch Uljasutai ziehen zu lassen. Michael Osipowitsch Charanow gehörte früher dem Kaiserlichen Konvoi in Petersburg an, genau so wie sein Vater. Er ist kaukasischer Abstammung, wenn ich nicht irre auch, wie die übrigen Konvoi-Kasaken Sr. Majestät des Kaisers von Rußland, ein Tsche- schenze, von deren unverbrüchlicher Treue und glühender Anhänglichkeit an das gesamte Haus Romanow man in den Hofkreisen fest überzeugt ist; zum größten Mißvergnügen vieler tüchtiger, patriotischer russischer Offiziere, wie z. B. Fürst Uchtomski. ---*
+При этом известии консул Вальтер несколько растерялся и побледнел. Испугалась и его жена, поскольку ожидавшееся русское подкрепление из 120 казаков ещё не прибыло. Пока консул продолжал колебаться, я прямо заявил ему, что положение в Улясутае постепенно становится невыносимым. Начавшийся теперь грабёж особенно опасен ночью, поскольку монголы Хайсана едва ли остановятся перед русскими лавками, где сейчас хранится множество китайских товаров, купленных русскими или переданных им на хранение. Кроме того, если во время грабежа вспыхнет пожар, то при господствующем ветре огонь едва ли станет различать китайские и русские дома. Начинающийся грабёж необходимо непременно пресечь в самом зародыше, поскольку находящиеся здесь 25 конвойных казаков не смогут справиться с монголами, вооружёнными старыми карабинами Бердана и Маузера. Пока консул всё ещё нерешительно колебался, снаружи раздалось несколько выстрелов. Я невольно потянулся к своему браунингу, но на испуганный вопрос супруги консула со смехом объяснил, что это старая дурная африканская привычка: когда в неспокойном районе внезапно раздаются настоящие выстрелы, всегда следует убедиться, что при необходимости можешь ответить тем же. Тогда консул Вальтер приказал вызвать своего конвойного офицера М. О. Харанова. Тот немедленно явился с довольно сильно раскрасневшимся лицом, без фуражки и шашки. Ведь консул прервал его как раз во время празднования прибытия его товарища по полку и начальника, князя Ухтомского. Он сразу пообещал отправить нескольких человек к подвергшимся нападению лавкам и распорядиться, чтобы патрули всю ночь обходили Улясутай. Михаил Осипович Харанов прежде служил в Императорском конвое в Петербурге, как и его отец. Он кавказского происхождения и, если я не ошибаюсь, также является чеченцем, как и остальные казаки Конвоя Его Величества императора России, в непоколебимой верности и горячей преданности которых всему дому Романовых при дворе совершенно убеждены. Это вызывает величайшее неудовольствие многих способных и патриотически настроенных русских офицеров, например князя Ухтомского.
 
-Ich selbst verließ, kurz nachdem die Chinesen unter tiefen Verbeugungen gegangen waren, das Konsulat. Dunkel und menschenleer lag die Straße vor mir, nicht einmal ein paar der sonst nachts in den Straßen herumlungernden schwarzen, mongolischen Hunde waren zu bemerken. Plötzlich fielen abermals drei oder vier scharfe Schüsse in der Gegend des Westtores, dort wo auch die angegriffenen chinesischen Geschäfte
+Вскоре после того, как китайцы, низко кланяясь, ушли, я и сам покинул консульство. Улица передо мной была тёмной и безлюдной, не видно было даже нескольких чёрных монгольских собак, которые обычно слонялись по ночам по улицам. Внезапно в районе западных ворот, там, где находились и подвергшиеся нападению китайские лавки,
 
 Лист 32.
 
 ![152-madchen.jpg](152-madchen.jpg)
 
-Mongolisches Mädchen (15 Jahre alt)
+Монгольская девушка (15 лет).
 
 Лист 33.
 
 ![152-ming-bao.jpg](152-ming-bao.jpg)
 
-Ming-Bao reinigt die Straßen von Uljasutai von Marodeuren und Plünderern.
+Мин-Бао очищает улицы Улясутая от мародёров и грабителей.
 
 Лист 34.
 
 ![152-sotnije.jpg](152-sotnije.jpg)
 
-Die dritte Sotnije der Sabaikalkasaken zieht in Uljasutei ein.
+Третья сотня забайкальских казаков вступает в Улясутай.
 
 ![152-verbrüderungsfest.jpg](152-verbrüderungsfest.jpg)
 
-Verbrüderungsfest der Mongolen und Russen in Uljasutai. Kasakenparade.
+Праздник братания монголов и русских в Улясутае. Парад казаков.
 
 Лист 35.
 
 ![152-gegen.jpg](152-gegen.jpg)
 
-Dsal-Chen-Sen-Gegen (Dsal-Chan-dsa Chutuchtu)
+Джалхансен-гэгэн (Джалхандза-хутухта).
 
 <a id="153">**-- 153 --**</a>
 
-lagen. Ich lief sofort dorthin und traf fast gleichzeitig mit der Kasaken- patrouille ein, aber die Mongolen waren, nachdem sie für einige hundert Rubel gestohlen hatten, plötzlich verschwunden.
+вновь раздались три или четыре настоящих выстрела. Я немедленно побежал туда и прибыл почти одновременно с казачьим патрулём, но монголы, похитив товаров на несколько сотен рублей, внезапно исчезли.
 
 Daraufhin verkaufte der so mürbe gemachte Chinese seine ganzen Vorräte an einen mir bekannten Russen und zwar zu einem Spottgeld und auf Wechsel mit sechs Monaten Ziel. Ich konnte es mir nicht versagen, dem Käufer zu verstehen zu geben, daß der Chinamann wohl einen guten Freund gehabt habe, der ihm die Mongolen auf den Hals gehetzt habe.
 
@@ -2462,7 +2475,7 @@ Täglich besuchte mich während meines Aufenthaltes in Uljasutai nun Ming-Bao un
 
 <a id="154">**-- 154 --**</a>
 
-eine dünne gelbe Seidenschnur, die nur mit einem goldenen Karabiner*haken am Browning angehakt ist.*
+eine dünne gelbe Seidenschnur, die nur mit einem goldenen Karabinerhaken am Browning angehakt ist.
 
 *(Einzug der Kosaken in Uljasutai.)* Am 17. September zogen die schon längst erwarteten 120 Kasaken in Uljasutai ein. Ich stand mit Lininfa auf dem Dache seines Hauses und
 
