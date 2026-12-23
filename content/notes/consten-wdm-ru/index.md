@@ -1,6 +1,6 @@
 ---
 title: "Герман Костен. Пастбища монголов в Халхе"
-date: "2026-11-01"
+date: "2026-12-23"
 summary: "Перевод на русский книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/costen-wdm-ru."
 description: "Перевод на русский книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/costen-wdm-ru."
 toc: true
