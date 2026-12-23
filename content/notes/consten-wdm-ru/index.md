@@ -5,7 +5,6 @@ summary: "Перевод на русский книги Hermann Consten. Weidepl
 description: "Перевод на русский книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/costen-wdm-ru."
 toc: true
 autonumber: false
-draft: true
 math: false
 tags: ["Consten","Монголия","Джа-лама"]
 showTags: true
@@ -15,13 +14,13 @@ fediverse: "@username@instance.url"
 
 ## Введение
 
-Здесь представлен перевод книги [Weideplätze der Mongolen im Reiche der Chalcha](/notes/consten-wdm/ (Пастбища монголов в Халхе), автор Hermann Consten. Разбивка на страницы сохранена как в оригинале.
+Здесь представлен перевод книги [Weideplätze der Mongolen im Reiche der Chalcha](/notes/consten-wdm/ (Пастбища монголов в Халхе), автор Hermann Consten. Разбивка на страницы сохранена как в оригинале. Язык оригинала - немецкий.
 
 Библиографическая ссылка на оригинал:
 
 > Consten, Hermann. Weideplätze der Mongolen im Reiche der Chalcha. Bd. 1. Berlin: Dietrich Reimer (Ernst Vohsen), 1919.
 
-Иcточник: [отсканированная версия книги](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1015296289&PHYSID=PHYS_0004&view=overview-toc&DMDID=DMDLOG_0001) в Берлинской государственной библиотеке.
+Иcточник: [отсканированная версия книги](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1015296289&PHYSID=PHYS_0004&view=overview-toc&DMDID=DMDLOG_0001) в Берлинской государственной библиотеке. [Текст книги](/notes/consten-wdm/) на языке оригинала.
 
 Скачать исходный PDF ([большой](https://drive.google.com/file/d/16f8QRar-dfzD0FWC31Pqs5YFbs-ky6vJ/view?usp=sharing), [поменьше](https://drive.google.com/file/d/1AXHYM1zQBzYRK0w7UYqZ2GXTDjjMxfx-/view?usp=sharing)). Карту в хорошем разрешении см. в большом PDF или отдельно в этой заметке.
 
@@ -106,110 +105,110 @@ DRUCK VON J. J. AUGUSTIN IN GLÜCKSTADT UND HAMBURG
 
 <a id="IX">**-- IX --**</a>
 
-|    |                                                   |              |
-| -: | ------------------------------------------------- | -----------: |
-|    | Vorwort.                                          |      [V](#V) |
-|    | Einleitung                                        |      [1](#1) |
-|  1 | Auf der sibirischen Bahn                          |      [4](#4) |
-|  2 | Auf dem Ob                                        |    [17](#17) |
-|  3 | Von Biisk nach Kosch-Agatsch                      |    [27](#27) |
-|  4 | In der Mongolei (Im Reiche der Chalcha)           |    [58](#58) |
-|  5 | Der russische Handel in der Mongolei              |    [63](#63) |
-|  6 | Von Kosch-Agatsch nach Uljasutai                  |    [73](#73) |
-|  7 | In Uljasutai                                      |  [103](#103) |
-|  8 | Die russischen Konsulate in Asien                 |  [112](#112) |
-|  9 | Chinesisches Geschäftsgebaren und Handelspolitik  |  [118](#118) |
-| 10 | Der chinesische und russische Handel in Uljasutai |  [126](#126) |
-| 11 | Die Mongolen als Besieger der Chinesen            |  [147](#147) |
-| 12 | Die Stellung der mongolischen Frauen und Männer   |  [166](#166) |
-| 13 | Erdbeben, Alarmnachrichten und Fürstenbesuch      |  [184](#184) |
-| 14 | Die Chinesen verlassen Uljasutai                  |  [195](#195) |
-| 15 | Nach Urga                                         |  [212](#212) |
+|    |                                                     |              |
+| -: | --------------------------------------------------- | -----------: |
+|    | ПРЕДИСЛОВИЕ                                         |      [V](#V) |
+|    | ВВЕДЕНИЕ                                            |      [1](#1) |
+|  1 | ПО СИБИРСКОЙ ЖЕЛЕЗНОЙ ДОРОГЕ                        |      [4](#4) |
+|  2 | НА ОБИ                                              |    [17](#17) |
+|  3 | Из Бийска в Кош-Агач                                |    [27](#27) |
+|  4 | В Монголии (В государстве Халха)                    |    [58](#58) |
+|  5 | Русская торговля в Монголии                         |   [63](#63)  |
+|  6 | Из Кош-Агача в Улясутай                             |   [73](#73)  |
+|  7 | В Улясутае                                          | [103](#103)  |
+|  8 | Российские консульства в Азии                       | [112](#112)  |
+|  9 | Китайские методы ведения дел и торговая политика    | [118](#118)  |
+| 10 | Китайская и русская торговля в Улясутае             | [126](#126)  |
+| 11 | Монголы --- победители китайцев                     | [147](#147)  |
+| 12 | Положение монгольских женщин и мужчин               | [166](#166)  |
+| 13 | Землетрясение, тревожные известия и визит князя     | [184](#184)  |
+| 14 | Китайцы покидают Улясутай                           | [195](#195)  |
+| 15 | В Ургу                                              | [212](#212)  |
 
 СПИСОК ИЛЛЮСТРАЦИЙ
 
 Фронтиспис. Дамдин-Зурун, завоеватель и разрушитель Кобдо.
 
-|  Лист. |                                                                                               |              |
-| -----: | --------------------------------------------------------------------------------------------- | -----------: |
-|  1.    | Schikataman.<br>Am Pristan in Kamen                                                           |    [40](#40) |
-|  2.    | Der Ausblick vom Schikataman auf den Altai                                                    |    [40](#40) |
-|  3.    | Ausblick vom Schikataman mit dem Flusse Ulgemen und dem Reiseweg durch den Tschuiskitrakt     |    [40](#40) |
-|  4.    | Übergang über den Fluß Katun                                                                  |    [40](#40) |
-|  5.    | Aigulak (Das Bärenöhrchen).<br>Der erste Ausblick auf die Tschuiski-Alpen dicht hinter Zibith |    [48](#48) |
-|  6.    | Der Weg nach Jedro<br>Im Tschuiskitrakt                                                       |    [48](#48) |
-|  7.    | Der Fluß Tschuja                                                                              |    [48](#48) |
+| Лист. |                                                                                         |           |
+|------:|-----------------------------------------------------------------------------------------|----------:|
+| 1.    | Шикатаман. <br>На пристани в Камне                                                          | [40](#40) |
+| 2.    | Вид с Шикатамана на Алтай                                                                | [40](#40) |
+| 3.    | Вид с Шикатамана на реку Ульгемень и дорогу по Чуйскому тракту                           | [40](#40) |
+| 4.    | Переправа через реку Катунь                                                              | [40](#40) |
+| 5.    | Айгулак (Медвежье ушко). <br>Первый вид на Чуйские Альпы сразу за Цибитом                  | [48](#48) |
+| 6.    | Дорога на Едро. На Чуйском тракте                                                       | [48](#48) |
+| 7.    | Река Чуя                                                                                | [48](#48) |
 
 <a id="X">**-- X --**</a>
 
-| Лист.|                                                                                                |              |
-|------|------------------------------------------------------------------------------------------------|-------------:|
-| 8.   | Im Tschuiskitrakt zwischen Jedro und Aigulak bei einem sogenannten Poom                        |    [48](#48) |
-| 9.   | Auf dem Archina.<br>Station Kurai mit den Tschuiski-Alpen                                      |    [56](#56) |
-| 10.  | Kuachtanar                                                                                     |    [56](#56) |
-| 11.  | Kuachtanar, Postgebäude.<br>Die Kurai-Alpen                                                    |    [56](#56) |
-| 12.  | Mit der Troika durch die Tschuja-Steppe.<br>Tilingithen der Tschuja-Steppe                     |    [56](#56) |
-| 13.  | Chinesische Flüchtlinge in Kosch-Agatsch.<br>Im Tarschantu-Gebirge zum Zagan-Nor               |    [72](#72) |
-| 14.  | Der Zagan-Nor, vom Plateau aus gesehen                                                         |    [72](#72) |
-| 15.  | Der Tarantas, am Damnur durch mongolische Reiter gezogen                                       |    [80](#80) |
-| 16.  | Am Atschik-Nor.                                                                                |    [80](#80) |
-| 17.  | Der auseinandergenommene Tarantas.<br>Mongolenlager, Pferde- und Schafherden am Kobdofluß.     |    [80](#80) |
-| 18.  | Tragen des Tarantas durch Mongolen über besonders schwierige Stellen.<br>Der auseinandergenommene Tarantas. |    [80](#80) |
-| 19.  | Unser Lager am Chirbita.<br>Zusammentreffen mit Podpolkownik Bensenger am Flüßchen Chirbita    |    [88](#88) |
-| 20.  | Ming-Bao                                                                                       |    [88](#88) |
-| 21.  | Die mit Photomaterial beladenen Lastpferde in den Ausläufern des Chara-Argalantu.<br>Mongolen am Kungui, Kamel- und Pferdemist als Brennmaterial sammelnd.<br>Im Lager am Ust-Nor |    [88](#88) |
-| 22.  | Die russische Kolonie von Uljasutai beim Empfang Konsul Walters.<br>Der Hof der Festung Uljasutai |    [96](#96) |
-| 23.  | Am Nordtor von Uljasutai                                                                       |  [104](#104) |
-| 24.  | Uljasutai vom Obo aus gesehen                                                                  |  [104](#104) |
-| 25.  | Auf dem Hofe des russischen Kaufmanns Bodonoff.<br>Feierlicher Empfang dicht vor Uljasutai durch russische Händler, mongolische Verwaltungsbeamten, mongolisches Militär und die chinesische Kaufmannschaft |  [104](#104) |
-| 26.  | Der Dsänsyn von Uljasutai verläßt unter dem Schutze der Russen die ihm anvertraute Stadt und Festung Uljasutai |  [104](#104) |
-| 27.  | Festungstor von Uljasutai mit chinesischer Besatzung.<br>Die heilige Grotte, dem Flußgott des Bogdin-Tol-Koi geweiht |  [104](#104) |
+| Лист. | Описание                                                                                       | Стр.      |
+|-------|------------------------------------------------------------------------------------------------|----------:|
+| 8.    | На Чуйском тракте между Едро и Айгулаком, у так называемого боома                              | [48](#48) |
+| 9.    | На Архине.<br>Станция Курай на фоне Чуйских Альп                                               | [56](#56) |
+| 10.   | Куахтанар                                                                                      | [56](#56) |
+| 11.   | Куахтанар, почтовая станция.<br>Курайские Альпы                                                | [56](#56) |
+| 12.   | На тройке через Чуйскую степь.<br>Теленгиты Чуйской степи                                      | [56](#56) |
+| 13.   | Китайские беженцы в Кош-Агаче.<br>В горах Таршанту по дороге к Цаган-Нору                      | [72](#72) |
+| 14.   | Цаган-Нор, вид с плоскогорья                                                                   | [72](#72) |
+| 15.   | Тарантас, который монгольские всадники тянут через Дамнур                                      | [80](#80) |
+| 16.   | На Ачик-Норе                                                                                   | [80](#80) |
+| 17.   | Разобранный тарантас.<br>Монгольский лагерь, табуны лошадей и стада овец на реке Кобдо         | [80](#80) |
+| 18.   | Монголы переносят тарантас через особенно труднопроходимые участки.<br>Разобранный тарантас    | [80](#80) |
+| 19.   | Наш лагерь на Чирбите.<br>Встреча с подполковником Бензенгером у речки Чирбита                 | [88](#88) |
+| 20.   | Мин-Бао                                                                                        | [88](#88) |
+| 21.   | Вьючные лошади с фотографическим оборудованием в предгорьях Хара-Аргаланту.<br>Монголы на Кунгуе собирают верблюжий и конский навоз для топлива.<br>В лагере на Уст-Норе | [88](#88) |
+| 22.   | Русская колония Улясутая на встрече консула Вальтера.<br>Двор крепости Улясутай                | [96](#96) |
+| 23.   | У северных ворот Улясутая                                                                      | [104](#104) |
+| 24.   | Улясутай, вид с обо                                                                            | [104](#104) |
+| 25.   | Во дворе русского купца Бодонова.<br>Торжественная встреча у Улясутая с участием русских торговцев, монгольских чиновников, монгольских военных и китайского купечества | [104](#104) |
+| 26.   | Цзяньцзюнь Улясутая под защитой русских покидает вверенные ему город и крепость Улясутай       | [104](#104) |
+| 27.   | Крепостные ворота Улясутая с китайским гарнизоном.<br>Священный грот, посвящённый божеству реки Богдын-Тол-Кой | [104](#104) |
 
 <a id="XI">**-- XI --**</a>
 
-| Лист.|                                                                                                 |              |
-|------|-------------------------------------------------------------------------------------------------|-------------:|
-| 28.  | Lininfa auf seinem Hofe, im Hintergrund unser gemeinsames Schlafhaus.                           |              |
-| 28.  | Der chinesische Kaufmann Scho-Su-Schi vom Tonki-nor                                             |  [112](#112) |
-| 29.  | Chinesischer Kaufmannsladen und Hof                                                             |  [112](#112) |
-| 30.  | Der chinesische Großkaufmann Lininfa                                                            |  [144](#144) |
-| 31.  | Ming-Bao verhindert in Uljasutai die Plünderung des Handelshauses des Ältesten der chinesischen Kaufmannschäft |  [144](#144) |
-| 32.  | Mongolisches Mädchen                                                                            |  [152](#152) |
-| 33.  | Mingbao reinigt die Straßen von Uljasutai von Marodeuren und Plünderern                         |  [152](#152) |
-| 34.  | Die dritte Sotnije der Sabaikalkasaken zieht in Uljasutai ein.<br>Verbrüderungsfest der Mongolen und Russen in Uljasutai.<br>Kasakenparade |  [152](#152) |
-| 35.  | Dsal-Chen-Sen-Gegen                                                                             |  [152](#152) |
-| 36.  | Soroktul, Zartul oder Zesen-Bese. Der erste mongolische Generalgouverneur von Kobdo und Uljasutai |  [160](#160) |
-| 37.  | Mongolischer Lama (Maler).<br>Mongolische Lamas im Sommer vor der Jurte in der Nähe ihres Klosters |  [160](#160) |
-| 38.  | Mongolisches Mädchen im Festschmuck                                                             |  [160](#160) |
-| 39.  | Mongolische Frauen                                                                              |  [160](#160) |
-| 40.  | Mongolische Frau im Haarschmuck mit Krone ohne Zobelhut                                         |  [168](#168) |
-| 41.  | Fine ältere Matrone, Scha-Bu-Gun-Ze                                                             |  [168](#168) |
-| 42.  | Mongolin von rückwärts gesehen                                                                  |  [168](#168) |
-| 43.  | Mongolische Hetäre, 30 Jahre alt, mit Zobelhut und Silberschmuck                                |  [168](#168) |
-| 44.  | Delobin-Gegen                                                                                   |  [176](#178) |
-| 45.  | Damding-Zurun und seine Batres                                                                  |  [176](#178) |
-| 46.  | Dsal-Chen-Sen-Gegen und Delobin-Gegen in der Jurte des Dsal-Chen-Sen-Gegen                      |  [184](#184) |
-| 47.  | Damding-Zurun vor seiner Jurte. Im Hintergrund die mit Menschenblut beschriebenen Fahnen        |  [184](#184) |
-| 48.  | Damding-Zurun mit seinen beiden Adjutanten                                                      |  [184](#184) |
-| 49.  | Yacks mit beladenen Holzkarren.<br>Yacks durchschwimmen mit den leeren Holzkarren dicht bei der Brücke von Uljasutai den Bogdin-kol |  [184](#184) |
-| 50.  | Fürst Uchtomski. Konsul Walter.<br>Japanischer Besuch im russischen Konsulat in Uljasutai       |  [192](#192) |
+| Лист. | Описание                                                                                        | Стр.        |
+|-------|-------------------------------------------------------------------------------------------------|------------:|
+| 28.   | Лининфа в своём дворе, на заднем плане --- дом, в котором мы жили вместе                        |             |
+| 28.   | Китайский купец Шо-Су-Ши с Тонки-Нора                                                           | [112](#112) |
+| 29.   | Китайская купеческая лавка и двор                                                               | [112](#112) |
+| 30.   | Крупный китайский купец Лининфа                                                                 | [144](#144) |
+| 31.   | Мин-Бао предотвращает разграбление торгового дома старшины китайского купечества в Улясутае     | [144](#144) |
+| 32.   | Монгольская девушка                                                                             | [152](#152) |
+| 33.   | Мин-Бао очищает улицы Улясутая от мародёров и грабителей                                        | [152](#152) |
+| 34.   | Третья сотня забайкальских казаков вступает в Улясутай.<br>Праздник братания монголов и русских в Улясутае.<br>Парад казаков | [152](#152) |
+| 35.   | Джалхансен-гэгэн                                                                                | [152](#152) |
+| 36.   | Сороктул, Цартул или Цэцэн-Бэйсэ. Первый монгольский генерал-губернатор Кобдо и Улясутая        | [160](#160) |
+| 37.   | Монгольский лама (художник).<br>Монгольские ламы летом перед юртой вблизи своего монастыря      | [160](#160) |
+| 38.   | Монгольская девушка в праздничных украшениях                                                    | [160](#160) |
+| 39.   | Монгольские женщины                                                                             | [160](#160) |
+| 40.   | Монгольская женщина с причёской, украшенной короной, без собольей шапки                         | [168](#168) |
+| 41.   | Пожилая матрона Ша-Бу-Гун-Цэ                                                                    | [168](#168) |
+| 42.   | Монголка, вид со спины                                                                          | [168](#168) |
+| 43.   | Монгольская гетера, 30 лет, в собольей шапке и серебряных украшениях                            | [168](#168) |
+| 44.   | Делобин-гэгэн                                                                                   | [176](#178) |
+| 45.   | Дамдин-Сурун и его батыры                                                                       | [176](#178) |
+| 46.   | Джалхансен-гэгэн и Делобин-гэгэн в юрте Джалхансен-гэгэна                                       | [184](#184) |
+| 47.   | Дамдин-Сурун перед своей юртой. На заднем плане --- знамёна с надписями человеческой кровью     | [184](#184) |
+| 48.   | Дамдин-Сурун со своими двумя адъютантами                                                        | [184](#184) |
+| 49.   | Яки с нагруженными деревянными телегами.<br>Яки переплывают Богдин-Гол с пустыми деревянными телегами возле моста у Улясутая | [184](#184) |
+| 50.   | Князь Ухтомский. Консул Вальтер.<br>Визит японцев в российское консульство в Улясутае           | [192](#192) |
 
 <a id="XII">**-- XII --**</a>
 
-| Лист.|                                                                                                 |              |
-|------|-------------------------------------------------------------------------------------------------|-------------:|
-| 51.  | Zezen-Beese (Zartul-Beese) mit seiner Umgebung und Dienerschaft                                 |  [192](#192) |
-| 52.  | Aufbruch von Uljasutai. Das Beladen der Kamele                                                  |  [216](#216) |
-| 53.  | Ein beladener Yack, den Weg suchend                                                             |  [216](#216) |
-| 54.  | Bei --- 40 Grad R. mit dem Rest der sterbenden Karawane durch die verschneiten Gebirge am Bajantu-kol.<br>Der Verfasser in Eis und Schnee am Bajantu-kol |  [216](#216) |
-| 55.  | Die Steppe zwischen Churchutu, Ar-Dschirgalantu und Ubur-Dschirgalantu                          |  [232](#232) |
-| 56.  | Der Verfasser mit einem erlegten weiblichen Wildschaf am Sontschi-Buluk                         |  [256](#256) |
-| 57.  | Gesamtansicht der Klosterruine Lama-Gegen bei Schar-gol-Schuk                                   |  [280](#280) |
-| 58.  | Der innere Klosterhof<br>Der Klosterhof. Linker Teil mit den ehemaligen Wohnungen der Lamas und der eingestürzten Gebetshalle |  [288](#288) |
-| 59.  | Das zweite Gebäude der Klosterruine von außen gesehen                                           |  [288](#288) |
-| 60.  | Urton Charet (Charat)                                                                           |  [288](#288) |
-| 61.  | Das Innere des zweiten Gebäudes der Klosterruine.<br>Im Goldgräberlager am Baidarik             |  [296](#296) |
-| 62.  | Am Tola-Fluß                                                                                    |  [296](#296) |
+| Лист. | Описание                                                                                        | Стр.        |
+|-------|-------------------------------------------------------------------------------------------------|------------:|
+| 51.   | Цэцэн-Бэйсэ (Цартул-Бэйсэ) со своим окружением и прислугой                                      | [192](#192) |
+| 52.   | Отправление из Улясутая. Погрузка верблюдов                                                     | [216](#216) |
+| 53.   | Навьюченный як в поисках дороги                                                                 | [216](#216) |
+| 54.   | При --- 40 градусах по Реомюру с остатками погибающего каравана через заснеженные горы у Баянту-Гола.<br>Автор среди льда и снега на Баянту-Голе | [216](#216) |
+| 55.   | Степь между Хурхуту, Ар-Джиргаланту и Убур-Джиргаланту                                          | [232](#232) |
+| 56.   | Автор с подстреленной самкой дикого барана на Сончи-Булуке                                      | [256](#256) |
+| 57.   | Общий вид развалин монастыря Лама-Гэгэн у Шар-Гол-Шука                                          | [280](#280) |
+| 58.   | Внутренний двор монастыря.<br>Монастырский двор. Левая часть с бывшими жилищами лам и обрушившимся молитвенным залом | [288](#288) |
+| 59.   | Второе здание разрушенного монастыря, вид снаружи                                               | [288](#288) |
+| 60.   | Уртон Харет (Харат)                                                                             | [288](#288) |
+| 61.   | Внутренний вид второго здания разрушенного монастыря.<br>В лагере золотоискателей на Байдарике  | [296](#296) |
+| 62.   | На реке Толе                                                                                    | [296](#296) |
 
 КАРТА маршрута путешествия от Бийска через Улясутай и Ургу и обратно через Улясутай—Кобдо, к Большому Алтаю и русско-монгольским пограничным горам ........ В конце первого тома.
 
