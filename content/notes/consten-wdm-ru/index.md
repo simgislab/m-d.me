@@ -1,8 +1,8 @@
 ---
-title: "Герман Костен. Пастбища монголов в Халхе"
+title: "Герман Костен. Пастбища монголов в Халхе. Том 1"
 date: "2026-12-23"
-summary: "Перевод на русский книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/consten-wdm-ru."
-description: "Перевод на русский книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/consten-wdm-ru."
+summary: "Перевод на русский первого тома книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/consten-wdm-ru."
+description: "Перевод на русский первого тома книги Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Подготовлен Максимом Дубининым https://m-d.me/notes/consten-wdm-ru."
 toc: true
 autonumber: false
 math: false
@@ -20,7 +20,7 @@ fediverse: "@username@instance.url"
 
 > Consten, Hermann. Weideplätze der Mongolen im Reiche der Chalcha. Bd. 1. Berlin: Dietrich Reimer (Ernst Vohsen), 1919.
 
-Иcточник: [отсканированная версия книги](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1015296289&PHYSID=PHYS_0004&view=overview-toc&DMDID=DMDLOG_0001) в Берлинской государственной библиотеке. [Текст книги](/notes/consten-wdm/) на языке оригинала.
+Иcточник: [отсканированная версия книги](https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN1015296289&PHYSID=PHYS_0004&view=overview-toc&DMDID=DMDLOG_0001) в Берлинской государственной библиотеке. Распознанный [текст книги](/notes/consten-wdm/) на языке оригинала.
 
 Скачать исходный PDF ([большой](https://drive.google.com/file/d/16f8QRar-dfzD0FWC31Pqs5YFbs-ky6vJ/view?usp=sharing), [поменьше](https://drive.google.com/file/d/1AXHYM1zQBzYRK0w7UYqZ2GXTDjjMxfx-/view?usp=sharing)). Карту в хорошем разрешении см. в большом PDF или отдельно в этой заметке.
 
