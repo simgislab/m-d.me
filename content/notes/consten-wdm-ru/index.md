@@ -14,7 +14,7 @@ fediverse: "@username@instance.url"
 
 ## Введение
 
-Здесь представлен перевод книги [Weideplätze der Mongolen im Reiche der Chalcha](/notes/consten-wdm/ (Пастбища монголов в Халхе), автор Hermann Consten. Разбивка на страницы сохранена как в оригинале. Язык оригинала - немецкий.
+Здесь представлен перевод книги [Weideplätze der Mongolen im Reiche der Chalcha](/notes/consten-wdm/) (Пастбища монголов в Халхе), автор Hermann Consten. Разбивка на страницы сохранена как в оригинале. Язык оригинала - немецкий.
 
 Библиографическая ссылка на оригинал:
 
