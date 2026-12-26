@@ -654,7 +654,7 @@ PHOTOS
 
 Tafel 5.
 
-![48-aigulak.jpg](48-aigulak.jpg
+![48-aigulak.jpg](48-aigulak.jpg)
 
 Aigulak (Das Bärenöhrchen).
 
