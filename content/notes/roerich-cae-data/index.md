@@ -14,7 +14,7 @@ fediverse: "@username@instance.url"
 
 ## Introduction
 
-The **Central Asian Expedition (CAE)** — [caemap.com/en](https://caemap.com/en/#m=4/40.02/90.35&l=Gr) — is an excellent resource providing detailed mapping information about Nicholas Roerich’s five-year expedition described in [*Trails to Inmost Asia*](/notes/roerich-trails-to-asia-en/). The website is available in both English and Russian.
+The **Central Asian Expedition (CAE)** — is an excellent resource providing detailed mapping information about Nicholas Roerich’s five-year expedition described in [*Trails to Inmost Asia*](/notes/roerich-trails-to-asia-en/). The website is available in both English and Russian.
 
 From the website’s [description](https://caemap.com/en/about):
 
@@ -26,14 +26,21 @@ The actual authors of the reconstruction are never mentioned and there is a [con
 
 ![cae-main.png](cae-main.png "Main map")
 
+Due to this situation two version of the project exist:
+
+* [caemap.com/en](https://caemap.com/en/#m=4/40.02/90.35&l=Gr)
+* [caemap.online](https://caemap.online/#m=11/48.0107/3.7388&l=Os&p=625/c)
+
 ## Geodata
 
 Here you can find information on routes and stops extracted from CAE website as machine-readable data in GeoJSON format. This format allows to work with this data in modern GIS systems.
 
 Two data layers are extracted (use links to download):
 
-* Routes, [caemap_routes.geojson](/notes/roerich-cae-data/caemap_routes.geojson). 466 features.
-* Points, [caemap_points.geojson](/notes/roerich-cae-data/caemap_points.geojson). 559 features.
+* Routes, caemap_routes.geojson. 466 features.
+* Points, caemap_points.geojson. 559 features.
+
+Note: links were removed under the request of project authors. Visit the website or contact them directly.
 
 Example data for a route:
 
@@ -92,8 +99,6 @@ Example data for a point:
 | **routejson**    | Geometry of the route segment in JSON array format (list of coordinates).                      | [[27.03665,88.26236],[27.03306,88.25807],…,[26.7348,88.40872]] |
 | **hide_distance**                    | Indicates whether to hide the distance display for this point.                                 | false  |
 | **place_id**                         | Internal unique identifier of the place record.                                                | 5 |
-
-If you're going to use this data, please respect author's copyright and don't forget to [mention project](https://caemap.com/en/about) in derived works.
 
 ![cae-gis.png](cae-gis.png "CAE data visualized in QGIS")
 

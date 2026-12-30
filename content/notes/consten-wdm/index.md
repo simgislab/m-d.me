@@ -1,8 +1,8 @@
 ---
-title: "Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha"
+title: "Hermann Consten. Weideplätze der Mongolen im Reiche der Chalcha. Band I."
 date: "2026-11-01"
-summary: "Распознанная и отредактированная книга Германа Костена Пастбища монголов в Халхе https://m-d.me/notes/costen-wdm. Немецкий язык."
-description: "Распознанная и отредактированная книга Германа Костена Пастбища монголов в Халхе https://m-d.me/notes/costen-wdm. Немецкий язык."
+summary: "Распознанный и отредактированный том 1 книги Германа Костена Пастбища монголов в Халхе https://m-d.me/notes/costen-wdm. Немецкий язык."
+description: "Распознанный и отредактированный том 1 книги Германа Костена Пастбища монголов в Халхе https://m-d.me/notes/costen-wdm. Немецкий язык."
 toc: true
 autonumber: false
 math: false
@@ -14,7 +14,7 @@ fediverse: "@username@instance.url"
 
 ## Введение
 
-Здесь представлена распознанная и отредактированная книга Германа Костена Weideplätze der Mongolen im Reiche der Chalcha (Пастбища монголов в Халхе). Разбивка на страницы сохранена, добавлены интерактивные содержание и список фотографий. Язык --- немецкий.
+Здесь представлен распознанный и отредактированный том 1 книги Германа Костена Weideplätze der Mongolen im Reiche der Chalcha (Пастбища монголов в Халхе). Разбивка на страницы сохранена, добавлены интерактивные содержание и список фотографий. Язык --- немецкий.
 
 Библиографическая ссылка:
 
