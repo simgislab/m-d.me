@@ -123,7 +123,7 @@ fediverse: "@username@instance.url"
 | Старая Белокуриха   |                  | Staroi-Bjelokuricha                    |                  | Да      | 28       |             |
 | Алтайские горы      |                  | Berge des Altais                       |                  | Нет     | 28       |             |
 | Алтайское           |                  | Altaiskoje                             | село             | Да      | 29       |             |
-| Верхнее-Киркила     |                  | Wechnoje-Kirkila; Werchnoje-Kirkila    |                  | Да      | 31       |             |
+| Верхнее-Киркила     |                  | Wechnoje-Kirkila                       |                  | Да      | 31       |             |
 | Комар               |                  | Komar                                  |                  | Да      | 32       |             |
 | Черга               |                  | Tscherga                               | село             | Нет     | 32       |             |
 | Черга               |                  | Tscherga                               | село             | Да      | 33       |             |
@@ -169,7 +169,7 @@ fediverse: "@username@instance.url"
 | Кяхта               |                  | Kiachta                                |                  | Нет     | 45       |             |
 | Большой Ильгумень   |                  | Balchoi- Ulegem                        | долина           | Да      | 46       |             |
 | Кор-Кечу            |                  | Kor-Ketschu                            |                  | Нет     | 46       |             |
-| Чуйский тракт       |                  | Tschuiski-trakt; Tschuiskitrakt        |                  | Да      | 46       |             |
+| Чуйский тракт       |                  | Tschuiski-trakt                        |                  | Да      | 46       |             |
 | Катунь              |                  | Katun                                  |                  | Да      | 46       |             |
 | Теректай            |                  | Terektai                               | горы             | Нет     | 46       |             |
 | Слагуш              |                  | Slagusch-Gebirge                       | горы             | Нет     | 46       |             |
@@ -209,14 +209,13 @@ fediverse: "@username@instance.url"
 | Хор-Садак           |                  | Chor-Sadak                             | река             | Нет     | 60       |             |
 | Кучулу              |                  | Kutschulu                              | горы             | Нет     | 60       |             |
 | Сайлюгем            |                  | Sailjumem-Gebirge                      | хребет           | Нет     | 60       |             |
-| Танну-Ола           |                  | Tannuolagebirge; Schrebet Tannuola     | хребет           | Да      | 60       |             |
-| Сайлюгемский        |                  | Sailjumem-Gebirges; Sailjumen-Gebirges | хребет           | Нет     | 61       |             |
+| Танну-Ола           |                  | Tannuolagebirge                        | хребет           | Да      | 60       |             |
 | Ташанту             |                  | Tarschantu                             | перевал          | Нет     | 61       |             |
 | Боро-Бургазы        |                  | Bor-Burgasu                            | долина           | Нет     | 61       |             |
 | Чаган-Бургазы       |                  | Zagan-Burgasi                          | долина           | Нет     | 61       |             |
-| Янду                |                  | Yandu-Gebirges; Jandu- gebirge         | хребет           | Нет     | 61       |             |
+| Янду                |                  | Yandu-Gebirges; Jandu                  | хребет           | Нет     | 61       |             |
 | Чуя                 |                  | Tschuja; Tschui                        | река             | Да      | 61       |             |
-| Вогосу              |                  | Wogo- suk Perewal                      | еревал           | Нет     | 61       |             |
+| Вогосу              |                  | Wogosuk Perewal                        | перевал           | Нет     | 61       |             |
 | Карашайя            |                  | Karaschaija Perewal                    | перевал          | Нет     | 61       |             |
 | Кош-Агач            |                  | Kosch-Agatsch                          |                  | Да      | 62       |             |
 | Иркутский край      |                  | Irkutsker Rayon                        |                  | Нет     | 62       |             |
@@ -264,7 +263,7 @@ fediverse: "@username@instance.url"
 | Харгайту            |                  | Chargaitu                              | река             | Да      | 84       |             |
 | Чайсгай-Нур         |                  | Tschaisgai-Nor                         | озеро            | Да      | 84       |             |
 | Кара-Усу            | Чёрная вода      | Kara-Usu (schwarzes Wasser)            |                  | Нет     | 84       |             |
-| Большой Кара-Усу    |                  | großen Kara- Usu                       | озеро            | Да      | 85       |             |
+| Большой Кара-Усу    |                  | großen Kara-Usu                        | озеро            | Да      | 85       |             |
 | Малый Кара-Усу      |                  | kleinen Kara-Usu                       | озеро            | Да      | 85       |             |
 | Намир-Курэ          | Мингит-Кумир     | Namir-Kuré (Mingit Kumir)              | монастырь        | Да      | 86       |             |
 | Намир               |                  | Namir                                  | река             | Да      | 86       |             |
