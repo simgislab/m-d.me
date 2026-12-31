@@ -26,10 +26,16 @@ fediverse: "@username@instance.url"
 
 Ссылка на оригинальное видео на [сервисе iQIYI](https://www.iqiyi.com/v_21s4e108lq0.html) и [Baidu Video](https://m.baidu.com/video/page?pd=video_page&nid=4204712886775302887&sign=&word=%E3%80%8A%E6%B2%99%E6%BC%A0%E4%B8%AD%E7%9A%84%E7%A5%9E%E7%A7%98%E5%8F%A4%E5%9F%8E%3A%E9%BB%91%E5%96%87%E5%98%9B%E5%9F%8E%E5%A0%A1%E3%80%8B&oword=%E3%80%8A%E6%B2%99%E6%BC%A0%E4%B8%AD%E7%9A%84%E7%A5%9E%E7%A7%98%E5%8F%A4%E5%9F%8E%3A%E9%BB%91%E5%96%87%E5%98%9B%E5%9F%8E%E5%A0%A1%E3%80%8B&atn=index&ext=%7B%22jsy%22%3A1%7D&top=%7B%22sfhs%22%3A1%2C%22_hold%22%3A2%7D).
 
-## Видео
+## Видео с китайскими субтитрами
 
 <video controls style="max-width: 100%;">
     <source src="ja-lama.mp4" type="video/mp4">
+</video>
+
+## Видео с русскими субтитрами
+
+<video controls style="max-width: 100%;">
+    <source src="ja-lama-ru.mp4" type="video/mp4">
 </video>
 
 ## Субтитры, русский (перевод)
