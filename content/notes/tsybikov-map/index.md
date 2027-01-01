@@ -21,6 +21,7 @@ fediverse: "@username@instance.url"
 * [Полноразмерный PDF](https://drive.google.com/file/d/1Jso3EyS4W--vJ1DxulqSCI7OBehwcgZ1/view?usp=sharing), обе страницы.
 * [Страница карты](https://drive.google.com/file/d/1MWSMY3u1An8bDrRSGSqdWiXxLyZZopN-/view?usp=sharing), JPEG, 2976 х 2104.
 * [Страница таблицы](https://drive.google.com/file/d/1EKjphl3NuVbxGV1UFWfCbugpyIc0e3NB/view?usp=sharing), JPEG, 2976 х 2104.
+* [Интерактивная версия](https://buddhistpilgrim.nextgis.com/resource/38/display?panel=layers)
 * [English](/notes/tsybikov-map-en/) version
 
 ## Благодарности
