@@ -46,6 +46,8 @@ fediverse: "@username@instance.url"
 
 Откройте файл aaps-ci-preparation.html в VS Code и запустите страницу в Live server.
 
+Установите расширение Live Server если еще не установлено и нажмите Go Live в нижнем правом углу.
+
 ### 4. Получите KEYSTORE_SET
 
 Сгенерируйте в хелпере KEYSTORE_SET.
@@ -58,9 +60,13 @@ fediverse: "@username@instance.url"
 
 Сделайте в хелпере Google Drive Auth, нажмите Start Auth, выберите аккаунт, примите предупреждение.
 
+Скопируйте получившийся ключ.
+
 ### 7. Добавьте GDRIVE_OAUTH2
 
 Добавьте секрет репозитория GDRIVE_OAUTH2 со значением (Repository secret, не путать с Environment secret) на странице <https://github.com/simgislab/AndroidAPS/settings/secrets/actions>.
+
+Используйте скопированное на предыдущем шаге значение.
 
 ### 8. Перейдите в Github Actions
 
@@ -85,16 +91,17 @@ Branch: master, Build: FullRelease
 
 Если вы успешно выполнили первичную сборку.
 
-1. В репозитории форка <https://github.com/simgislab/AndroidAPS> выбрать Sync fork
+1. В репозитории форка <https://github.com/simgislab/AndroidAPS> выбрать Sync fork -> Update branch.
 2. Нажать Update branch.
-3. В репозитории с форком в верхнем меню выбрать Actions или перейти по ссылке <https://github.com/simgislab/AndroidAPS/actions>
-4. В левой панели: All workflows -> AAPS CI. Справа кнопка: Run workflow. Branch: master, Version: текущая версия AAPS, Build: FullRelease
+3. В репозитории форка в верхнем меню выбрать Actions или перейти по ссылке <https://github.com/simgislab/AndroidAPS/actions>
+4. В левой панели: All workflows -> AAPS CI. Справа кнопка: Run workflow. Branch: master, Version: текущая (последняя) версия AAPS, Build Variant: FullRelease
 5. Ждем около 5 минут. Статус должен смениться с желтого на зеленый.
-6. файл APK появится в [личном Google Drive](https://drive.google.com/drive/my-drive), в папке AAPS.
+6. Файл APK появится в [личном Google Drive](https://drive.google.com/drive/my-drive), в папке AAPS.
 
 Примечания:
 
-* Замечено периодическое падение сборки на этапе Build APKs, 403 ошибки gradle. Помогает простой перезапуск сборки.
+* Бывает периодическое падение сборки на этапе Build APKs, 403 ошибки gradle. Помогает простой перезапуск сборки.
+* Бывает, что протухает Google Drive Auth, в этом случае нужно повторить шаги по его получению и обновить его в секретах. Повторите шаги 2,3 и 6,7 инструкции по Первичной сборке.
 
 ## Вопросы?
 
