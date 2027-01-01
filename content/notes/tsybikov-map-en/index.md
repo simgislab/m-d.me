@@ -62,7 +62,15 @@ The map also includes an elevation profile along the route. At points every 100 
 
 Disguised as a Buddhist pilgrim, G. Tsybikov was the first to visit Lhasa in 1901, bringing back its first photographs. These images helped shape National Geographic as we know it today. The reconstruction drew from research into 176 toponyms mentioned in his travelogue.
 
-https://x.com/nextgis/status/1853754816528261389
+<https://x.com/nextgis/status/1853754816528261389>
+
+## Interactive map
+
+You can also study Tsybikov's route on an [interactive (online) map](https://buddhistpilgrim.nextgis.com/resource/38/display?panel=layers).
+
+Map allows to turn layers on and off, identify features by clicking on them and save data for future use.
+
+![interactive.png](interactive.png)
 
 ## Questions?
 

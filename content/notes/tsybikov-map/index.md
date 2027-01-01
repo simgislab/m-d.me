@@ -62,13 +62,21 @@ fediverse: "@username@instance.url"
 * Дата конца - дата когда топоним был оставлен.
 * Участок - участок маршрута.
 
-## Карта
+## Карта для печати
 
 ![tsybikov-map.png](tsybikov-map.png)
 
 ## Таблица (обратная сторона)
 
 ![tsybikov-table.png](tsybikov-table.png)
+
+## Интерактивная карта
+
+Маршрут Цыбикова можно также изучить в виде [интерактивной (онлайн) карты](https://buddhistpilgrim.nextgis.com/resource/38/display?panel=layers).
+
+На карте можно включать выключать слои, нажимать на объекты, сохранять данные себе для дальнейшего использования.
+
+![interactive.png](interactive.png)
 
 ## Вопросы?
 
